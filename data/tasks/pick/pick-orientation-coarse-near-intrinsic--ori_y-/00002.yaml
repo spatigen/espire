@@ -1,0 +1,54 @@
+sentence: find a book to the right of the Armento Rider on the table, and fetch it.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near_intrinsic>=on_table_deco_1
+    - ori_y-
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00059.yaml
+template_id: pick-orientation-coarse-near-intrinsic--ori_y-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 233.34799996159325
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.015292103525184952
+    - 0.29262767240165155
+    - 0.20849852029580496
+    focus:
+    - 0.1945256877159407
+    - -0.2793942655636388
+    - -0.30242140463945466
+  robot_js:
+  - -0.09987125545740128
+  - 0.29396259784698486
+  - 0.015367523767054081
+  - -0.20948167145252228
+  - -1.3300869464874268
+  - -0.45924434065818787
+  - -2.019268035888672
+  - 0.22855620086193085
+  - 2.3516881465911865
+  - 0.14827100932598114
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-near-intrinsic--ori_y-__00002__00059__10-60-249-238-402d0a__189e23539dd9076b__d51__d0

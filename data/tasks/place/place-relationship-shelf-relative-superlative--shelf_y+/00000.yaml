@@ -1,0 +1,70 @@
+sentence: find an available compartment in the leftmost column of the shelf, and position
+  the book inside.
+var_exprs:
+- - RelWith
+  - - cell
+    - shelf_rel
+    - shelf_y+
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00065.yaml
+template_id: place-relationship-shelf-relative-superlative--shelf_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 64.69365821601616
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.840297996021363
+    - -0.8131130807366707
+    - 0.22893716665421393
+    focus:
+    - 0.13385540568788842
+    - -2.4741343791503922
+    - -0.14300000000000002
+  robot_js:
+  - 0.24906966090202332
+  - -1.2265655994415283
+  - 0.2200438380241394
+  - -2.3684096336364746
+  - -1.7592735290527344
+  - 0.09958022087812424
+  - -2.57029390335083
+  - 0.3605272173881531
+  - 2.3943490982055664
+  - 2.296304225921631
+  - 0.03999996557831764
+  - 0.03975527733564377
+  grasped:
+    name: book_0
+    grasped_pos:
+    - -0.290799632006292
+    - -1.405473468070209
+    - 0.9924964594215698
+    grasped_ori:
+    - -0.28053444758586665
+    - 0.04674193013839547
+    - -0.024918569004450275
+    - -0.9583812814341695
+uid: place-relationship-shelf-relative-superlative--shelf_y+__00000__00065__10-60-249-238-402d0a__189e34b553dc9e87__4a51__5c
+split_info: middle

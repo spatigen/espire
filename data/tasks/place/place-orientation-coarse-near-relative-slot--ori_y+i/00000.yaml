@@ -1,0 +1,70 @@
+sentence: place the book in an available bin on the shelf that is immediately to the
+  left of the teddy bear.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_1
+    - ori_y+i
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00016.yaml
+template_id: place-orientation-coarse-near-relative-slot--ori_y+i
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 271.2052495669507
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.440754129240994
+    - -0.7896028089762628
+    - 0.37998274991911307
+    focus:
+    - 0.510993560459112
+    - -2.4792723550813793
+    - -0.14300000000000002
+  robot_js:
+  - 0.18482987582683563
+  - -0.9679234027862549
+  - 0.0015892144292593002
+  - 0.05721885710954666
+  - 0.01629442535340786
+  - -0.4694240689277649
+  - -1.078596830368042
+  - -1.2751190662384033
+  - 2.4523611068725586
+  - 0.6062506437301636
+  - 0.039999984204769135
+  - 0.03999977186322212
+  grasped:
+    name: book_3
+    grasped_pos:
+    - 0.23588794650841752
+    - -1.2833294499017862
+    - 0.9958050519574155
+    grasped_ori:
+    - -0.05265469828226778
+    - -0.9472176531911298
+    - -0.2552202423941271
+    - -0.186731968618592
+uid: place-orientation-coarse-near-relative-slot--ori_y+i__00000__00016__10-60-249-238-402d0a__189e3409656e5aeb__4a51__3e
+split_info: direct

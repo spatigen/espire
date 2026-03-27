@@ -1,0 +1,119 @@
+sentence: from all books on the table, grab one that is to the right of the picture
+  frame.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near_intrinsic>=on_table_deco_2
+    - ori_y-
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00093.yaml
+template_id: pick-orientation-coarse-near-intrinsic--ori_y-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 134.38382988248742
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.04407502545669684
+    - -0.023299555373386346
+    - 0.43873786580360874
+    focus:
+    - 0.14017007812133467
+    - 0.08350884338961168
+    - -0.3106053327965742
+  robot_js:
+  - -0.09872457385063171
+  - 0.4798538386821747
+  - 0.08209410309791565
+  - 0.19645287096500397
+  - -1.1412938833236694
+  - -0.6263220906257629
+  - -1.5255396366119385
+  - 0.6578693389892578
+  - 2.0714399814605713
+  - 0.3289007544517517
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-near-intrinsic--ori_y-__00000__00093__10-60-249-238-402d0a__189e1b99caf1a9aa__d51__1
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.12473766807301029
+    - 0.39012951257388306
+    - 1.1636141040230772
+    - 1.4413676517422789
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.5757200513604562
+    - 0.8102184793549273
+    - 1.0010298155520512
+    - 1.293291458760363
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.2868656223288938
+    - 0.30689949296405017
+    - 0.3169015816602492
+    - 0.3469022694992414
+    - 0.35690958283652596
+    - 0.38691004686452957
+    - 1.1059787353833426
+    - 1.403801289653864
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.4343584433575367
+    - 0.7248780143448804
+    - 0.893890627255872
+    - 1.071975202105745
+    - 1.215597343135698
+    - 1.3726130961013379
+    - 1.6

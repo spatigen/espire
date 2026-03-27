@@ -1,0 +1,53 @@
+sentence: find a large book on the table, and take it.
+var_exprs:
+- - HasAttr
+  - - book
+    - large
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00061.yaml
+template_id: pick-attribute-coarse--large
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 345.5972590416218
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.12602969170623401
+    - 0.05983748808755519
+    - 0.30363032270732937
+    focus:
+    - 0.28860500474354855
+    - -0.31613275877395774
+    - -0.4802231301846499
+  robot_js:
+  - -0.09094013273715973
+  - 0.6063870787620544
+  - 0.07784584164619446
+  - 0.07020442187786102
+  - -1.0684751272201538
+  - -1.0644352436065674
+  - -1.417618989944458
+  - 0.44924190640449524
+  - 2.6090924739837646
+  - 0.16928432881832123
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-attribute-coarse--large__00002__00061__10-60-249-238-402d0a__189e231827e7c73f__d51__c9

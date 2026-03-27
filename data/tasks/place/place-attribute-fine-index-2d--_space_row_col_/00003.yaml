@@ -1,0 +1,64 @@
+sentence: place the book in row 2, column 1 of the shelf.
+var_exprs:
+- - HasAttr
+  - - cell
+    - <space_row_col>=(1,0)
+grounding_var: var_0
+goal_exprs:
+- - AtSpace
+  - - var_0
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00091.yaml
+template_id: place-attribute-fine-index-2d--<space_row_col>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 326.0457714489258
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.5083745312306158
+    - 0.7752090424869962
+    - 0.23833183065396457
+    focus:
+    - -0.12920622625283765
+    - 2.466615354497404
+    - -0.14300000000000002
+  robot_js:
+  - 1.0176914930343628
+  - 0.3561033308506012
+  - 0.6529817581176758
+  - -1.205978512763977
+  - -1.6783865690231323
+  - 0.3029623329639435
+  - -0.16838422417640686
+  - 0.370632141828537
+  - 3.426539897918701
+  - 1.3288778066635132
+  - 0.03999999538064003
+  - 0.03975525125861168
+  grasped:
+    name: book_7
+    grasped_pos:
+    - 0.13582403540782673
+    - 1.2767636333607644
+    - 0.869073254366539
+    grasped_ori:
+    - -0.18603083122190198
+    - 0.25367097140114375
+    - -0.9484277398203601
+    - 0.039094634446834975
+uid: place-attribute-fine-index-2d--<space_row_col>__00003__00091__10-60-249-238-402d0a__189e749ccd18da86__2375__11
+split_info: direct

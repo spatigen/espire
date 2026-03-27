@@ -1,0 +1,35 @@
+template:
+  [
+    "[A1] the book in shelf position ([P1]).",
+    "[A1] the book in [P1] of the shelf.",
+    "[A1] the book in grid position ([P1]) on the shelf.",
+  ]
+params:
+  P1:
+    value: ["row <1>, column <2>"]
+    key: <space_row_col>
+  O1:
+    refer: C_slot
+    key: cell
+  A1:
+    refer: C_place
+    key: place
+
+core_param: P1
+
+init:
+  var:
+    - def: HasAttr(O1, P1)
+
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [horizontal, vertical, tilted]
+
+scene_requirements:
+  - only_slot
+
+grounding: var_0
+
+goal:
+  - AtSpace(var_0)

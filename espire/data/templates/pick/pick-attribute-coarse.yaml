@@ -1,0 +1,33 @@
+template: [
+  "[A1] a [P1] [O1] from the table.",
+  "from the [O1]s on the table, [A1] one that is [P1].",
+  "find a [P1] [O1] on the table, and [A1] it."
+]
+params:
+  P1:
+    value: [large, medium-sized, small]
+    key: [large, medium, small]
+  O1:
+    refer: C_book
+    key: book
+  A1:
+    refer: C_pick
+    key: pick
+
+core_param: P1
+
+init:
+  var:
+    - def: HasAttr(O1, P1)
+    
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [spine, top_edge, bottom_edge, fore_edge]
+
+scene_requirements:
+
+grounding: var_0
+
+goal:
+  - Grasped(var_0)

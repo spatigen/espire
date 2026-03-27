@@ -1,0 +1,53 @@
+sentence: take a medium-sized book from the table.
+var_exprs:
+- - HasAttr
+  - - book
+    - medium
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00056.yaml
+template_id: pick-attribute-coarse--medium
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 246.64582822470948
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.011389710233077999
+    - 0.49722197898751863
+    - 0.5647996084904594
+    focus:
+    - 0.10911941952448478
+    - -0.20179806971440745
+    - -0.4753339210713432
+  robot_js:
+  - -0.44678595662117004
+  - 0.2144571989774704
+  - 0.10987598448991776
+  - 0.31351810693740845
+  - -0.7113891243934631
+  - 0.028909116983413696
+  - -1.2975504398345947
+  - -0.6594550013542175
+  - 1.9495234489440918
+  - 0.578335165977478
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-attribute-coarse--medium__00002__00056__10-60-249-238-402d0a__189e236cffba64e2__d51__d4

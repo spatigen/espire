@@ -1,0 +1,56 @@
+params:
+  P1: &P1_BASE
+    refer: C_available
+    key: available
+  O1: &O1_BASE
+    refer: C_region
+    key: space
+  A1: &A1_BASE
+    refer: C_place
+    key: place
+
+groups:
+  - template:
+      [
+        "[A1] the book in an [P1] [O1] in the [R1] row of the shelf.",
+        "from all [P1] [O1]s on the shelf, find one that is in the [R1] row, and [A1] the book inside.",
+        "find an [P1] [O1] in the [R1] row of the shelf, and [A1] the book inside.",
+      ]
+    params:
+      P1: *P1_BASE
+      R1:
+        value: [top, bottom]
+        key: [shelf_z+, shelf_z-]
+      O1: *O1_BASE
+      A1: *A1_BASE
+
+  - template:
+      [
+        "[A1] the book in an [P1] [O1] in row [R1].",
+      ]
+    params:
+      P1: *P1_BASE
+      R1:
+        value: [<1>, <1> from the top, <1> from the bottom]
+        key: [<rank_shelf_z>, <rank_shelf_z+>, <rank_shelf_z->]
+      O1: *O1_BASE
+      A1: *A1_BASE
+
+core_param: R1
+
+init:
+  var:
+    - def: RelWith(O1, absolute, R1)
+    - def: HasAttr(O1, P1, var_0)
+
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [horizontal, vertical, tilted]
+
+scene_requirements:
+
+grounding: var_1
+
+goal:
+  - AtSpace(var_1)

@@ -1,0 +1,70 @@
+sentence: from the shelf, find an available compartment less than 0.5m away from the
+  crown of the plant, and place the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <dist_within>=0.5
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00067.yaml
+template_id: place-distance-fine-distant--<dist_within>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 181.7244230930959
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.2737390743152535
+    - 0.6826294417696017
+    - 0.2017053683678547
+    focus:
+    - 0.35178006980501636
+    - 2.4245659182846935
+    - -0.14300000000000002
+  robot_js:
+  - 1.3449114561080933
+  - 0.9669156074523926
+  - 0.11394356191158295
+  - 0.08596950769424438
+  - -0.9483017921447754
+  - 1.1799612045288086
+  - -0.3636458218097687
+  - 0.49395591020584106
+  - 1.5969915390014648
+  - -0.40077710151672363
+  - 0.039999961853027344
+  - 0.03975525498390198
+  grasped:
+    name: book_1
+    grasped_pos:
+    - 0.31314804271245505
+    - 1.3678221148272895
+    - 0.9020851651055678
+    grasped_ori:
+    - 0.9685721166411076
+    - -0.1403300809655421
+    - -0.2049894234132258
+    - -0.012444256919650912
+uid: place-distance-fine-distant--<dist_within>__00001__00067__10-60-249-238-402d0a__189e35c7e134f650__4a51__8d
+split_info: direct

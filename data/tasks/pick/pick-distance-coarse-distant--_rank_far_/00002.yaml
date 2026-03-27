@@ -1,0 +1,54 @@
+sentence: grab a book on the table that is second farthest from the cheval mirror.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant>=table_back_deco
+    - <rank_far>=2
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00060.yaml
+template_id: pick-distance-coarse-distant--<rank_far>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 10.88224799636755
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.19429689621057045
+    - -0.05765317720523642
+    - 0.5507274115483287
+    focus:
+    - 0.21482361848877823
+    - 0.2533908780465326
+    - -0.3612003345147352
+  robot_js:
+  - -0.18224692344665527
+  - 0.27967917919158936
+  - 0.04532064497470856
+  - 0.060688380151987076
+  - -0.9078300595283508
+  - -0.1709996610879898
+  - -1.0067245960235596
+  - 0.43051019310951233
+  - 2.007713794708252
+  - 0.5507680177688599
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-coarse-distant--<rank_far>__00002__00060__10-60-249-238-402d0a__189e21bbfff74b94__d51__a5

@@ -1,0 +1,70 @@
+sentence: find an available compartment on the shelf, located below the apex of the
+  floor plant, and place the book inside.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - ori_z-
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00081.yaml
+template_id: place-orientation-coarse-distant-absolute--ori_z-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 285.946529247507
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.5872864484954534
+    - -0.8288011536112214
+    - 0.38810529791469617
+    focus:
+    - -0.27206544014870543
+    - -2.4176430247226413
+    - 0.0259999999999998
+  robot_js:
+  - 1.1230928897857666
+  - -0.5946576595306396
+  - 0.341525673866272
+  - 1.9259282350540161
+  - -1.0398476123809814
+  - 1.1851603984832764
+  - -1.2328516244888306
+  - 1.6597517728805542
+  - 2.291313409805298
+  - 1.3983362913131714
+  - 0.03999999910593033
+  - 0.03975526615977287
+  grasped:
+    name: book_1
+    grasped_pos:
+    - 0.1878789909179727
+    - -1.2750584981854438
+    - 1.0720375076396746
+    grasped_ori:
+    - -0.2976527473855512
+    - -0.17940038747572906
+    - 0.2010664832325904
+    - -0.9158551262442495
+uid: place-orientation-coarse-distant-absolute--ori_z-__00000__00081__10-60-249-238-402d0a__189e366dc7de5676__4a51__a1
+split_info: direct

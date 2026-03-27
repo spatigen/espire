@@ -1,0 +1,70 @@
+sentence: position the book in an available slot on the shelf that is farthest from
+  the teddy bear.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_1
+    - far
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00081.yaml
+template_id: place-distance-coarse-near--far
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 169.49136559334758
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.7824973248904357
+    - -0.8434710558114278
+    - 0.1795459832569566
+    focus:
+    - 0.30972147713118336
+    - -2.58199550507112
+    - 0.0259999999999998
+  robot_js:
+  - 0.5783479809761047
+  - -1.5588295459747314
+  - 0.0730697438120842
+  - 0.3429509401321411
+  - -1.1062830686569214
+  - 1.1012139320373535
+  - -1.9305068254470825
+  - -1.103152871131897
+  - 0.9316660761833191
+  - 0.28150567412376404
+  - 0.03999999910593033
+  - 0.03975527733564377
+  grasped:
+    name: book_1
+    grasped_pos:
+    - 0.0504145261407519
+    - -1.351319735594286
+    - 0.8151696806486296
+    grasped_ori:
+    - 0.026759918035692443
+    - -0.29913831048497325
+    - 0.9467171637861205
+    - -0.11630472810545078
+uid: place-distance-coarse-near--far__00003__00081__10-60-249-238-402d0a__189e74f41373a898__2375__20
+split_info: direct

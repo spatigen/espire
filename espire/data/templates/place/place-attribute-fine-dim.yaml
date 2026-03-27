@@ -1,0 +1,55 @@
+params:
+  P1: &P1_BASE
+    value: [<C_approx> <1>]
+    key: <space_size>
+  O1: &O1_BASE
+    refer: C_slot
+    key: cell
+  A1: &A1_BASE
+    refer: C_place
+    key: place
+
+groups:
+  - template:
+      [
+       "[A1] the book in a shelf [O1] with a vertical height of [P1].",
+       "[A1] the book in a shelf [O1] whose vertical height is [P1].",
+       "[A1] the book in a shelf [O1] [P1] tall.",
+      ]
+    params:
+      P1:
+        <<: *P1_BASE
+        key: <space_height>
+      O1: *O1_BASE
+      A1: *A1_BASE
+  - template:
+      [
+       "[A1] the book in a shelf [O1] with a width of [P1].",
+       "[A1] the book in a shelf [O1] whose width is [P1].",
+       "[A1] the book in a shelf [O1] [P1] wide.",
+      ]
+    params:
+      P1:
+        <<: *P1_BASE
+        key: <space_width>
+      O1: *O1_BASE
+      A1: *A1_BASE
+
+core_param: P1
+
+init:
+  var:
+    - def: HasAttr(O1, P1)
+
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [horizontal, vertical, tilted]
+
+scene_requirements:
+  - has_slot
+
+grounding: var_0
+
+goal:
+  - AtSpace(var_0)

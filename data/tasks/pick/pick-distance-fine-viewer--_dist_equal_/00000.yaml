@@ -1,0 +1,54 @@
+sentence: from all books on the table, grab one that is roughly 0.9m away from you.
+var_exprs:
+- - RelWith
+  - - book
+    - view
+    - <dist_equal>=0.9
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00069.yaml
+template_id: pick-distance-fine-viewer--<dist_equal>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 130.98791195013158
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.03880358724274813
+    - -0.3804356235403469
+    - 0.3991715380975094
+    focus:
+    - 0.25968459917455156
+    - -0.03182096144816521
+    - -0.3854447704959747
+  robot_js:
+  - -0.1529022753238678
+  - 0.2747649550437927
+  - 0.030745258554816246
+  - 1.0589559078216553
+  - -0.9155836701393127
+  - -0.29226920008659363
+  - -0.2619180679321289
+  - -0.3171730935573578
+  - 1.6790052652359009
+  - -0.09793639928102493
+  - 0.03999999165534973
+  - 0.039999984204769135
+uid: pick-distance-fine-viewer--<dist_equal>__00000__00069__10-60-249-238-402d0a__189e1c062a420b46__d51__14

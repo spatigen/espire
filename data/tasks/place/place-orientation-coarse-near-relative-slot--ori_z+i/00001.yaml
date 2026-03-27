@@ -1,0 +1,70 @@
+sentence: from all available compartments on the shelf, find one that is directly
+  above the pillar bookend, and set the book inside.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_2
+    - ori_z+i
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00065.yaml
+template_id: place-orientation-coarse-near-relative-slot--ori_z+i
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 97.3142052752824
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.6070421415945094
+    - -0.8816230249724146
+    - 0.17487142353395124
+    focus:
+    - -0.24285223635987851
+    - -2.535125903468071
+    - -0.14300000000000002
+  robot_js:
+  - 0.08617735654115677
+  - -1.7360018491744995
+  - 0.38921841979026794
+  - 1.295822262763977
+  - -0.03922857716679573
+  - -0.15451619029045105
+  - -1.7777724266052246
+  - -0.006585451774299145
+  - 0.6225711107254028
+  - -0.3567710220813751
+  - 0.039422281086444855
+  - 0.039843734353780746
+  grasped:
+    name: book_0
+    grasped_pos:
+    - -0.2911665803039467
+    - -1.5085535048898868
+    - 0.8682977893035347
+    grasped_ori:
+    - 0.9200862535934577
+    - 0.1709409640435119
+    - -0.24945986113867827
+    - -0.24897841360427514
+uid: place-orientation-coarse-near-relative-slot--ori_z+i__00001__00065__10-60-249-238-402d0a__189e36fc79948eab__4a51__bd
+split_info: direct

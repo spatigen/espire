@@ -1,0 +1,85 @@
+sentence: from all available compartments on the shelf, find one that is closest to
+  the crown of the decorative disk, and put the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - close
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00006.yaml
+template_id: place-distance-coarse-distant--close
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 13.836968479274653
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.9703768919671191
+    - 0.790311601573984
+    - 0.3753178991038122
+    focus:
+    - -0.08273379168582351
+    - 2.572958686797066
+    - -0.15300000000000002
+  robot_js:
+  - 1.0352656841278076
+  - 1.132080316543579
+  - 0.0033307953272014856
+  - 0.22723941504955292
+  - -0.7668250203132629
+  - 0.7468502521514893
+  - -0.34142783284187317
+  - 0.7444958686828613
+  - 2.083656072616577
+  - -0.3434969186782837
+  - 0.03999343514442444
+  - 0.03980279713869095
+  grasped:
+    name: book_4
+    grasped_pos:
+    - -0.057588035823380734
+    - 1.3609533557061453
+    - 1.0690200425230159
+    grasped_ori:
+    - -0.07353249771105702
+    - 0.5957980402673416
+    - 0.7890239105741355
+    - 0.13060986002697988
+uid: place-distance-coarse-distant--close__00003__00006__10-60-249-238-402d0a__189e75436d562969__2375__2a
+split_info: direct
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.0
+    - 0.6412656499928778
+    - 0.8194806630554475
+    - 1.454
+  split_type: direct

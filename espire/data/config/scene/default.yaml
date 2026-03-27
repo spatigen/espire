@@ -1,0 +1,71 @@
+robot:
+  name: franka
+  curobo_config: assets/robots/franka/configuration/franka_mobile_xyz.yml
+  pos: [-0.5, 0, 0]  # x, y, z
+  ori: [1, 0, 0, 0]  # qw, qx, qy, qz
+  wrist_camera:
+    focal_length: 1
+    width: 1024
+    height: 768
+    clipping_range: [0.01, 100000]
+  extra_links:
+    - name: base_link_x
+      active: True
+    - name: base_link_y
+      active: True
+    - name: base_link_z
+      active: True
+    - name: base_link_yaw
+      active: False
+  extra_joints:
+    - name: base_x
+      type: prismatic
+      origin: [0, 0, 0, 1, 0, 0, 0]
+      axis: [1, 0, 0]
+      damping: 10.0
+      limits:
+        effort: 100.0
+        vel: 3.0
+        pos: [-5.0, 5.0]
+    - name: base_y
+      type: prismatic
+      origin: [0, 0, 0, 1, 0, 0, 0]
+      axis: [0, 1, 0]
+      damping: 10.0
+      limits:
+        effort: 100.0
+        vel: 3.0
+        pos: [-5.0, 5.0]
+    - name: base_z
+      type: prismatic
+      origin: [0, 0, 0, 1, 0, 0, 0]
+      axis: [0, 0, 1]
+      damping: 10.0
+      limits:
+        effort: 500.0
+        vel: 5.0
+        pos: [0, 1.5]
+    - name: base_yaw
+      type: revolute
+      origin: [0, 0, 0, 1, 0, 0, 0]
+      axis: [0, 0, 1]
+      damping: 10.0
+      limits:
+        effort: 100.0
+        vel: 1.0
+        pos: [-3.14, 3.14]
+table:
+  distance: -0.5
+  offset: 0
+camera:
+  - name: world_view
+    focal_length: 1
+    width: 1024
+    height: 768
+    clipping_range: [0.01, 100000]
+    focus_translation: [1.0, 0.0, 0.0]
+    position: [-1.1, 0.0, 1.1]
+    orientation: [0.5, 0.5, -0.5, -0.5]
+
+hydra:
+  job_logging: disabled

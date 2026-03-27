@@ -1,0 +1,88 @@
+sentence: place the book in an available slot on the left of the shelf, with respect
+  to the shelf's front.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - shelf
+    - rel_y+
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00095.yaml
+template_id: place-relationship-shelf-intrinsic-at--rel_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 84.84256159806243
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.4661376328700744
+    - -0.8246084917599956
+    - 0.11346479074127047
+    focus:
+    - -0.23797180755026748
+    - -2.5587467923764264
+    - -0.15300000000000002
+  robot_js:
+  - 0.487417995929718
+  - -1.6108952760696411
+  - 0.15332314372062683
+  - -0.8232550621032715
+  - -0.9883074164390564
+  - 1.0986683368682861
+  - -1.7049840688705444
+  - -0.6073870062828064
+  - 1.3146568536758423
+  - 0.7715704441070557
+  - 0.03999999910593033
+  - 0.039754971861839294
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.2460620385698052
+    - -1.4989804049890298
+    - 0.8210485138704235
+    grasped_ori:
+    - 0.7384328514066587
+    - 0.1461373775499265
+    - -0.03566371693034259
+    - -0.6573346865493819
+uid: place-relationship-shelf-intrinsic-at--rel_y+__00003__00095__10-60-249-238-402d0a__189e74b7a3e99e2b__2375__16
+split_info: middle
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.0
+    - 0.216624824221141
+    - 0.46172753510561654
+    - 0.727
+    - 1.0913964281629982
+    - 1.3418119215736104
+    - 1.454
+  split_type: middle

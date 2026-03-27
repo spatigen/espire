@@ -1,0 +1,54 @@
+sentence: from all books on the table, fetch one that is closest to the mirror.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant>=table_back_deco
+    - close
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00003.yaml
+template_id: pick-distance-coarse-distant--close
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 24.036099088014783
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.00716568506485693
+    - -0.40874625510336415
+    - 0.42321628860807214
+    focus:
+    - 0.19547597471778422
+    - -0.15148599320978498
+    - -0.41850541840357736
+  robot_js:
+  - -0.2952379286289215
+  - 0.1603815257549286
+  - 0.10153871774673462
+  - 0.38758212327957153
+  - -1.0110478401184082
+  - -0.5558429956436157
+  - -1.4819326400756836
+  - 0.26986247301101685
+  - 2.3095507621765137
+  - 0.5701627135276794
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-coarse-distant--close__00002__00003__10-60-249-238-402d0a__189e238edadc83e6__d51__d9

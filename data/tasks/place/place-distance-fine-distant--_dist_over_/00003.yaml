@@ -1,0 +1,70 @@
+sentence: place the book in an available slot on the shelf that is more than 120cm
+  away from the apex of the Juniperus communis.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <dist_over>=1.2
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00067.yaml
+template_id: place-distance-fine-distant--<dist_over>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 357.69158213752553
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.341904909093315
+    - 0.7114262970284906
+    - 0.188601759258064
+    focus:
+    - -0.15607629671792905
+    - 2.4860972219304847
+    - -0.14300000000000002
+  robot_js:
+  - 1.4090977907180786
+  - 0.99185711145401
+  - 0.5592746138572693
+  - -0.14829769730567932
+  - -1.7554677724838257
+  - 0.35354331135749817
+  - -0.07683287560939789
+  - 0.5299502015113831
+  - 2.3339643478393555
+  - 1.5332541465759277
+  - 0.03999992087483406
+  - 0.039755236357450485
+  grasped:
+    name: book_1
+    grasped_pos:
+    - -0.02548136597069002
+    - 1.2899531261555832
+    - 0.8573858101235585
+    grasped_ori:
+    - 0.9048941799345642
+    - 0.15249418150458316
+    - 0.14010070984290535
+    - 0.37186535040161206
+uid: place-distance-fine-distant--<dist_over>__00003__00067__10-60-249-238-402d0a__189e75e2217af57a__2375__44
+split_info: direct

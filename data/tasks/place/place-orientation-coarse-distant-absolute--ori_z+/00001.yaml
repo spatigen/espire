@@ -1,0 +1,70 @@
+sentence: find an available compartment on the shelf, located above the apex of the
+  Magnolia sieboldii, and put the book inside.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - ori_z+
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00022.yaml
+template_id: place-orientation-coarse-distant-absolute--ori_z+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 61.65587224533124
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.374920778013722
+    - 0.7135255182926021
+    - 0.15800411633063893
+    focus:
+    - 0.3863169277812519
+    - 2.5334724306513947
+    - 0.0259999999999998
+  robot_js:
+  - 0.8379384875297546
+  - 0.5870540142059326
+  - 0.02488020993769169
+  - 0.6545864939689636
+  - -0.4155608117580414
+  - 0.8715220093727112
+  - -1.9491331577301025
+  - -0.31953510642051697
+  - 3.5535061359405518
+  - -0.3893502950668335
+  - 0.03999999910593033
+  - 0.0397556908428669
+  grasped:
+    name: book_1
+    grasped_pos:
+    - 0.19141238075152994
+    - 1.2691426602127307
+    - 0.8576102848386614
+    grasped_ori:
+    - 0.6605637291914428
+    - 0.0030149605007812608
+    - -0.17052132132421094
+    - 0.7311422219128904
+uid: place-orientation-coarse-distant-absolute--ori_z+__00001__00022__10-60-249-238-402d0a__189e354729ecf46d__4a51__7a
+split_info: direct

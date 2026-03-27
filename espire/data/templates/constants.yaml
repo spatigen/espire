@@ -1,0 +1,76 @@
+C_pick:
+  value: [grab, take, fetch]
+
+C_place:
+  value: [place, put, position, set]
+
+C_book:
+  value: [book]
+
+C_slot:
+  value: [slot, bin, compartment]
+  
+C_region:
+  value: [region, space, spot]
+
+C_near:
+  value:
+    [
+      Rubik's cube,
+      Armento Rider,
+      picture frame,
+      geosphere sculpture,
+      ceramic jar,
+      pillar bookend,
+      Newton's cradle,
+      bicycle sculpture,
+      succulents,
+      Pagoda statue,
+      alarm clock,
+      teddy bear,
+    ]
+
+C_distant:
+  value:
+    [
+      mirror,
+      cheval mirror,
+      lamp,
+      floor lamp,
+      portrait of Cecilia Gallerani,
+      Lady with an Ermine,
+      portrait of Lisa del Giocondo,
+      Mona Lisa,
+      Adoration of the Magi,
+      plant,
+      floor plant,
+      Magnolia sieboldii,
+      Philadelphus shrub,
+      Juniperus communis,
+      copper scale,
+      copper balance scale,
+      copper weighing scale,
+      decorative disk,
+      marble bust,
+    ]
+
+C_approx:
+  value: [about, around, approximately, roughly]
+
+C_part:
+  value: [partially, partly]
+
+C_empty:
+  value: [empty, unoccupied]
+
+C_available:
+  value: [available]
+
+C_occupy:
+  value:
+    [
+      occupied,
+      utilized,
+      filled,
+      stocked,
+    ]

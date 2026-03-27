@@ -1,0 +1,112 @@
+sentence: find a book to the left of the Armento Rider on the table, and take it.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near_intrinsic>=on_table_deco_2
+    - ori_y+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00012.yaml
+template_id: pick-orientation-coarse-near-intrinsic--ori_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 354.65564101247844
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.05451641381576744
+    - 0.10840020174716525
+    - 0.5243471410390868
+    focus:
+    - 0.15303242439028186
+    - -0.11265326371623721
+    - -0.4174137559681942
+  robot_js:
+  - -0.4771175682544708
+  - 0.07832501828670502
+  - 0.001912211417220533
+  - 0.07282125949859619
+  - -0.4280964434146881
+  - 0.07784993201494217
+  - -1.1365545988082886
+  - 0.0187077559530735
+  - 2.4952099323272705
+  - 0.14754822850227356
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-near-intrinsic--ori_y+__00001__00012__10-60-249-238-402d0a__189e1e7862160b56__d51__45
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.6507439106828072
+    - 0.8702055777504718
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.31797724707123837
+    - 0.3525500080189163
+    - 0.35956136408857003
+    - 0.4022517753819252
+    - 0.40867228861421123
+    - 0.44264247019527325
+    - 0.45284383646124515
+    - 0.49284402930472127
+    - 0.8452043194401684
+    - 1.0738715625497055
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.5590776286107992
+    - 0.8182040741638233
+    - 1.076065554992217
+    - 1.3065684644144966
+    - 1.6

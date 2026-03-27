@@ -1,0 +1,105 @@
+sentence: from all books on the table, grab one that is less than 30cm away from the
+  picture frame.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_1
+    - <dist_within>=0.3
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00019.yaml
+template_id: pick-distance-fine-near--<dist_within>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 2.805755219149688
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.12753035866414564
+    - 0.11614540235485916
+    - 0.29059803025111486
+    focus:
+    - 0.17449692707062076
+    - -0.27298911896173533
+    - -0.34378801763964406
+  robot_js:
+  - -0.09579738974571228
+  - -0.01051337830722332
+  - 0.0018190040718764067
+  - -0.16077978909015656
+  - -1.0707341432571411
+  - -0.13616342842578888
+  - -0.8511115908622742
+  - -0.186112180352211
+  - 1.737061858177185
+  - 0.07260611653327942
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-fine-near--<dist_within>__00002__00019__10-60-249-238-402d0a__189e2010ca22cbae__d51__75
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.6351864386431352
+    - 0.9268786280541419
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.34402212452095343
+    - 0.5596793918950681
+    - 1.2248662026055046
+    - 1.394182130117554
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.6594943197906199
+    - 0.9064874500712347
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 1.6

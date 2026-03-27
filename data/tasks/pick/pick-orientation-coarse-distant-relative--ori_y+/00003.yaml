@@ -1,0 +1,54 @@
+sentence: grab a book on the table that is to the left of the lamp.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant_normal>=table_back_deco
+    - ori_y+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00018.yaml
+template_id: pick-orientation-coarse-distant-relative--ori_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 303.0577042657557
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.050114943891463426
+    - 0.13315474448295628
+    - 0.3649852397735196
+    focus:
+    - 0.14688493741666772
+    - 0.26060723862343216
+    - -0.3109762546452517
+  robot_js:
+  - -0.1912585198879242
+  - 0.36342954635620117
+  - 0.0016203977866098285
+  - 0.11724536120891571
+  - -0.9226725697517395
+  - -0.3254493176937103
+  - -1.4769130945205688
+  - 0.13387034833431244
+  - 2.3505682945251465
+  - -0.037442002445459366
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-distant-relative--ori_y+__00003__00018__10-60-249-238-402d0a__189e7926715449c2__351a__2a

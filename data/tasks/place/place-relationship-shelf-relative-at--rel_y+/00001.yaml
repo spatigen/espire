@@ -1,0 +1,88 @@
+sentence: find an available compartment on the left of the shelf, and position the
+  book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - shelf_rel
+    - rel_y+
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00095.yaml
+template_id: place-relationship-shelf-relative-at--rel_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 156.92166469245123
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.4201843214119985
+    - -0.7092935552254918
+    - 0.14517242885703152
+    focus:
+    - 0.42999647698155763
+    - -2.49224928320812
+    - -0.15300000000000002
+  robot_js:
+  - 1.6228564977645874
+  - -1.1135005950927734
+  - 0.05857911705970764
+  - -0.20563602447509766
+  - -0.8767394423484802
+  - -1.513580083847046
+  - -0.07407344877719879
+  - -0.16711615025997162
+  - 1.7897839546203613
+  - 1.0606493949890137
+  - 0.03999999538064003
+  - 0.03975491225719452
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.3924888316312837
+    - -1.283722857674428
+    - 0.9144770835896912
+    grasped_ori:
+    - -0.17746491265071596
+    - 0.8105174305699885
+    - 0.5437695118866783
+    - -0.12602546354852756
+uid: place-relationship-shelf-relative-at--rel_y+__00001__00095__10-60-249-238-402d0a__189e347e560ca1ab__4a51__53
+split_info: middle
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.0
+    - 0.216624824221141
+    - 0.46172753510561654
+    - 0.727
+    - 1.0913964281629982
+    - 1.3418119215736104
+    - 1.454
+  split_type: middle

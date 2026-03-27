@@ -1,0 +1,55 @@
+sentence: from the items on the table, find a book third farthest from you, and take
+  it.
+var_exprs:
+- - RelWith
+  - - book
+    - view
+    - <rank_far>=3
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00069.yaml
+template_id: pick-distance-coarse-viewer--<rank_far>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 279.5939856941812
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.1711210999958337
+    - 0.44796109811894214
+    - 0.4450191042589777
+    focus:
+    - 0.16367731508678424
+    - -0.15967974320001807
+    - -0.3558045447137773
+  robot_js:
+  - -0.28971776366233826
+  - 0.48870787024497986
+  - 0.01933755725622177
+  - -0.4219760596752167
+  - -0.9091020226478577
+  - -0.4496100842952728
+  - -1.359251618385315
+  - 0.3522101938724518
+  - 2.390573501586914
+  - 0.6512448787689209
+  - 0.03999999165534973
+  - 0.039999984204769135
+uid: pick-distance-coarse-viewer--<rank_far>__00001__00069__10-60-249-238-402d0a__189e1eeb8622bea0__d51__58

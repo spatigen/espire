@@ -1,0 +1,53 @@
+sentence: take a vertically-positioned book from the table.
+var_exprs:
+- - HasAttr
+  - - book
+    - vertical
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00099.yaml
+template_id: pick-orientation-coarse-pose--vertical
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 32.52305350520722
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.07978553740353123
+    - 0.1188136474363626
+    - 0.38260024991291064
+    focus:
+    - 0.28504558538078206
+    - -0.09810101211191857
+    - -0.3056216715249789
+  robot_js:
+  - -0.22560201585292816
+  - 0.48565706610679626
+  - 0.14030498266220093
+  - 0.17866794764995575
+  - -0.8503866195678711
+  - -0.7217511534690857
+  - -1.3795851469039917
+  - -0.02713519148528576
+  - 2.3439598083496094
+  - 0.8620786070823669
+  - 0.03999999910593033
+  - 0.03999998793005943
+uid: pick-orientation-coarse-pose--vertical__00002__00099__10-60-249-238-402d0a__189e215d62908857__d51__99

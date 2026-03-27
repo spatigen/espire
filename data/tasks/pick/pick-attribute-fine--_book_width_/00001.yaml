@@ -1,0 +1,53 @@
+sentence: from the table, take a book approximately 22cm wide.
+var_exprs:
+- - HasAttr
+  - - book
+    - <book_width>=0.22
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00004.yaml
+template_id: pick-attribute-fine--<book_width>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 348.0066121977168
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.08620640048650396
+    - 0.4402201639242239
+    - 0.2161968515278283
+    focus:
+    - 0.21077386982583812
+    - -0.2542512318444279
+    - -0.39891065448115204
+  robot_js:
+  - -0.292755126953125
+  - 0.5974494814872742
+  - 0.001624113181605935
+  - -0.2531212568283081
+  - -1.0821305513381958
+  - -0.3578171133995056
+  - -2.4110145568847656
+  - -0.1914631724357605
+  - 3.7384097576141357
+  - 0.4279443323612213
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-attribute-fine--<book_width>__00001__00004__10-60-249-238-402d0a__189e20f8a906c9bb__d51__88

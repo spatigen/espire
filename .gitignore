@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+.venv*/
+.env.*
+logs/
+.vscode/
+.thumbs/
+.worktrees/
+
+# Ignore locally dropped real assets on top of the tracked placeholder tree.
+espire/data/assets/**
+!espire/data/assets/README.md

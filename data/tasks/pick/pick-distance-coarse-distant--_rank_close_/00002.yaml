@@ -1,0 +1,54 @@
+sentence: from the table, take a book second closest to the portrait of Cecilia Gallerani.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant>=table_back_deco
+    - <rank_close>=2
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00080.yaml
+template_id: pick-distance-coarse-distant--<rank_close>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 170.69133858157198
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.1174974692613735
+    - -0.23903168768816696
+    - 0.10096107921727016
+    focus:
+    - 0.1737863325388238
+    - -0.2077651443737554
+    - -0.4994488745939323
+  robot_js:
+  - -0.24663382768630981
+  - -0.10270849615335464
+  - 0.025425801053643227
+  - -0.2195013165473938
+  - -1.5922648906707764
+  - 0.1361200213432312
+  - -2.5123000144958496
+  - 0.26503416895866394
+  - 2.7903518676757812
+  - 0.49431172013282776
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-coarse-distant--<rank_close>__00002__00080__10-60-249-238-402d0a__189e22421288d948__d51__b2

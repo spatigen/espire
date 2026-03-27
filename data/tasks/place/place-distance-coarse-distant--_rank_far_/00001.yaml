@@ -1,0 +1,70 @@
+sentence: from all available compartments on the shelf, find one that is second farthest
+  from the top of the decorative disk, and put the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <rank_far>=2
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00033.yaml
+template_id: place-distance-coarse-distant--<rank_far>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 170.71860288852113
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.979297898263139
+    - 0.7040354763149728
+    - 0.37371159006684396
+    focus:
+    - -0.11066843283839206
+    - 2.5712019769647063
+    - -0.14300000000000002
+  robot_js:
+  - 0.32227328419685364
+  - 1.324654221534729
+  - 0.0017348864348605275
+  - 0.6158577799797058
+  - -0.8592597246170044
+  - -0.5454219579696655
+  - -0.9192428588867188
+  - 0.8366344571113586
+  - 1.1797055006027222
+  - 1.5770800113677979
+  - 0.03987142816185951
+  - 0.039999786764383316
+  grasped:
+    name: book_5
+    grasped_pos:
+    - -0.1668608264082337
+    - 1.3034795242979484
+    - 0.9749719143214401
+    grasped_ori:
+    - 0.5710305476671049
+    - 0.015469094798508248
+    - -0.1284711536624502
+    - -0.8106663823138099
+uid: place-distance-coarse-distant--<rank_far>__00001__00033__10-60-249-238-402d0a__189e34afbbf9ad46__4a51__5b
+split_info: direct

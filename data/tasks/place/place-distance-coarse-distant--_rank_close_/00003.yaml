@@ -1,0 +1,87 @@
+sentence: place the book in an available compartment on the shelf that is second closest
+  to the crown of the plant.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <rank_close>=2
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00007.yaml
+template_id: place-distance-coarse-distant--<rank_close>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 89.56939065935241
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.8396982799277422
+    - -0.7141199707260992
+    - 0.2453513039330315
+    focus:
+    - 0.16978937674654446
+    - -2.425190294655312
+    - -0.15300000000000002
+  robot_js:
+  - 0.07434163242578506
+  - -1.2368673086166382
+  - 0.001521463505923748
+  - -0.43476206064224243
+  - -0.7218695878982544
+  - 0.2786256968975067
+  - -1.2557847499847412
+  - -0.5121920704841614
+  - 1.6393173933029175
+  - -0.5096250772476196
+  - 0.03999999910593033
+  - 0.03975512459874153
+  grasped:
+    name: book_0
+    grasped_pos:
+    - -0.2093079219441471
+    - -1.305822278386604
+    - 0.9865120102499032
+    grasped_ori:
+    - 0.9155650188512542
+    - 0.11278926301548534
+    - 0.13321534337976468
+    - 0.3623160922351332
+uid: place-distance-coarse-distant--<rank_close>__00003__00007__10-60-249-238-402d0a__189e74bd4ff77cee__2375__17
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 0.14717835979173188
+    - 0.40448436807292854
+    - 1.3050005093238948
+    - 1.5576077294050235
+    - 1.772
+  split_type: direct

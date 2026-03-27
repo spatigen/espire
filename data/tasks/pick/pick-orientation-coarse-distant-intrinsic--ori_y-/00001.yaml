@@ -1,0 +1,55 @@
+sentence: from all books on the table, grab one that is to the right of the portrait
+  of Cecilia Gallerani.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant_intrinsic>=table_back_deco
+    - ori_y-
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00068.yaml
+template_id: pick-orientation-coarse-distant-intrinsic--ori_y-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 228.48848062135946
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.12762900721682313
+    - 0.26680418197218125
+    - 0.2897121751718492
+    focus:
+    - 0.10682224280522004
+    - 0.07524590586171737
+    - -0.48059078621495543
+  robot_js:
+  - -0.5107488036155701
+  - 0.27700138092041016
+  - 0.010534413158893585
+  - 0.15542234480381012
+  - -1.1039085388183594
+  - -0.35465726256370544
+  - -1.925557017326355
+  - 0.18174101412296295
+  - 2.6380326747894287
+  - -0.3565860688686371
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-distant-intrinsic--ori_y-__00001__00068__10-60-249-238-402d0a__189e211a081da8ea__d51__8d

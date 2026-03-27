@@ -1,0 +1,54 @@
+sentence: from the table, fetch a book 2m to 2.1m away from the Adoration of the Magi.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant>=table_back_deco
+    - <dist_range>=(2.0,2.1)
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00015.yaml
+template_id: pick-distance-fine-distant--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 256.0763258309593
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.07902201620296845
+    - 0.34159022637180325
+    - 0.5391640888561895
+    focus:
+    - 0.23272426599968282
+    - 0.09539913490936036
+    - -0.35028452075167915
+  robot_js:
+  - -0.37945932149887085
+  - 0.5443862080574036
+  - 0.33170315623283386
+  - 0.21065279841423035
+  - -0.8855892419815063
+  - -0.6828884482383728
+  - -1.8297035694122314
+  - -0.10658074915409088
+  - 2.8009393215179443
+  - 0.5503793358802795
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-fine-distant--<dist_range>__00003__00015__10-60-249-238-402d0a__189e7937636866ca__351a__2d

@@ -1,0 +1,54 @@
+sentence: grab a book to the right of the Newton's cradle on the table.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near_normal>=on_table_deco_2
+    - ori_y-
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00057.yaml
+template_id: pick-orientation-coarse-near-relative--ori_y-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 263.80247713727596
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.198009270539655
+    - 0.42516957374338504
+    - 0.5686596242083892
+    focus:
+    - 0.16028630318754994
+    - 0.3313304043589952
+    - -0.37853137158508776
+  robot_js:
+  - -0.08815892785787582
+  - 0.36272647976875305
+  - 0.18767757713794708
+  - -0.03948969393968582
+  - -0.765116810798645
+  - -0.2434990555047989
+  - -0.43232235312461853
+  - 0.3100067973136902
+  - 1.5397874116897583
+  - 0.02082153595983982
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-near-relative--ori_y-__00000__00057__10-60-249-238-402d0a__189e1bf60dc7d94f__d51__11

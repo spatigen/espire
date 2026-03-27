@@ -1,0 +1,70 @@
+sentence: from all available bins on the shelf, find one that is farthest from the
+  crown of the floor plant, and position the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - far
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00062.yaml
+template_id: place-distance-coarse-distant--far
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 241.12573045557568
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.9193520548284664
+    - 0.8689465716481628
+    - 0.20619647830385257
+    focus:
+    - -0.24816729415035477
+    - 2.4091094849646644
+    - -0.14300000000000002
+  robot_js:
+  - -0.2572918236255646
+  - 0.6925890445709229
+  - 0.22784040868282318
+  - 0.610232412815094
+  - 0.10310354083776474
+  - 0.4514142870903015
+  - -1.6499650478363037
+  - 0.21665093302726746
+  - 2.925478935241699
+  - 2.4074833393096924
+  - 0.03999999910593033
+  - 0.039755210280418396
+  grasped:
+    name: book_0
+    grasped_pos:
+    - -0.3204668938350288
+    - 1.3444267020200809
+    - 0.8495433179764041
+    grasped_ori:
+    - 0.24333418508191165
+    - 0.19837381746856184
+    - 0.14629569419199046
+    - 0.938101206040348
+uid: place-distance-coarse-distant--far__00001__00062__10-60-249-238-402d0a__189e3678cc431936__4a51__a3
+split_info: direct

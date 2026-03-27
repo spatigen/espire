@@ -1,0 +1,55 @@
+sentence: find a book on the table, located 160cm to 170cm away from the Adoration
+  of the Magi, and grab it.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant>=table_back_deco
+    - <dist_range>=(1.6,1.7)
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00069.yaml
+template_id: pick-distance-fine-distant--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 159.7904008600851
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.07097527264349024
+    - -0.39153959095857993
+    - 0.5689743783201091
+    focus:
+    - 0.12808598081101424
+    - 0.27509799433539484
+    - -0.47989678694393345
+  robot_js:
+  - -0.13383278250694275
+  - -0.0890212208032608
+  - 0.13019250333309174
+  - 0.48937225341796875
+  - -0.9297489523887634
+  - -0.33546143770217896
+  - -1.0528546571731567
+  - 0.46920090913772583
+  - 2.0104143619537354
+  - 0.17319919168949127
+  - 0.03999999165534973
+  - 0.039999984204769135
+uid: pick-distance-fine-distant--<dist_range>__00002__00069__10-60-249-238-402d0a__189e209a56cf9bb7__d51__7a

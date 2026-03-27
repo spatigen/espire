@@ -1,0 +1,77 @@
+sentence: put the book in a shelf compartment whose width is about 0.3m.
+var_exprs:
+- - HasAttr
+  - - cell
+    - <space_width>=0.29999999999999993
+grounding_var: var_0
+goal_exprs:
+- - AtSpace
+  - - var_0
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00079.yaml
+template_id: place-attribute-fine-dim--<space_width>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 30.196474741411123
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.3830144954091785
+    - -0.7506277146884119
+    - 0.15274879649709172
+    focus:
+    - 0.08906498665136546
+    - -2.403416433530752
+    - -0.15300000000000002
+  robot_js:
+  - 1.6571508646011353
+  - -1.0460574626922607
+  - 0.026518410071730614
+  - -0.0005852729664184153
+  - -1.051578402519226
+  - -1.1273635625839233
+  - -0.07411510497331619
+  - -0.4263363778591156
+  - 2.1274876594543457
+  - 1.5168451070785522
+  - 0.03999999910593033
+  - 0.036763932555913925
+  grasped:
+    name: book_1
+    grasped_pos:
+    - 0.41579290194454877
+    - -1.3442167237833629
+    - 0.882840653332615
+    grasped_ori:
+    - -0.5164779471111713
+    - 0.1536845362325463
+    - 0.2534632598574912
+    - 0.8033604230812166
+uid: place-attribute-fine-dim--<space_width>__00003__00079__10-60-249-238-402d0a__189e74f90f450a33__2375__21
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 1.772
+  split_type: direct

@@ -1,0 +1,71 @@
+sentence: from all books on the table, fetch one that is second closest to the bicycle
+  sculpture.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_2
+    - <rank_close>=2
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00010.yaml
+template_id: pick-distance-coarse-near--<rank_close>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 68.48772403120797
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.1099329515036429
+    - 0.42065120761499764
+    - 0.2502071135558517
+    focus:
+    - 0.24967972252502824
+    - -0.060921585162085845
+    - -0.31703899842668715
+  robot_js:
+  - -0.1046113669872284
+  - 0.2670544981956482
+  - 0.06816194951534271
+  - 0.2701062560081482
+  - -1.6104665994644165
+  - 0.11410748958587646
+  - -2.2964930534362793
+  - 0.007977665401995182
+  - 2.759443521499634
+  - 0.23916447162628174
+  - 0.039999984204769135
+  - 0.03999999910593033
+uid: pick-distance-coarse-near--<rank_close>__00002__00010__10-60-249-238-402d0a__189e2162c5d87394__d51__9a
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 0.5597902479781584
+    - 0.8048009189630899
+    - 1.0216730159685703
+    - 1.2857736298866378
+    - 1.772

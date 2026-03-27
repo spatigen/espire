@@ -1,0 +1,135 @@
+sentence: find an available space in the top row of the shelf, and place the book
+  inside.
+var_exprs:
+- - RelWith
+  - - space
+    - absolute
+    - shelf_z+
+- - HasAttr
+  - - space
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00089.yaml
+template_id: place-relationship-absolute-superlative--shelf_z+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 81.96145325517313
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.218087230822516
+    - -0.706836141426407
+    - 0.38840625942223794
+    focus:
+    - -0.06609262525270312
+    - -2.4618685945518792
+    - -0.019000000000000128
+  robot_js:
+  - 1.0256558656692505
+  - -1.1583179235458374
+  - 0.22576211392879486
+  - -0.24702014029026031
+  - -1.0077753067016602
+  - 0.24406249821186066
+  - -0.5050381422042847
+  - -2.323058843612671
+  - 1.3103811740875244
+  - 1.8551884889602661
+  - 0.038989242166280746
+  - 0.039025336503982544
+  grasped:
+    name: book_1
+    grasped_pos:
+    - -0.1254663806239833
+    - -1.228321679627913
+    - 1.0783712148902485
+    grasped_ori:
+    - 0.11786400330969743
+    - -0.44626106755434614
+    - 0.8857936161227823
+    - -0.04825770348029368
+uid: place-relationship-absolute-superlative--shelf_z+__00000__00089__10-60-249-238-402d0a__189e33d16c0cd844__4a51__39
+split_info: middle
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.1071372810982742
+    - 0.36261917864657406
+    - 0.45182976207457703
+    - 0.7924980814269401
+    - 0.8
+    - 1.2583250968259037
+    - 1.4632252243081048
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.1423042478752708
+    - 0.3999998189459392
+    - 0.7306122162160406
+    - 0.8
+    - 0.9180055181153274
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.32192773777673056
+    - 0.6212686419360823
+    - 0.8
+    - 1.0488163619731374
+    - 1.3466588164590798
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.1926321204590702
+    - 0.4482471526480898
+    - 0.8
+    - 1.3774756834313808
+    - 1.526130468658133
+    - 1.6
+  split_type: middle

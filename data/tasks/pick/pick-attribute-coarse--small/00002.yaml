@@ -1,0 +1,53 @@
+sentence: from the books on the table, fetch one that is small.
+var_exprs:
+- - HasAttr
+  - - book
+    - small
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00098.yaml
+template_id: pick-attribute-coarse--small
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 67.93795475431547
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.016633846856713763
+    - -0.32729851825882006
+    - 0.32737578203581363
+    focus:
+    - 0.19825024689748727
+    - -0.23149713603987504
+    - -0.4155411287599218
+  robot_js:
+  - -0.13859465718269348
+  - 0.025679364800453186
+  - 0.10279940813779831
+  - 0.7681253552436829
+  - -1.6284879446029663
+  - -0.5241085886955261
+  - -1.7045135498046875
+  - -0.8886467218399048
+  - 2.2205865383148193
+  - 1.2797062397003174
+  - 0.03999999910593033
+  - 0.03999999910593033
+uid: pick-attribute-coarse--small__00002__00098__10-60-249-238-402d0a__189e2362db4548cf__d51__d2

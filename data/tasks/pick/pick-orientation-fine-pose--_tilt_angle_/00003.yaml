@@ -1,0 +1,53 @@
+sentence: from the books on the table, fetch one that leans around 31.0 degrees.
+var_exprs:
+- - HasAttr
+  - - book
+    - <tilt_angle>=31.0
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00014.yaml
+template_id: pick-orientation-fine-pose--<tilt_angle>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 122.01717492104521
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.18324473945470499
+    - 0.09923579092595572
+    - 0.4777582081862397
+    focus:
+    - 0.14346070180070022
+    - -0.018562020775366117
+    - -0.4778190985856573
+  robot_js:
+  - -0.41685834527015686
+  - -0.01176766399294138
+  - 0.10206180065870285
+  - 0.05721326172351837
+  - -0.5874987840652466
+  - -0.07862545549869537
+  - -0.6708835363388062
+  - 0.1611693799495697
+  - 1.8100171089172363
+  - 0.09898307174444199
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-fine-pose--<tilt_angle>__00003__00014__10-60-249-238-402d0a__189e7b1db2bcf301__351a__43

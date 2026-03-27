@@ -1,0 +1,87 @@
+sentence: from the shelf, find an available compartment 1.2m to 1.8m away from the
+  top of the marble bust, and position the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <dist_range>=(1.2,1.8)
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00010.yaml
+template_id: place-distance-fine-distant--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 300.59912793056486
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.8516277795563598
+    - 0.6960028472379287
+    - 0.1440551013598088
+    focus:
+    - -0.25956402408587287
+    - 2.385305893391358
+    - -0.15300000000000002
+  robot_js:
+  - 0.21773098409175873
+  - 1.3325062990188599
+  - 0.28303882479667664
+  - -0.3698001503944397
+  - -0.733055055141449
+  - -1.207160234451294
+  - -2.4892327785491943
+  - 0.7802770137786865
+  - 0.9981657266616821
+  - 0.1283053159713745
+  - 0.03999998793005943
+  - 0.03999998793005943
+  grasped:
+    name: book_2
+    grasped_pos:
+    - -0.16226167643843825
+    - 1.2052944752858545
+    - 0.7778595919021744
+    grasped_ori:
+    - 0.05151142788395336
+    - 0.8615261141071577
+    - 0.47858033522214116
+    - 0.16149362293118566
+uid: place-distance-fine-distant--<dist_range>__00001__00010__10-60-249-238-402d0a__189e3701b3146de0__4a51__be
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 0.5597902479781584
+    - 0.8048009189630899
+    - 1.0216730159685703
+    - 1.2857736298866378
+    - 1.772
+  split_type: direct

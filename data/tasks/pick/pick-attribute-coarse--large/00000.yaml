@@ -1,0 +1,53 @@
+sentence: fetch a large book from the table.
+var_exprs:
+- - HasAttr
+  - - book
+    - large
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00049.yaml
+template_id: pick-attribute-coarse--large
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 222.92707413016768
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.004427958414098931
+    - -0.2111743768555212
+    - 0.4754422203404105
+    focus:
+    - 0.29099411538845577
+    - -0.09559696655872252
+    - -0.45970571925748127
+  robot_js:
+  - -0.7091686129570007
+  - -0.2536729872226715
+  - 0.26705828309059143
+  - -0.0020693044643849134
+  - -0.16780544817447662
+  - 0.3247644305229187
+  - -1.65397047996521
+  - 0.016414185985922813
+  - 3.6228039264678955
+  - 0.40212902426719666
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-attribute-coarse--large__00000__00049__10-60-249-238-402d0a__189e212c7b09c799__d51__91

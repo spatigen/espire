@@ -1,0 +1,54 @@
+sentence: take a book behind the bicycle sculpture on the table.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near_intrinsic>=on_table_deco_1
+    - ori_x-
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00021.yaml
+template_id: pick-orientation-coarse-near-intrinsic--ori_x-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 130.20401378958522
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.14860605368500424
+    - -0.32336254611406834
+    - 0.2574334032774437
+    focus:
+    - 0.2829481355579283
+    - 0.15242360442198521
+    - -0.42308718489058017
+  robot_js:
+  - -0.6645734906196594
+  - 0.16802649199962616
+  - 0.10058050602674484
+  - 0.7116737365722656
+  - -0.9903841018676758
+  - -1.1189327239990234
+  - -1.7523545026779175
+  - 0.9661148190498352
+  - 2.383820056915283
+  - -1.0657614469528198
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-near-intrinsic--ori_x-__00003__00021__10-60-249-238-402d0a__189e774b61ec36f8__351a__2

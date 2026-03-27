@@ -1,0 +1,46 @@
+template:
+  [
+    "[A1] the book in an [P1] [O1] among the ones [R1] you.",
+    "from all [P1] [O1]s on the shelf, find one that is [R1] you and [A1] the book inside.",
+    "find an [P1] [O1] [R1] you, and [A1] the book inside."
+  ]
+params:
+  P1:
+    refer: C_available
+    key: available
+  R1:
+    value:
+      [
+        within <1> of,
+        less than <1> away from,
+        more than <1> away from,
+        <1> to <2> away from,
+        <C_approx> <1> away from,
+      ]
+    key: [<dist_within>, <dist_within>, <dist_over>, <dist_range>, <dist_equal>]
+  O1:
+    refer: C_slot
+    key: cell
+  A1:
+    refer: C_place
+    key: place
+
+core_param: R1
+
+init:
+  var:
+    - def: HasAttr(O1, P1)
+    - def: RelWith(O1, view, R1, var_0)
+
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [horizontal, vertical, tilted]
+
+scene_requirements:
+  - has_slot
+
+grounding: var_1
+
+goal:
+  - AtSpace(var_1)

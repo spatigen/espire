@@ -1,0 +1,54 @@
+sentence: grab a book on the table that is at 12 o'clock of the cheval mirror.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant_intrinsic>=table_back_deco
+    - <oclock>=12
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00067.yaml
+template_id: pick-orientation-fine-distant-intrinsic--<oclock>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 76.34458979269931
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.14359921878850668
+    - 0.1107658383976733
+    - 0.308069914301927
+    focus:
+    - 0.11264577245277485
+    - -0.1340507152369952
+    - -0.49643549073576
+  robot_js:
+  - -0.5281917452812195
+  - 0.11856897920370102
+  - 0.002627403475344181
+  - 0.0070090582594275475
+  - -0.71207594871521
+  - -0.17257286608219147
+  - -2.068160057067871
+  - 0.13533549010753632
+  - 3.7473905086517334
+  - 0.372854620218277
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-fine-distant-intrinsic--<oclock>__00002__00067__10-60-249-238-402d0a__189e21a0218aac64__d51__a2

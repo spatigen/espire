@@ -1,0 +1,36 @@
+back_panel: true
+base_height: 0.8
+col: 1
+column_panels:
+- - - 0
+    - 4
+- - - 0
+    - 4
+column_widths:
+- 1.6
+depth: 0.4
+has_bottom: true
+layout:
+- - 0
+- - 0
+- - 0
+- - 0
+row: 4
+row_heights:
+- 0.35
+- 0.35
+- 0.35
+- 0.24
+row_panels:
+- []
+- - - 0
+    - 1
+- - - 0
+    - 1
+- - - 0
+    - 1
+panel_layer:
+- 1
+- 1
+- 1
+- 1

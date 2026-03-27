@@ -1,0 +1,54 @@
+sentence: from the table, grab a book closest to the Adoration of the Magi.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant>=table_back_deco
+    - close
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00011.yaml
+template_id: pick-distance-coarse-distant--close
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 43.50391754013661
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.15414458131244713
+    - -0.42585059267713465
+    - 0.43759125305648405
+    focus:
+    - 0.2612738619375787
+    - -0.18166402379723046
+    - -0.41457581032329005
+  robot_js:
+  - -0.6119732856750488
+  - -0.7528903484344482
+  - 0.3656981885433197
+  - 0.5125203132629395
+  - -0.8054956793785095
+  - 0.10238899290561676
+  - -2.39262318611145
+  - -0.9048799276351929
+  - 3.0975699424743652
+  - 1.2472697496414185
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-coarse-distant--close__00001__00011__10-60-249-238-402d0a__189e23740e045f40__d51__d5

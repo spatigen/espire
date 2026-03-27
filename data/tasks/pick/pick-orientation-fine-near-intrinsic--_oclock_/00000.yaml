@@ -1,0 +1,70 @@
+sentence: take a book on the table that is at 2 o'clock of the picture frame.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near_intrinsic>=on_table_deco_2
+    - <oclock>=2
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00090.yaml
+template_id: pick-orientation-fine-near-intrinsic--<oclock>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 41.580243442489866
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.19001499607249972
+    - 0.3024870759678957
+    - 0.295550471710857
+    focus:
+    - 0.17787868955552488
+    - -0.010009102482905596
+    - -0.46602390172484554
+  robot_js:
+  - -0.09574487805366516
+  - 0.6142221093177795
+  - 0.018264969810843468
+  - 0.1600833237171173
+  - -1.520804762840271
+  - -0.6423904895782471
+  - -1.817049503326416
+  - 0.2667402923107147
+  - 2.6392428874969482
+  - -0.13271668553352356
+  - 0.03999999910593033
+  - 0.03999999910593033
+uid: pick-orientation-fine-near-intrinsic--<oclock>__00000__00090__10-60-249-238-402d0a__189e1f005f8aeaf6__d51__5b
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.0
+    - 0.28245868641021443
+    - 0.5722648300858851
+    - 1.0162125170601486
+    - 1.2380495760388868
+    - 1.454

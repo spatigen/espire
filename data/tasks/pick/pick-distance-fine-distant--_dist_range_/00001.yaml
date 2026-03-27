@@ -1,0 +1,54 @@
+sentence: from the table, take a book 1.8m to 2.1m away from the floor lamp.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant>=table_back_deco
+    - <dist_range>=(1.8,2.1)
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00025.yaml
+template_id: pick-distance-fine-distant--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 163.02417809582667
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.04870964397891009
+    - -0.04665911702055902
+    - 0.1045211095126859
+    focus:
+    - 0.2989653545419961
+    - -0.02737612166510678
+    - -0.45184119619390295
+  robot_js:
+  - -0.4994778335094452
+  - -0.01666034199297428
+  - 0.003312686225399375
+  - 0.4064902663230896
+  - -1.1248456239700317
+  - -0.30748462677001953
+  - -2.590191602706909
+  - 0.2097407728433609
+  - 3.7476441860198975
+  - 0.16806507110595703
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-fine-distant--<dist_range>__00001__00025__10-60-249-238-402d0a__189e1e07ec838bc1__d51__3f

@@ -1,0 +1,106 @@
+sentence: find a book to the left of the bicycle sculpture on the table, and take
+  it.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near_intrinsic>=on_table_deco_2
+    - ori_y+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00037.yaml
+template_id: pick-orientation-coarse-near-intrinsic--ori_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 295.3974578871282
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.03194368349262122
+    - -0.1788729810006755
+    - 0.32180586386388343
+    focus:
+    - 0.16344514279471367
+    - -0.13853203530513458
+    - -0.4340730735870809
+  robot_js:
+  - -0.16084010899066925
+  - 0.3166799545288086
+  - 0.002781778573989868
+  - 1.336838722229004
+  - -1.3444260358810425
+  - 0.12796685099601746
+  - -1.0609853267669678
+  - -0.9847642183303833
+  - 1.7816931009292603
+  - -0.014035703614354134
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-near-intrinsic--ori_y+__00003__00037__10-60-249-238-402d0a__189e777d3836be82__351a__9
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.6731477282838114
+    - 0.922851465210565
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.0667452929194702
+    - 0.4105813000887051
+    - 0.6441879367951239
+    - 0.9148683469924631
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.03585280313923993
+    - 0.18046792567146525
+    - 1.3059678255047542
+    - 1.4749606427544983
+    - 1.6

@@ -1,0 +1,87 @@
+sentence: find an available bin on the shelf, located more than 50cm away from the
+  Newton's cradle, and place the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_2
+    - <dist_over>=0.5
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00071.yaml
+template_id: place-distance-fine-near--<dist_over>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 325.40555323766995
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.295672480127269
+    - 0.8091469355296466
+    - 0.35116739009654174
+    focus:
+    - -0.00028354049542432536
+    - 2.5126089394442994
+    - -0.15300000000000002
+  robot_js:
+  - 0.16731463372707367
+  - 1.3649989366531372
+  - 0.29807984828948975
+  - 1.5023069381713867
+  - -1.054071068763733
+  - -1.0462433099746704
+  - -1.3875019550323486
+  - 0.27860260009765625
+  - 1.4442627429962158
+  - 1.0937496423721313
+  - 0.03999999910593033
+  - 0.03975414112210274
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.03621874724721803
+    - 1.3441736956016948
+    - 1.010482104139498
+    grasped_ori:
+    - -0.12265326035979271
+    - -0.9858312514515825
+    - -0.028467476987755844
+    - -0.11082654979052406
+uid: place-distance-fine-near--<dist_over>__00001__00071__10-60-249-238-402d0a__189e33cd686b0d02__4a51__38
+split_info: direct
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.0
+    - 0.2859683920533831
+    - 0.5390886300121233
+    - 1.1625538479476898
+    - 1.340499106217374
+    - 1.454
+  split_type: direct

@@ -1,0 +1,101 @@
+sentence: grab a book on the table that is third closest to the alarm clock.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_1
+    - <rank_close>=3
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00070.yaml
+template_id: pick-distance-coarse-near--<rank_close>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 229.60111468718364
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.05523711920914254
+    - -0.3426992791496135
+    - 0.5803863711352342
+    focus:
+    - 0.16495720984373052
+    - -0.3129818617025577
+    - -0.39929631517072284
+  robot_js:
+  - -0.46150729060173035
+  - 0.08921173959970474
+  - 0.4347500801086426
+  - 0.6557191610336304
+  - -1.2788788080215454
+  - -0.7140414118766785
+  - -2.2074813842773438
+  - -0.014569154940545559
+  - 2.7418339252471924
+  - 0.3574962019920349
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-coarse-near--<rank_close>__00003__00070__10-60-249-238-402d0a__189e7892e3b8d814__351a__18
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.11460753067343835
+    - 0.39799441755595677
+    - 0.933874167961101
+    - 1.1132583007074421
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.836890565948548
+    - 0.9763223794575521
+    - 1.0974509044634575
+    - 1.1377451857260816
+    - 1.1482174183551401
+    - 1.1882846930479305
+    - 1.1979196842557986
+    - 1.2381303497585086
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.7821711459834184
+    - 1.0464158258576104
+    - 1.2567526667609052
+    - 1.5707717334414513

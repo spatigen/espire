@@ -1,0 +1,70 @@
+sentence: from all available compartments on the shelf, find one that is third farthest
+  from you and put the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - view
+    - <rank_far>=3
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00016.yaml
+template_id: place-distance-coarse-viewer--<rank_far>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 350.31837375340365
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.7704856962579898
+    - -0.7713268434166705
+    - 0.19174863642309936
+    focus:
+    - -0.029895324489273706
+    - -2.487052043490325
+    - -0.14300000000000002
+  robot_js:
+  - 0.824517548084259
+  - -1.123799204826355
+  - 0.15026265382766724
+  - -0.3004567623138428
+  - -1.1275252103805542
+  - -0.6678822040557861
+  - -0.31827250123023987
+  - -0.9376729130744934
+  - 1.2432137727737427
+  - 1.7403968572616577
+  - 0.03999991714954376
+  - 0.03999997302889824
+  grasped:
+    name: book_4
+    grasped_pos:
+    - -0.33732401629266906
+    - -1.3478111645441113
+    - 0.8069280252928437
+    grasped_ori:
+    - -0.6692908810348042
+    - -0.014096857357251621
+    - 0.22964144514044402
+    - -0.7064812820238859
+uid: place-distance-coarse-viewer--<rank_far>__00003__00016__10-60-249-238-402d0a__189e7434b5f3c120__2375__7
+split_info: view

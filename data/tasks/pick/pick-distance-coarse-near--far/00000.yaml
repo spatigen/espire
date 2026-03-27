@@ -1,0 +1,112 @@
+sentence: grab a book farthest from the Armento Rider on the table.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_2
+    - far
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00012.yaml
+template_id: pick-distance-coarse-near--far
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 271.61385935080676
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.07087142602123198
+    - 0.47379454933901444
+    - 0.5814192724452647
+    focus:
+    - 0.269837422461669
+    - -0.12123595616482583
+    - -0.4768028000778579
+  robot_js:
+  - -0.1141056939959526
+  - 0.3552137315273285
+  - 0.08755224198102951
+  - -0.3994373381137848
+  - -0.6583693623542786
+  - -0.37753981351852417
+  - -0.45662063360214233
+  - 0.19882991909980774
+  - 1.845642328262329
+  - 0.3413234055042267
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-coarse-near--far__00000__00012__10-60-249-238-402d0a__189e2005270c5615__d51__73
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.6507439106828072
+    - 0.8702055777504718
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.31797724707123837
+    - 0.3525500080189163
+    - 0.35956136408857003
+    - 0.4022517753819252
+    - 0.40867228861421123
+    - 0.44264247019527325
+    - 0.45284383646124515
+    - 0.49284402930472127
+    - 0.8452043194401684
+    - 1.0738715625497055
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.5590776286107992
+    - 0.8182040741638233
+    - 1.076065554992217
+    - 1.3065684644144966
+    - 1.6

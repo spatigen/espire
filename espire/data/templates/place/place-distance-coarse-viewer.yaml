@@ -1,0 +1,69 @@
+params:
+  R1: &R1_BASE
+    value: [closest to, farthest from, <1> closest to, <1> farthest from]
+    key: [close, far, <rank_close>, <rank_far>]
+  P1: &P1_BASE
+    refer: C_available
+    key: available
+  O1: &O1_BASE
+    refer: C_slot
+    key: cell
+  A1: &A1_BASE
+    refer: C_place
+    key: place
+
+groups:
+  - template:
+      [
+        "from all [P1] [O1]s on the shelf, find one that is [R1] you and [A1] the book inside.",
+        "find an [P1] [O1] [R1] you, and [A1] the book inside.",
+      ]
+    params:
+      R1: *R1_BASE
+      P1: *P1_BASE
+      O1: *O1_BASE
+      A1: *A1_BASE
+  - template:
+      [
+        "[A1] the book in a [R1] [P1] [O1] to you.",
+        "[A1] the book in an [P1] [O1] among the [R1] ones to you.",
+      ]
+    params:
+      R1:
+        value: [closest, <1> closest]
+        key: [close, <rank_close>]
+      P1: *P1_BASE
+      O1: *O1_BASE
+      A1: *A1_BASE
+  - template:
+      [
+        "[A1] the book in a [R1] [P1] [O1] from you.",
+        "[A1] the book in an [P1] [O1] among the [R1] ones from you.",
+      ]
+    params:
+      R1:
+        value: [farthest, <1> farthest]
+        key: [far, <rank_far>]
+      P1: *P1_BASE
+      O1: *O1_BASE
+      A1: *A1_BASE
+
+core_param: R1
+
+init:
+  var:
+    - def: HasAttr(O1, P1)
+    - def: RelWith(O1, view, R1, var_0)
+
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [horizontal, vertical, tilted]
+
+scene_requirements:
+  - has_slot
+
+grounding: var_1
+
+goal:
+  - AtSpace(var_1)

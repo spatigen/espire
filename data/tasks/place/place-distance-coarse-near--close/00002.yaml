@@ -1,0 +1,87 @@
+sentence: find an available bin on the shelf, located closest to the Pagoda statue,
+  and place the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_2
+    - close
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00010.yaml
+template_id: place-distance-coarse-near--close
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 230.22751220054033
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.3549384210504456
+    - 0.7623577894194127
+    - 0.3150147429178063
+    focus:
+    - -0.21301930069399594
+    - 2.4754735203390488
+    - -0.15300000000000002
+  robot_js:
+  - 0.5236181020736694
+  - 1.5899665355682373
+  - 0.5775762796401978
+  - -0.346249520778656
+  - 0.0775984600186348
+  - -0.9162340760231018
+  - -1.8488248586654663
+  - -0.5358285903930664
+  - 0.8624264597892761
+  - 1.5724847316741943
+  - 0.039999984204769135
+  - 0.03999997675418854
+  grasped:
+    name: book_2
+    grasped_pos:
+    - -0.0003103836407054583
+    - 1.2436516319776072
+    - 1.0098584794695564
+    grasped_ori:
+    - -0.3832247206508953
+    - -0.14839043770348745
+    - 0.15150699911436422
+    - 0.8989798221871117
+uid: place-distance-coarse-near--close__00002__00010__10-60-249-238-402d0a__189e3759b65c24b5__4a51__cc
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 0.5597902479781584
+    - 0.8048009189630899
+    - 1.0216730159685703
+    - 1.2857736298866378
+    - 1.772
+  split_type: direct

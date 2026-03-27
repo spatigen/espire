@@ -1,0 +1,55 @@
+sentence: find a book to the left of the portrait of Lisa del Giocondo from the table,
+  and fetch it.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant_intrinsic>=table_back_deco
+    - ori_y+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00074.yaml
+template_id: pick-orientation-coarse-distant-intrinsic--ori_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 266.6136684735346
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.035424928544727674
+    - 0.03445625325398972
+    - 0.24415775715962718
+    focus:
+    - 0.22856411265575816
+    - 0.25354148262198284
+    - -0.3722988728236425
+  robot_js:
+  - -0.06599616259336472
+  - -0.8223783373832703
+  - 0.19083809852600098
+  - -1.0561658143997192
+  - -1.371283769607544
+  - 1.053826093673706
+  - -0.4870935082435608
+  - -0.25336071848869324
+  - 2.1674344539642334
+  - 1.9671269655227661
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-distant-intrinsic--ori_y+__00003__00074__10-60-249-238-402d0a__189e7a1d77f17e15__351a__3a

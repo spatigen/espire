@@ -1,0 +1,87 @@
+sentence: find an available slot in the third rightmost column of the shelf, and position
+  the book inside.
+var_exprs:
+- - RelWith
+  - - cell
+    - shelf_rel
+    - <rank_shelf_y->=3
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00011.yaml
+template_id: place-relationship-shelf-relative-superlative--<rank_shelf_y->
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 145.21007611950972
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.6064438495147638
+    - -0.7023403398162826
+    - 0.17402713894760735
+    focus:
+    - -0.0825729787142119
+    - -2.4587508040184995
+    - -0.15300000000000002
+  robot_js:
+  - 0.07657600939273834
+  - -1.5703716278076172
+  - 0.07538926601409912
+  - -0.516352653503418
+  - -1.1089049577713013
+  - 1.3643641471862793
+  - -0.8186311721801758
+  - -1.1406378746032715
+  - 0.9115365147590637
+  - 0.2597966194152832
+  - 0.03999999910593033
+  - 0.03975529596209526
+  grasped:
+    name: book_1
+    grasped_pos:
+    - -0.6045700211537555
+    - -1.2112789413823704
+    - 0.8723164562332142
+    grasped_ori:
+    - 0.06817531323422585
+    - 0.9025875237688907
+    - 0.3443102868502342
+    - 0.24927558037494765
+uid: place-relationship-shelf-relative-superlative--<rank_shelf_y->__00003__00011__10-60-249-238-402d0a__189e75ad85e4a1b0__2375__3b
+split_info: middle
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.01865498406047733
+    - 0.3482632587788635
+    - 0.727
+    - 0.99921490619811
+    - 1.2905534353750465
+    - 1.454
+  split_type: middle

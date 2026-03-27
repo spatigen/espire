@@ -1,0 +1,70 @@
+sentence: put the book in an available bin on the shelf that is directly below the
+  Rubik's cube.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_2
+    - ori_z-i
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00064.yaml
+template_id: place-orientation-coarse-near-relative-slot--ori_z-i
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 93.25093740390325
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.8857535035023103
+    - -0.7906586556395563
+    - 0.3762519962913915
+    focus:
+    - -0.21380574665424995
+    - -2.50736115616328
+    - 0.0259999999999998
+  robot_js:
+  - 0.1532711535692215
+  - -0.8938189148902893
+  - 0.11125649511814117
+  - -0.8842325806617737
+  - -0.12196090817451477
+  - -0.12167447060346603
+  - -1.2759308815002441
+  - -0.660667359828949
+  - 2.7128849029541016
+  - -0.31134510040283203
+  - 0.03999999910593033
+  - 0.03975530341267586
+  grasped:
+    name: book_7
+    grasped_pos:
+    - -0.07733500651567028
+    - -1.4353517684398396
+    - 1.091553503624819
+    grasped_ori:
+    - 0.03966099333782687
+    - 0.9866111759250324
+    - 0.1503990346441377
+    - -0.04904613670201908
+uid: place-orientation-coarse-near-relative-slot--ori_z-i__00003__00064__10-60-249-238-402d0a__189e7548ff65e329__2375__2b
+split_info: direct

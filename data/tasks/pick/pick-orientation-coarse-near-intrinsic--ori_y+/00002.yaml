@@ -1,0 +1,99 @@
+sentence: find a book to the left of the bicycle sculpture on the table, and take
+  it.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near_intrinsic>=on_table_deco_2
+    - ori_y+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00047.yaml
+template_id: pick-orientation-coarse-near-intrinsic--ori_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 158.00834547941164
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.09790828472235225
+    - 0.3029698950853137
+    - 0.2718767743779742
+    focus:
+    - 0.13503142774416294
+    - 0.03721929449356659
+    - -0.3831604396217827
+  robot_js:
+  - -0.08801606297492981
+  - -0.36723577976226807
+  - 0.23819923400878906
+  - -0.04549049213528633
+  - -1.360996127128601
+  - 1.1481801271438599
+  - -1.6647940874099731
+  - -0.48577451705932617
+  - 1.6883946657180786
+  - 1.3406380414962769
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-near-intrinsic--ori_y+__00002__00047__10-60-249-238-402d0a__189e1f6a383f516a__d51__60
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.8268304309070895
+    - 1.120322910472301
+    - 1.256292246735588
+    - 1.5065471663985923
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.5106617181530897
+    - 0.5797780526100546
+    - 0.9294087550865734
+    - 1.2178518874100948
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.21162308979551797
+    - 0.4839531611878195
+    - 1.187071158955466
+    - 1.3641002992569917
+    - 1.6

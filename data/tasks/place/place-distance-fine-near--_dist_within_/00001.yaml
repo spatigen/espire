@@ -1,0 +1,70 @@
+sentence: find an available compartment on the shelf, located less than 0.9m away
+  from the teddy bear, and put the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_1
+    - <dist_within>=0.9
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00057.yaml
+template_id: place-distance-fine-near--<dist_within>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 97.40884943276926
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.3827920175007444
+    - -0.8789585541671858
+    - 0.2594778760822236
+    focus:
+    - 0.16105453141215206
+    - -2.4623700969709374
+    - 0.0259999999999998
+  robot_js:
+  - 0.30426740646362305
+  - -1.1827459335327148
+  - 0.20384177565574646
+  - -0.15098389983177185
+  - -0.09379569441080093
+  - -0.16094525158405304
+  - -1.5026752948760986
+  - -1.0727139711380005
+  - 2.3351006507873535
+  - -0.0462469719350338
+  - 0.03999999910593033
+  - 0.039755284786224365
+  grasped:
+    name: book_4
+    grasped_pos:
+    - 0.4014852566138302
+    - -1.5050374633342032
+    - 0.9802887471612645
+    grasped_ori:
+    - -0.28659464580423955
+    - 0.19804191167345064
+    - -0.06709485386169116
+    - 0.9349551811730582
+uid: place-distance-fine-near--<dist_within>__00001__00057__10-60-249-238-402d0a__189e364a88f5225b__4a51__9c
+split_info: direct

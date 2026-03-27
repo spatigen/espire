@@ -1,0 +1,70 @@
+sentence: from all available slots on the shelf, find one that is more than 170cm
+  away from the apex of the Philadelphus shrub, and position the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <dist_over>=1.7
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00009.yaml
+template_id: place-distance-fine-distant--<dist_over>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 118.54361858469365
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.2101648391485302
+    - -0.7831864472508803
+    - 0.31094488104083085
+    focus:
+    - 0.028239870744171627
+    - -2.566717374492496
+    - 0.0259999999999998
+  robot_js:
+  - 0.09694381803274155
+  - -1.2098913192749023
+  - 0.17917785048484802
+  - -0.2633281350135803
+  - 0.13320429623126984
+  - 0.4350206255912781
+  - -1.4644432067871094
+  - -1.8829692602157593
+  - 1.6288708448410034
+  - 0.3124927878379822
+  - 0.03999996557831764
+  - 0.039754968136548996
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.25090684573599975
+    - -1.383571182036035
+    - 0.9550135966063032
+    grasped_ori:
+    - 0.08029570937618302
+    - -0.23094892626583902
+    - -0.1508757960356445
+    - -0.9578369833552276
+uid: place-distance-fine-distant--<dist_over>__00002__00009__10-60-249-238-402d0a__189e3776548b4ce2__4a51__d2
+split_info: direct

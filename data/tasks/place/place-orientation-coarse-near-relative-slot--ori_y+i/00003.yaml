@@ -1,0 +1,70 @@
+sentence: find an available compartment on the shelf, located immediately to the left
+  of the Rubik's cube, and place the book inside.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_2
+    - ori_y+i
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00064.yaml
+template_id: place-orientation-coarse-near-relative-slot--ori_y+i
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 117.01554053364269
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.5454054932274905
+    - -0.7259241275435895
+    - 0.18822233044247216
+    focus:
+    - -0.2633070153418331
+    - -2.41649197610387
+    - 0.0259999999999998
+  robot_js:
+  - 1.2586896419525146
+  - -0.5135642290115356
+  - 0.3682258129119873
+  - 0.9563791751861572
+  - -1.4125099182128906
+  - -0.969723105430603
+  - -0.17982721328735352
+  - -0.2347402125597
+  - 3.2568247318267822
+  - 0.34359392523765564
+  - 0.03999999910593033
+  - 0.039755307137966156
+  grasped:
+    name: book_5
+    grasped_pos:
+    - 0.22002974341438983
+    - -1.3372637500385316
+    - 0.880935970697115
+    grasped_ori:
+    - -0.8741849151354874
+    - 0.01683320015048213
+    - -0.11488079707915441
+    - -0.47150798506993774
+uid: place-orientation-coarse-near-relative-slot--ori_y+i__00003__00064__10-60-249-238-402d0a__189e75a337dbfeaa__2375__39
+split_info: direct

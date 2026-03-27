@@ -1,0 +1,53 @@
+params:
+  O1: &O1_BASE
+    refer: C_slot
+    key: cell
+  A1: &A1_BASE
+    refer: C_place
+    key: place
+
+groups:
+  - template:
+      [
+        "[A1] the book in an [P1] [O1] on the shelf.",
+        "from all [P1] [O1]s on the shelf, find one and [A1] the book inside.",
+        "find an [P1] [O1] on the shelf, and [A1] the book inside.",
+      ]
+    params:
+      P1:
+        refer: C_empty
+        key: empty
+      O1: *O1_BASE
+      A1: *A1_BASE
+  - template:
+      [
+        "[A1] the book in a [P1] [O1] on the shelf.",
+        "from all [P1] [O1]s on the shelf, find one and [A1] the book inside.",
+        "find a [P1] [O1] on the shelf, and [A1] the book inside.",
+      ]
+    params:
+      P1:
+        value: ["<C_part> <C_occupy>"]
+        key: non-empty
+      O1: *O1_BASE
+      A1: *A1_BASE
+
+core_param: P1
+
+init:
+  var:
+    - def: HasAttr(O1, P1)
+
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [horizontal, vertical, tilted]
+
+scene_requirements:
+  - has_slot
+  - has_empty
+  
+grounding: var_0
+
+goal:
+  - AtSpace(var_0)

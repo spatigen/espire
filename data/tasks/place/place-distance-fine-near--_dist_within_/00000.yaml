@@ -1,0 +1,87 @@
+sentence: from all available bins on the shelf, find one that is less than 0.9m away
+  from the teddy bear, and place the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_1
+    - <dist_within>=0.9
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00030.yaml
+template_id: place-distance-fine-near--<dist_within>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 160.00915697233242
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.1694298884998597
+    - -0.778516710527835
+    - 0.3068542680097843
+    focus:
+    - 0.1634089020432604
+    - -2.4332581283340478
+    - -0.15300000000000002
+  robot_js:
+  - 0.35863304138183594
+  - -0.8670027256011963
+  - 0.21805834770202637
+  - -0.7805561423301697
+  - -0.012062150053679943
+  - -0.0642775148153305
+  - -1.2484352588653564
+  - -0.46795395016670227
+  - 2.4625957012176514
+  - -0.1140754297375679
+  - 0.039999980479478836
+  - 0.03975532576441765
+  grasped:
+    name: book_2
+    grasped_pos:
+    - 0.3116817856242094
+    - -1.4091028741911562
+    - 1.0783581649776186
+    grasped_ori:
+    - -0.9655071220334615
+    - -0.1568666598369838
+    - 0.07373690688213266
+    - -0.19429801053460755
+uid: place-distance-fine-near--<dist_within>__00000__00030__10-60-249-238-402d0a__189e34999fc26002__4a51__57
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 0.13738660052925702
+    - 0.4060144539369748
+    - 0.8181081866889309
+    - 1.0339344507507149
+    - 1.772
+  split_type: direct

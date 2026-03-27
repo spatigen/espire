@@ -1,0 +1,120 @@
+sentence: set the book in an available spot in row 2.
+var_exprs:
+- - RelWith
+  - - space
+    - absolute
+    - <rank_shelf_z>=2
+- - HasAttr
+  - - space
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00054.yaml
+template_id: place-relationship-absolute-superlative--<rank_shelf_z>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 106.52755730596058
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.5637108344479724
+    - -0.7638079459264384
+    - 0.29141509055488934
+    focus:
+    - 0.33709016401707015
+    - -2.4593449183075684
+    - -0.14300000000000002
+  robot_js:
+  - 1.313992977142334
+  - -0.5665900111198425
+  - 0.6275888085365295
+  - 1.2047688961029053
+  - -1.7591065168380737
+  - 0.5763111710548401
+  - -0.6261308789253235
+  - -0.5700615048408508
+  - 3.4502668380737305
+  - -0.4232517182826996
+  - 0.03999999910593033
+  - 0.03975329548120499
+  grasped:
+    name: book_3
+    grasped_pos:
+    - 0.26111889674465333
+    - -1.3992604765928
+    - 0.9560740424969533
+    grasped_ori:
+    - 0.06928149060546324
+    - -0.3908205093456041
+    - 0.9018390566872079
+    - -0.1707211772682428
+uid: place-relationship-absolute-superlative--<rank_shelf_z>__00002__00054__10-60-249-238-402d0a__189e35cca5987518__4a51__8e
+split_info: middle
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.8
+    - 0.905668049520753
+    - 1.15647587731833
+    - 1.2697694034798606
+    - 1.5852952991967826
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.07758192690163894
+    - 0.38682732549346494
+    - 0.8
+    - 0.9817584667789329
+    - 1.0190014085504797
+    - 1.0385161046411486
+    - 1.058603619664399
+    - 1.2322598896534227
+    - 1.4052907976915232
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.33425903992038297
+    - 0.5798927831553063
+    - 0.8
+    - 1.4219633450226918
+    - 1.5327462797764777
+    - 1.6
+  split_type: middle

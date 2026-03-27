@@ -1,0 +1,51 @@
+params:
+  P1: &P1_BASE
+    value: [<C_approx> <1>]
+    key: <space_altitude>
+  O1: &O1_BASE
+    refer: C_slot
+    key: cell
+  A1: &A1_BASE
+    refer: C_place
+    key: place
+
+groups:
+  - template:
+      [
+        "[A1] the book in a shelf [O1] at [P1] high.",
+        "[A1] the book in a shelf [O1] at [P1] elevation.",
+      ]
+    params:
+      P1: *P1_BASE
+      O1: *O1_BASE
+      A1: *A1_BASE
+  - template:
+      [
+        "[A1] the book in a shelf [O1] [P1] above the floor.",
+        "[A1] the book in a shelf [O1] [P1] from the floor.",
+      ]
+    params:
+      P1:
+        <<: *P1_BASE
+        value: [<C_approx> <1>, located <C_approx> <1>]
+      O1: *O1_BASE
+      A1: *A1_BASE
+
+core_param: P1
+
+init:
+  var:
+    - def: HasAttr(O1, P1)
+
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [horizontal, vertical, tilted]
+
+scene_requirements:
+  - has_slot
+
+grounding: var_0
+
+goal:
+  - AtSpace(var_0)

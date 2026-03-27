@@ -1,0 +1,110 @@
+sentence: find a book in front of the Newton's cradle on the table, and fetch it.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near_normal>=on_table_deco_2
+    - ori_x-
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00038.yaml
+template_id: pick-orientation-coarse-near-relative--ori_x-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 322.1541084254836
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.06770575294662207
+    - -0.30412602216745355
+    - 0.159226360482982
+    focus:
+    - 0.13519094090163464
+    - 0.2737548160843529
+    - -0.305175135506043
+  robot_js:
+  - -0.1263066679239273
+  - -0.4738955795764923
+  - 0.0286503154784441
+  - 0.5636337399482727
+  - -0.8773658275604248
+  - 1.0787370204925537
+  - -1.5518287420272827
+  - -0.824465811252594
+  - 1.425708293914795
+  - 2.1804113388061523
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-near-relative--ori_x-__00002__00038__10-60-249-238-402d0a__189e21b7f1152f4a__d51__a4
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.424199240453636
+    - 0.6737624003493065
+    - 1.2285082866123833
+    - 1.5408925352998555
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.666394064907813
+    - 0.8552524485819923
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.4941702856878155
+    - 0.7103568611514243
+    - 1.2096415076347908
+    - 1.3578336686677244
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.29003234744209083
+    - 0.5110491706287051
+    - 1.316899164846892
+    - 1.478332557641891
+    - 1.6

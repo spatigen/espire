@@ -1,0 +1,113 @@
+sentence: find a book third closest to the Newton's cradle on the table, and fetch
+  it.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_1
+    - <rank_close>=3
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00032.yaml
+template_id: pick-distance-coarse-near--<rank_close>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 214.29393153195966
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.1838389267046785
+    - -0.4300816111010243
+    - 0.33661140973496284
+    focus:
+    - 0.2564597967022212
+    - -0.09350229693444717
+    - -0.4121226551993854
+  robot_js:
+  - -0.2283010333776474
+  - 0.04311050474643707
+  - 0.17930173873901367
+  - 0.7685837745666504
+  - -1.4258925914764404
+  - -0.4555465877056122
+  - -1.144710898399353
+  - -0.2272372543811798
+  - 1.7089283466339111
+  - 0.9470406770706177
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-coarse-near--<rank_close>__00001__00032__10-60-249-238-402d0a__189e20cfaaa27519__d51__80
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.4469738417501993
+    - 0.7449531488838101
+    - 0.8856448781579088
+    - 1.1800051145146166
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.07026484060916102
+    - 0.3385264229830973
+    - 1.27755833104439
+    - 1.4685508927663649
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.12891911460523447
+    - 0.3789434298994902
+    - 0.7692938797192915
+    - 0.9635388840220512
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.34617044074987163
+    - 0.627518645885012
+    - 1.0771688567000914
+    - 1.2248440402826606
+    - 1.6

@@ -1,0 +1,54 @@
+sentence: from the table, fetch a book among the books to your 12 o'clock.
+var_exprs:
+- - RelWith
+  - - book
+    - view
+    - <oclock>=12
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00088.yaml
+template_id: pick-orientation-fine-viewer--<oclock>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 188.77487542876509
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.16835903790334528
+    - -0.06008066159079315
+    - 0.47220554047420715
+    focus:
+    - 0.22371255516221444
+    - -0.2572336349569397
+    - -0.3463432503409458
+  robot_js:
+  - -0.39509329199790955
+  - -0.06956681609153748
+  - 0.03384246304631233
+  - -0.14135725796222687
+  - -0.8573747873306274
+  - -0.06870484352111816
+  - -1.5343073606491089
+  - 0.07945804297924042
+  - 2.857257604598999
+  - 0.26003792881965637
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-fine-viewer--<oclock>__00001__00088__10-60-249-238-402d0a__189e2000a66ffacd__d51__72

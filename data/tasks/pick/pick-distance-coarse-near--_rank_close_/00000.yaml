@@ -1,0 +1,92 @@
+sentence: grab a book on the table that is second closest to the Armento Rider.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_2
+    - <rank_close>=2
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00018.yaml
+template_id: pick-distance-coarse-near--<rank_close>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 350.66998885308413
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.1395413334320894
+    - -0.33466433532054307
+    - 0.17726947115898328
+    focus:
+    - 0.25042098205366103
+    - -0.34650461502976554
+    - -0.4633228933092167
+  robot_js:
+  - -0.1998613178730011
+  - 0.15115076303482056
+  - 0.0015034551033750176
+  - 0.8172324895858765
+  - -1.7468762397766113
+  - -0.3515557646751404
+  - -1.280839443206787
+  - -0.03168371319770813
+  - 1.5215049982070923
+  - -0.5533072352409363
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-coarse-near--<rank_close>__00000__00018__10-60-249-238-402d0a__189e1ece5b4b783b__d51__53
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.6608694666577799
+    - 0.9045651660926493
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.7271046126887346
+    - 0.8397567391907801
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.6704585899859851
+    - 0.9224139514913164
+    - 1.6

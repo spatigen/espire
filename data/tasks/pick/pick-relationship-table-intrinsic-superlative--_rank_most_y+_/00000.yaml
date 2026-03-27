@@ -1,0 +1,55 @@
+sentence: from all books on the table, take the one that is second leftmost, with
+  respect to the table's front.
+var_exprs:
+- - RelWith
+  - - book
+    - table
+    - <rank_most_y+>=2
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00064.yaml
+template_id: pick-relationship-table-intrinsic-superlative--<rank_most_y+>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 257.45222992639333
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.10616039795307608
+    - 0.003052442542755619
+    - 0.19436903003840467
+    focus:
+    - 0.14793674126502587
+    - 0.288854967711894
+    - -0.3408960803187837
+  robot_js:
+  - -0.23313291370868683
+  - 0.46573230624198914
+  - 0.001598602975718677
+  - 1.1165575981140137
+  - -1.2503546476364136
+  - -0.14465437829494476
+  - -0.9397236108779907
+  - -1.0660741329193115
+  - 1.6886913776397705
+  - 1.1836986541748047
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-relationship-table-intrinsic-superlative--<rank_most_y+>__00000__00064__10-60-249-238-402d0a__189e1bc5dced3fa2__d51__8

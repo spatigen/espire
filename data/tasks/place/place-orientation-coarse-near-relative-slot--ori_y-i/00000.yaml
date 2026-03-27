@@ -1,0 +1,70 @@
+sentence: from the shelf, find an available slot immediately to the right of the Rubik's
+  cube, and put the book inside.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_2
+    - ori_y-i
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00088.yaml
+template_id: place-orientation-coarse-near-relative-slot--ori_y-i
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 157.064960835809
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.2209435161771678
+    - -0.7058691738632588
+    - 0.35783163301764076
+    focus:
+    - 0.07665014518171623
+    - -2.4803502314637624
+    - -0.14300000000000002
+  robot_js:
+  - 0.7580346465110779
+  - -0.6004799008369446
+  - 0.531734824180603
+  - -0.4481165111064911
+  - 0.18494944274425507
+  - -1.399708867073059
+  - -1.7914499044418335
+  - 1.6589381694793701
+  - 3.272962808609009
+  - 1.2801777124404907
+  - 0.03999999910593033
+  - 0.03975728899240494
+  grasped:
+    name: book_3
+    grasped_pos:
+    - 0.007958403091685003
+    - -1.3006060577780258
+    - 1.1180637273767322
+    grasped_ori:
+    - 0.2096769685377369
+    - 0.24426038271739248
+    - 0.9447043909328963
+    - 0.0624983843925872
+uid: place-orientation-coarse-near-relative-slot--ori_y-i__00000__00088__10-60-249-238-402d0a__189e3529f21c13bf__4a51__74
+split_info: direct

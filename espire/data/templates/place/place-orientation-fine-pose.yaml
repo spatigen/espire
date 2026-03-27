@@ -1,0 +1,64 @@
+template:
+  [
+    "[A1] the book at a tilt of [P2] in an [P1] [O1] on [P3] shelf.",
+    "from all [P1] [O1]s on [P3] shelf, find one and [A1] the book at a tilt of [P2].",
+    "find an [P1] [O1] on [P3] shelf, and [A1] the book at a tilt of [P2].",
+    "[A1] the book in an [P1] [O1] on [P3] shelf and tilt it [P2] from vertical.",
+    "from all [P1] [O1]s on [P3] shelf, find one and [A1] the book there, and tilt it [P2].",
+    "find an [P1] [O1] on [P3] shelf, and [A1] the book there, and tilt it [P2] from upright.",
+    "[A1] the book in an [P1] [O1] on [P3] shelf and lean it [P2] from vertical.",
+    "from all [P1] [O1]s on [P3] shelf, find one and [A1] the book there, and lean it [P2].",
+    "find an [P1] [O1] on [P3] shelf, and [A1] the book there, and lean it [P2] from upright.",
+  ]
+params:
+  P1:
+    refer: C_available
+    key: available
+  P2:
+    value: [<C_approx> <1> degrees]
+    key: <place_angle>
+  P3:
+    value:
+      [
+        the top,
+        the bottom,
+        the top row of the,
+        the bottom row of the,
+        a middle row of,
+        any middle row of,
+      ]
+    key:
+      [
+        shelf_z+,
+        shelf_z-,
+        shelf_z+,
+        shelf_z-,
+        shelf_zm,
+        shelf_zm,
+      ]
+  O1:
+    refer: C_region
+    key: space
+  A1:
+    refer: C_place
+    key: place
+
+core_param: P2
+
+init:
+  var:
+    - def: RelWith(O1, absolute, P3)
+    - def: HasAttr(O1, P1, var_0)
+
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: P2
+
+scene_requirements:
+  - only_panel
+
+grounding: var_0
+
+goal:
+  - AtSpace(var_0, P2)

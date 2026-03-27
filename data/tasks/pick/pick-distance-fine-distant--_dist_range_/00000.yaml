@@ -1,0 +1,55 @@
+sentence: take a book on the table that is 1.9m to 2m away from the portrait of Cecilia
+  Gallerani.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant>=table_back_deco
+    - <dist_range>=(1.9,2.0)
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00080.yaml
+template_id: pick-distance-fine-distant--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 2.879115118772191
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.08483532464219756
+    - -0.06084134985848721
+    - 0.1433166617181354
+    focus:
+    - 0.21673795999452106
+    - -0.15347232141548212
+    - -0.48688959907096463
+  robot_js:
+  - -0.41550180315971375
+  - -0.013202682137489319
+  - 0.0015275984769687057
+  - 0.1917111724615097
+  - -1.4484511613845825
+  - 0.3788623511791229
+  - -2.8177409172058105
+  - 1.0908581018447876
+  - 3.7401511669158936
+  - -0.4298970699310303
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-fine-distant--<dist_range>__00000__00080__10-60-249-238-402d0a__189e1c983daf618e__d51__25

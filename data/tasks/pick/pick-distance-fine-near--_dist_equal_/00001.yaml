@@ -1,0 +1,101 @@
+sentence: from all books on the table, take one that is around 0.5m away from the
+  Newton's cradle.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_2
+    - <dist_equal>=0.5
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00013.yaml
+template_id: pick-distance-fine-near--<dist_equal>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 196.1686623344085
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.17964608026792872
+    - -0.3945303176645878
+    - 0.3975580020931917
+    focus:
+    - 0.14955592136619555
+    - -0.19364197922246063
+    - -0.3041425370209262
+  robot_js:
+  - -0.18769711256027222
+  - -0.02931237407028675
+  - 0.001520899822935462
+  - 0.8042166233062744
+  - -1.3563252687454224
+  - -0.38396063446998596
+  - -1.293089747428894
+  - -0.01174315344542265
+  - 2.3695647716522217
+  - 0.2534033954143524
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-fine-near--<dist_equal>__00001__00013__10-60-249-238-402d0a__189e1ef016bf9154__d51__59
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.38917967288181526
+    - 0.6848058052960032
+    - 0.9784123259424615
+    - 1.300556120331582
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.23685311603330214
+    - 0.5012644907549731
+    - 1.034636999421644
+    - 1.2038773996618883
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.18852706500265756
+    - 0.46852989799612743
+    - 0.725173026544571
+    - 0.9720713698162211
+    - 1.0251285130219379
+    - 1.3384411395673013
+    - 1.6

@@ -1,0 +1,319 @@
+defaults:
+- scene: shelf_right
+- shelf/panel@scene.bookshelf: p0
+- _self_
+books:
+  book_0:
+    directory: books/14
+    size:
+      height: 0.216
+      width: 0.14
+      thickness: 0.025
+    supporters:
+    - name: book_0_bookend
+      path: bookends/flat/BridgeBookend.usd
+      size:
+      - 0.112
+      - 0.07
+      - 0.127
+      translation:
+      - 0.03749999403953546
+      - 0.5074999928474426
+      - 0.7200000286102295
+      orientation:
+      - 0.6587984074935426
+      - 1.0061284394631428e-11
+      - -2.3283062644299585e-10
+      - 0.7523195187445109
+      reference: table
+    translation:
+    - 0.02784268558025354
+    - 0.5116460919380188
+    - 0.8368478417396545
+    orientation:
+    - 0.6568014481977031
+    - -0.012435694891841933
+    - -0.010578262394584502
+    - 0.7538868028442124
+    reference: table
+  book_1:
+    directory: books/08
+    size:
+      height: 0.305
+      width: 0.241
+      thickness: 0.04
+    supporters:
+    - name: book_1_bookend
+      path: bookends/1/bookend_1.usd
+      size:
+      - 0.148
+      - 0.05
+      - 0.214
+      translation:
+      - 0.17041189968585965
+      - 0.2572767734527588
+      - 0.7200030088424683
+      orientation:
+      - 0.7063256187706358
+      - -7.101334315302712e-09
+      - -1.4901160530471268e-08
+      - -0.7078870815803028
+      reference: table
+    translation:
+    - 0.17049138247966764
+    - 0.2944907546043396
+    - 0.8503952622413635
+    orientation:
+    - 0.42724952885546563
+    - 0.5631634696328857
+    - -0.5644154056147163
+    - 0.42630974240405056
+    reference: table
+  book_53:
+    directory: books/03
+    orientation:
+    - -0.000971904581658486
+    - -0.8451308527719535
+    - 0.5345581392923694
+    - 0.0007020047825724538
+    translation:
+    - 0.05208301544189452
+    - -0.611981451511383
+    - 1.1527266502380369
+    reference: shelf
+  book_51:
+    directory: books/15
+    orientation:
+    - 0.9499242590444963
+    - -0.00024665920385469195
+    - 0.0015217344803504992
+    - 0.3124764400113602
+    translation:
+    - 0.0634167194366455
+    - -0.607642114162445
+    - 1.1823363304138181
+    reference: shelf
+  book_54:
+    directory: books/14
+    orientation:
+    - 0.0002638874619109822
+    - -0.7682574968905438
+    - -0.6401395101824365
+    - 0.001325269132608864
+    translation:
+    - 0.06558752059936522
+    - -0.6159220337867736
+    - 1.216848015785217
+    reference: shelf
+  book_52:
+    directory: books/13
+    orientation:
+    - 0.9982395751423517
+    - -0.0006658312833082101
+    - 0.0010768239056619206
+    - 0.05929711408319544
+    translation:
+    - 0.044177770614624016
+    - -0.5148358941078185
+    - 1.2547535896301267
+    reference: shelf
+  book_56:
+    directory: books/06
+    orientation:
+    - -5.202203627158211e-05
+    - -0.999974609181028
+    - -0.007125472340196561
+    - -7.701225322757507e-05
+    translation:
+    - 0.08307719230651854
+    - -0.2233493030071258
+    - 1.147743225097656
+    reference: shelf
+  book_55:
+    directory: books/11
+    orientation:
+    - -0.00581230306552838
+    - -8.902672497936196e-05
+    - -0.00019525153462370283
+    - -0.9999830853990256
+    translation:
+    - 0.08358168601989745
+    - -0.22317373752593989
+    - 1.172187805175781
+    reference: shelf
+  book_58:
+    directory: books/11
+    orientation:
+    - 0.015001116525032276
+    - -0.0001575435211789339
+    - -0.00011805755144762446
+    - -0.9998874575398253
+    translation:
+    - 0.08352446556091307
+    - -0.223254382610321
+    - 1.201684236526489
+    reference: shelf
+  book_57:
+    directory: books/07
+    orientation:
+    - 0.6965627401825204
+    - -0.00027086449053842976
+    - 3.715053163083409e-05
+    - -0.7174958356964062
+    translation:
+    - 0.0833609104156494
+    - -0.22313360869884485
+    - 1.2346690893173216
+    reference: shelf
+  book_88:
+    directory: books/03
+    orientation:
+    - 0.70410581862261
+    - 0.00018560502247222873
+    - -0.00018936101862114809
+    - -0.7100950118645845
+    translation:
+    - 0.06925249099731444
+    - 0.006455486640334128
+    - 0.8148868680000303
+    reference: shelf
+  book_86:
+    directory: books/11
+    orientation:
+    - 0.9009548650671639
+    - 0.0006012455558773234
+    - -0.0012842505383079308
+    - -0.4339104980478634
+    translation:
+    - 0.06803011894226073
+    - 0.08742497116327284
+    - 0.8443792462348936
+    reference: shelf
+  book_87:
+    directory: books/12
+    orientation:
+    - 0.7552663547217585
+    - 0.0009187791217971823
+    - -0.0010778180193702688
+    - -0.6554164535457966
+    translation:
+    - 0.0739009380340576
+    - 0.010829853825271128
+    - 0.8688969016075132
+    reference: shelf
+  book_89:
+    directory: books/17
+    orientation:
+    - 0.5003644557226734
+    - -0.4997313352618759
+    - -0.5008710457527994
+    - -0.4990312610781339
+    translation:
+    - 0.10198354721069333
+    - 0.2574655413627624
+    - 0.9047487974166868
+    reference: shelf
+  book_90:
+    directory: books/19
+    orientation:
+    - 0.49997729763355203
+    - -0.5000164188686479
+    - -0.4999647817645225
+    - -0.500041497985894
+    translation:
+    - 0.09603857994079587
+    - 0.295278787612915
+    - 0.9022503495216367
+    reference: shelf
+decorations:
+  on_table_deco_1:
+    name: succulent plant
+    directory: decoration/misc/9
+    translation:
+    - -0.07238474488258358
+    - -0.36134663224220276
+    - 0.6989359855651855
+    orientation:
+    - 0.9732477795430801
+    - -0.0037670075509675673
+    - -0.005414454607147861
+    - 0.22966334698833119
+    reference: table
+  on_table_deco_2:
+    name: cyclist figurine
+    directory: decoration/misc/8
+    translation:
+    - 0.07890267670154572
+    - 0.022189851850271235
+    - 0.6985004544258118
+    orientation:
+    - 0.07730240836545577
+    - 8.96906534632691e-06
+    - 3.877095736027322e-05
+    - -0.9970076910823051
+    reference: table
+  on_shelf_deco_1:
+    directory: decoration/misc/12
+    orientation:
+    - 0.8486897251598755
+    - 0.007901235297760266
+    - 0.003645457349230229
+    - 0.5288194696959816
+    translation:
+    - -0.020402669906616207
+    - 0.17842736840248105
+    - 1.475925803184509
+    reference: shelf
+  on_shelf_deco_2:
+    directory: decoration/misc/6
+    orientation:
+    - 0.9632198163071278
+    - 0.00266207618224671
+    - 0.0007825894619674732
+    - 0.26870036542103365
+    translation:
+    - 0.056532144546508775
+    - 0.5672413110733031
+    - 1.4757064580917356
+    reference: shelf
+  table_back_deco:
+    name: painting
+    directory: decoration/painting/3
+    translation:
+    - -1.6970696704375496
+    - 1.1002256891363325
+    - 0.0
+    orientation:
+    - 0.8998336840229084
+    - 0.0
+    - 0.0
+    - -0.4362331270063755
+    reference: table
+  shelf_aside_deco:
+    name: plant
+    directory: decoration/plant/2
+    translation:
+    - 0.027499914169311516
+    - 1.143499970436096
+    - 0.0
+    orientation:
+    - 0.9914448613738104
+    - 0.0
+    - 0.0
+    - 0.13052619222005157
+    reference: shelf
+    side: left
+meta:
+  tags:
+    only_slot: false
+    has_slot: false
+    only_panel: true
+    has_empty: false
+    slot_full: true
+    pair_on_panel: true
+  idx: 15
+  category_id: PICK:less|PLACE:panel
+  stage_info:
+    TablePlacementStage: undirected
+    ShelfPlacementStage: full
+    FloorDecoPlacementStage: directed_behind

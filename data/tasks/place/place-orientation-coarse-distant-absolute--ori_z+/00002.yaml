@@ -1,0 +1,87 @@
+sentence: put the book in an available slot on the shelf that is above the apex of
+  the plant.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - ori_z+
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00030.yaml
+template_id: place-orientation-coarse-distant-absolute--ori_z+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 190.4437641102311
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.2868581344468808
+    - -0.7385085019339215
+    - 0.3119415283843525
+    focus:
+    - -0.1768950983190551
+    - -2.53466462702608
+    - -0.15300000000000002
+  robot_js:
+  - 1.1342612504959106
+  - -0.6257646083831787
+  - 0.8106157183647156
+  - 0.7884426116943359
+  - -1.6589716672897339
+  - -1.2295236587524414
+  - -0.07934992760419846
+  - -0.4156748354434967
+  - 3.275261640548706
+  - 0.563643753528595
+  - 0.03999999910593033
+  - 0.039755258709192276
+  grasped:
+    name: book_2
+    grasped_pos:
+    - -0.1247423346737638
+    - -1.2373263598070674
+    - 1.0949204443245173
+    grasped_ori:
+    - 0.1250881254639536
+    - -0.39999169188094935
+    - -0.9040528234503852
+    - -0.08395296126710983
+uid: place-orientation-coarse-distant-absolute--ori_z+__00002__00030__10-60-249-238-402d0a__189e373419d10cf6__4a51__c7
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 0.13738660052925702
+    - 0.4060144539369748
+    - 0.8181081866889309
+    - 1.0339344507507149
+    - 1.772
+  split_type: direct

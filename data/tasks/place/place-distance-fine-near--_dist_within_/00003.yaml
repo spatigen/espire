@@ -1,0 +1,70 @@
+sentence: find an available slot on the shelf, located less than 0.2m away from the
+  Newton's cradle, and put the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_2
+    - <dist_within>=0.2
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00022.yaml
+template_id: place-distance-fine-near--<dist_within>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 309.76946262962633
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.6563034568540635
+    - 0.7742250397975166
+    - 0.3266887157345286
+    focus:
+    - -0.04129512155140011
+    - 2.431477460801273
+    - 0.0259999999999998
+  robot_js:
+  - -0.5613529086112976
+  - 1.2221380472183228
+  - 0.6536425948143005
+  - -0.15267354249954224
+  - 0.6418613791465759
+  - 0.07246214151382446
+  - -1.6275798082351685
+  - 1.6636220216751099
+  - 1.6627689599990845
+  - 0.4597214162349701
+  - 0.03999999910593033
+  - 0.03975565731525421
+  grasped:
+    name: book_1
+    grasped_pos:
+    - -0.32862057590554355
+    - 1.4662308752632702
+    - 0.9716626342053262
+    grasped_ori:
+    - -0.6133999207234259
+    - 0.09236666689267636
+    - -0.1587842889505272
+    - 0.7681122871599619
+uid: place-distance-fine-near--<dist_within>__00003__00022__10-60-249-238-402d0a__189e75bb7b8d11f9__2375__3d
+split_info: direct

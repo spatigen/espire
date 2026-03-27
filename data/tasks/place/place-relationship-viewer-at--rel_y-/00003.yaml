@@ -1,0 +1,70 @@
+sentence: from all available slots on the shelf, find one that is on the right, from
+  your front-facing viewpoint, and put the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - view
+    - rel_y-
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00021.yaml
+template_id: place-relationship-viewer-at--rel_y-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 23.348432740008146
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.7581837267397746
+    - -0.7108395779873247
+    - 0.2803541925480384
+    focus:
+    - 0.3659119481047837
+    - -2.457546590773111
+    - -0.14300000000000002
+  robot_js:
+  - -0.09878303110599518
+  - -0.7670902609825134
+  - 0.0015908967470750213
+  - 0.4082740843296051
+  - -0.54939866065979
+  - -0.8944617509841919
+  - -1.4047902822494507
+  - -0.7457581758499146
+  - 2.9364471435546875
+  - -0.5128149390220642
+  - 0.03999999538064003
+  - 0.03975526615977287
+  grasped:
+    name: book_8
+    grasped_pos:
+    - -0.2727984739214886
+    - -1.225382801365006
+    - 1.0299753653035661
+    grasped_ori:
+    - -0.8963642846592417
+    - 0.12307141830924515
+    - 0.07173364674679797
+    - -0.41980802649197
+uid: place-relationship-viewer-at--rel_y-__00003__00021__10-60-249-238-402d0a__189e75dc46aeb7f3__2375__43
+split_info: view

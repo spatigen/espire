@@ -1,0 +1,70 @@
+sentence: from all available slots on the shelf, find one that is around 1.5m away
+  from you and position the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - view
+    - <dist_equal>=1.5
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00005.yaml
+template_id: place-distance-fine-viewer--<dist_equal>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 312.7866700178816
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.9595831219621535
+    - -0.7440596913297999
+    - 0.34266489198019534
+    focus:
+    - 0.488372199896621
+    - -2.474604665569037
+    - -0.14300000000000002
+  robot_js:
+  - 0.08353351801633835
+  - -0.9058884382247925
+  - 0.08878186345100403
+  - -0.6773928999900818
+  - -0.11024998873472214
+  - 0.13750983774662018
+  - -1.417625069618225
+  - -0.4982030391693115
+  - 2.925717353820801
+  - -0.27502232789993286
+  - 0.03999999910593033
+  - 0.03975527361035347
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.18181905676623877
+    - -1.191471799541849
+    - 1.020554253856333
+    grasped_ori:
+    - 0.8934191663137725
+    - -0.029539771962688963
+    - -0.022794410400959447
+    - 0.4476717659067509
+uid: place-distance-fine-viewer--<dist_equal>__00003__00005__10-60-249-238-402d0a__189e74a77b744987__2375__13
+split_info: view

@@ -1,0 +1,70 @@
+sentence: from all available compartments on the shelf, find one that is 1m to 1.7m
+  away from the top of the floor plant, and set the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <dist_range>=(1.0,1.7)
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00069.yaml
+template_id: place-distance-fine-distant--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 150.20523773008742
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.2539483443269617
+    - -0.7646434677222036
+    - 0.14803809951883484
+    focus:
+    - 0.11891712789144801
+    - -2.4111903372346704
+    - -0.14300000000000002
+  robot_js:
+  - 0.49023690819740295
+  - -1.3794119358062744
+  - 0.06634929776191711
+  - -0.17729425430297852
+  - -1.0514451265335083
+  - 0.5657029747962952
+  - -1.9919272661209106
+  - -1.0940221548080444
+  - 1.7134395837783813
+  - -0.08818896114826202
+  - 0.039994820952415466
+  - 0.03999694064259529
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.2580869474800478
+    - -1.30215596717178
+    - 0.9138941803174084
+    grasped_ori:
+    - 0.9522527583392405
+    - -0.10164362799975721
+    - 0.17783001408548374
+    - 0.22640614658774522
+uid: place-distance-fine-distant--<dist_range>__00002__00069__10-60-249-238-402d0a__189e370eb6443a0f__4a51__c0
+split_info: direct

@@ -1,0 +1,54 @@
+sentence: from all books on the table, take one that is at the front.
+var_exprs:
+- - RelWith
+  - - book
+    - table_rel
+    - rel_x-
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00028.yaml
+template_id: pick-relationship-table-relative-at--rel_x-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 310.49919216890066
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.18252214526970212
+    - -0.2313077824200925
+    - 0.521132715671446
+    focus:
+    - 0.15867629595853683
+    - 0.17617398136509976
+    - -0.40337033049811033
+  robot_js:
+  - -0.5580469369888306
+  - 0.15777820348739624
+  - 0.44076699018478394
+  - 0.5037105083465576
+  - -1.120587706565857
+  - -0.7933556437492371
+  - -2.20820689201355
+  - -0.0004006104136351496
+  - 2.7393033504486084
+  - 0.45737066864967346
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-relationship-table-relative-at--rel_x-__00002__00028__10-60-249-238-402d0a__189e216783c11c76__d51__9b

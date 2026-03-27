@@ -1,0 +1,70 @@
+sentence: place the book in an available compartment among the ones less than 1.4m
+  away from you.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - view
+    - <dist_within>=1.4
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00048.yaml
+template_id: place-distance-fine-viewer--<dist_within>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 108.63022457715577
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.4833871880764966
+    - -0.8149571870551573
+    - 0.21104697903236436
+    focus:
+    - 0.2287633576620374
+    - -2.424444118995983
+    - 0.0259999999999998
+  robot_js:
+  - 0.3699013590812683
+  - -1.0571038722991943
+  - 0.0016119665233418345
+  - -0.29319071769714355
+  - -0.08050631731748581
+  - -0.11352070420980453
+  - -1.1091524362564087
+  - -1.1677111387252808
+  - 2.2249557971954346
+  - 0.29004549980163574
+  - 0.03999999910593033
+  - 0.03975531458854675
+  grasped:
+    name: book_4
+    grasped_pos:
+    - 0.31817147702791515
+    - -1.4126546592657663
+    - 0.9828728578211864
+    grasped_ori:
+    - 0.975144670674474
+    - 0.0912969871991164
+    - -0.11701453704281538
+    - 0.16451543849800793
+uid: place-distance-fine-viewer--<dist_within>__00002__00048__10-60-249-238-402d0a__189e37a3c2091183__4a51__d9
+split_info: view

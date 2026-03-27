@@ -1,0 +1,55 @@
+sentence: from all books on the table, grab the one that is leftmost from your current
+  viewpoint.
+var_exprs:
+- - RelWith
+  - - book
+    - view
+    - most_y+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00031.yaml
+template_id: pick-relationship-viewer-superlative--most_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 202.56391519707952
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.042095933690533105
+    - 0.03978313541282908
+    - 0.2504109509256347
+    focus:
+    - 0.29140059438050214
+    - -0.02332412189499644
+    - -0.47209548434661286
+  robot_js:
+  - -0.1567969173192978
+  - 0.36014819145202637
+  - 0.010764637030661106
+  - 1.174755573272705
+  - -1.60895574092865
+  - 0.08496768772602081
+  - -1.67880380153656
+  - -1.0487542152404785
+  - 1.8835780620574951
+  - 1.5215142965316772
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-relationship-viewer-superlative--most_y+__00003__00031__10-60-249-238-402d0a__189e7783209aa301__351a__a

@@ -1,0 +1,69 @@
+sentence: put the book in an available shelf slot in column 3 from your left.
+var_exprs:
+- - RelWith
+  - - cell
+    - view
+    - <rank_shelf_y+>=3
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00041.yaml
+template_id: place-relationship-viewer-superlative--<rank_shelf_y+>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 333.48397232328625
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.6933375307769374
+    - -0.7949567163389168
+    - 0.19398886107674485
+    focus:
+    - -0.08345308829272244
+    - -2.574198204281202
+    - -0.14300000000000002
+  robot_js:
+  - 0.8014917969703674
+  - -0.7870107889175415
+  - 0.41819244623184204
+  - 0.09497596323490143
+  - -1.759271502494812
+  - -0.8641209602355957
+  - -0.7762794494628906
+  - -1.0874933004379272
+  - 2.559924840927124
+  - 1.7307552099227905
+  - 0.03999999910593033
+  - 0.03975527361035347
+  grasped:
+    name: book_1
+    grasped_pos:
+    - -0.48823630769578663
+    - -1.2964014659108731
+    - 0.8828590252805445
+    grasped_ori:
+    - -0.20313329516190423
+    - -0.16727432608179799
+    - -0.9628769890393396
+    - 0.06020023429425152
+uid: place-relationship-viewer-superlative--<rank_shelf_y+>__00001__00041__10-60-249-238-402d0a__189e3715007b7d8e__4a51__c1
+split_info: view

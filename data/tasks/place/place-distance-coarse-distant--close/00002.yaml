@@ -1,0 +1,83 @@
+sentence: find an available bin on the shelf, located closest to the apex of the copper
+  balance scale, and position the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - close
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00035.yaml
+template_id: place-distance-coarse-distant--close
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 113.83231546767975
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.6685495239241258
+    - 0.69825386770313
+    - 0.2159496347857821
+    focus:
+    - 0.3173714747513712
+    - 2.4928928095624165
+    - -0.15300000000000002
+  robot_js:
+  - 0.01886669732630253
+  - 0.8550440669059753
+  - 0.00803632102906704
+  - 0.7395318150520325
+  - -0.7863150238990784
+  - 0.3238057792186737
+  - -2.112175226211548
+  - 1.0608398914337158
+  - 2.894935131072998
+  - -1.086412787437439
+  - 0.03999999910593033
+  - 0.03975515440106392
+  grasped:
+    name: book_1
+    grasped_pos:
+    - -0.31933375612179105
+    - 1.2912555141473872
+    - 0.8592531151290922
+    grasped_ori:
+    - -0.9528324308505909
+    - -0.06614565192864341
+    - -0.24137561769852278
+    - 0.17167679700805621
+uid: place-distance-coarse-distant--close__00002__00035__10-60-249-238-402d0a__189e366170f07bc1__4a51__9f
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 1.772
+  split_type: direct

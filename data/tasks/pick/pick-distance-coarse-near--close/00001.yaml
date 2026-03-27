@@ -1,0 +1,96 @@
+sentence: from all books on the table, grab one that is closest to the Armento Rider.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_1
+    - close
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00027.yaml
+template_id: pick-distance-coarse-near--close
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 216.42617892484895
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.06513735205190518
+    - -0.3281821343001392
+    - 0.47231993977093656
+    focus:
+    - 0.1990722587767279
+    - 0.3304290726811374
+    - -0.3323191147303164
+  robot_js:
+  - -0.34957700967788696
+  - -0.32925811409950256
+  - 0.07156539708375931
+  - 0.3271547257900238
+  - -0.771880567073822
+  - 0.34238430857658386
+  - -1.5996177196502686
+  - 0.6016547083854675
+  - 2.798485517501831
+  - 0.35930076241493225
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-coarse-near--close__00001__00027__10-60-249-238-402d0a__189e1fc0353a6164__d51__69
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.3749432830917104
+    - 0.6227483536472451
+    - 1.0289491822329353
+    - 1.2798457091563527
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.040549729272862406
+    - 0.34515279482318084
+    - 0.8676748865927202
+    - 1.1554864186027312
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.04546967384717966
+    - 0.32912631319499075
+    - 0.9008973237637764
+    - 1.0907202421383746
+    - 1.6

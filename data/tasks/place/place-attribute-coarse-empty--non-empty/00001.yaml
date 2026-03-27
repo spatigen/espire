@@ -1,0 +1,80 @@
+sentence: find a partly stocked compartment on the shelf, and set the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - non-empty
+grounding_var: var_0
+goal_exprs:
+- - AtSpace
+  - - var_0
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00020.yaml
+template_id: place-attribute-coarse-empty--non-empty
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 191.32549673687816
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.5277929705902618
+    - -0.7901336594995241
+    - 0.39368935844028274
+    focus:
+    - 0.2739727617697528
+    - -2.426189892114988
+    - -0.15300000000000002
+  robot_js:
+  - 0.6392542719841003
+  - -1.3560572862625122
+  - 0.19007539749145508
+  - -1.512519121170044
+  - -1.0162476301193237
+  - 0.8546091914176941
+  - -1.5932987928390503
+  - -0.7210466265678406
+  - 1.8945910930633545
+  - 0.19967025518417358
+  - 0.039999980479478836
+  - 0.039754144847393036
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.5265879643509312
+    - -1.4655614730774262
+    - 1.0922402957257606
+    grasped_ori:
+    - -0.06644643811652255
+    - -0.025215746100774573
+    - -0.09471235431299424
+    - -0.9929645547302776
+uid: place-attribute-coarse-empty--non-empty__00001__00020__10-60-249-238-402d0a__189e346f6b912318__4a51__50
+split_info: direct
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.0
+    - 0.3076522572709808
+    - 0.5619504890222858
+    - 0.654682312661535
+    - 1.454
+  split_type: direct

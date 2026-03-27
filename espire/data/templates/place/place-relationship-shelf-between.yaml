@@ -1,0 +1,44 @@
+template:
+  [
+    "[A1] the book [R1] [O2] on the shelf.",
+    "from all [P1] [O1]s on the shelf, find one that is [R1] [O2], and [A1] the book there.",
+    "find an [P1] [O1] on the shelf, [R1] [O2], and [A1] the book there.",
+  ]
+
+params:
+  P1:
+    refer: C_available
+    key: available
+  R1:
+    value: [between]
+    key: between
+  O1:
+    refer: C_region
+    key: space
+  O2:
+    refer: C_near
+    key: <shelf_near_pair>
+  A1:
+    refer: C_place
+    key: place
+
+core_param: R1
+
+init:
+  var:
+    - def: HasAttr(O1, P1)
+    - def: RelWith(O1, O2, R1, var_0)
+
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [horizontal, vertical, tilted]
+
+scene_requirements:
+  - only_panel
+  - pair_on_panel
+
+grounding: var_1
+
+goal:
+  - AtSpace(var_1)

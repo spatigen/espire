@@ -1,0 +1,2 @@
+espire/data/assets/** filter=lfs diff=lfs merge=lfs -text
+espire/data/assets/README.md !text -filter -merge -diff

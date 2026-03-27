@@ -1,0 +1,55 @@
+sentence: find a book at 12 o'clock of the Adoration of the Magi from the table, and
+  take it.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant_intrinsic>=table_back_deco
+    - <oclock>=12
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00069.yaml
+template_id: pick-orientation-fine-distant-intrinsic--<oclock>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 131.390504873479
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.009683073683901311
+    - 0.4043112546868458
+    - 0.5784876409030666
+    focus:
+    - 0.20420065180708158
+    - 0.08735879274650638
+    - -0.38471233077454503
+  robot_js:
+  - -0.09598016738891602
+  - 0.5352205634117126
+  - 0.1881495714187622
+  - 0.16263432800769806
+  - -0.7672547101974487
+  - -0.4578271806240082
+  - -0.8038796186447144
+  - 0.19490738213062286
+  - 1.6909345388412476
+  - 0.4526313245296478
+  - 0.03999999165534973
+  - 0.039999984204769135
+uid: pick-orientation-fine-distant-intrinsic--<oclock>__00000__00069__10-60-249-238-402d0a__189e1c90254aaaaf__d51__24

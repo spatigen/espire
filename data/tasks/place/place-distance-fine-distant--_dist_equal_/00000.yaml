@@ -1,0 +1,70 @@
+sentence: from the shelf, find an available slot approximately 1.5m away from the
+  crown of the marble bust, and place the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <dist_equal>=1.5
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00036.yaml
+template_id: place-distance-fine-distant--<dist_equal>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 169.8604523892424
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.6666343761698801
+    - 0.8532930017065041
+    - 0.2593056485201961
+    focus:
+    - 0.11421772889621397
+    - 2.521699353580498
+    - 0.0259999999999998
+  robot_js:
+  - 0.06322658061981201
+  - 1.565210223197937
+  - 0.3113512396812439
+  - 0.3316822052001953
+  - -0.7864794731140137
+  - -1.2165331840515137
+  - -1.9752529859542847
+  - 0.7468252778053284
+  - 1.710320234298706
+  - 1.041042685508728
+  - 0.03999999910593033
+  - 0.039754025638103485
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.002268227666521211
+    - 1.2604729954193752
+    - 0.8762484546658429
+    grasped_ori:
+    - 0.34350712422406154
+    - -0.09951022969123659
+    - 0.11872615589116006
+    - -0.9262854148163083
+uid: place-distance-fine-distant--<dist_equal>__00000__00036__10-60-249-238-402d0a__189e328f10e512bd__4a51__b
+split_info: direct

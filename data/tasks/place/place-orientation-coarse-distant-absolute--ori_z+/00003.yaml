@@ -1,0 +1,86 @@
+sentence: put the book in an available slot on the shelf that is above the crown of
+  the Philadelphus shrub.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - ori_z+
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00011.yaml
+template_id: place-orientation-coarse-distant-absolute--ori_z+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 195.7942115748585
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.9404968374494996
+    - -0.6866960607917902
+    - 0.21296521601276086
+    focus:
+    - -0.11203541470491818
+    - -2.447002345537822
+    - -0.15300000000000002
+  robot_js:
+  - 0.9187156558036804
+  - -0.750899612903595
+  - 0.398001492023468
+  - -0.07390013337135315
+  - -1.255377173423767
+  - -1.5435595512390137
+  - -0.5590265393257141
+  - -0.08482309430837631
+  - 2.159223794937134
+  - 0.7088841199874878
+  - 0.03999999910593033
+  - 0.03975528106093407
+  grasped:
+    name: book_6
+    grasped_pos:
+    - -0.34522473671542564
+    - -1.1765519565332594
+    - 0.9663747824711344
+    grasped_ori:
+    - 0.028084805888681397
+    - -0.9745045592824958
+    - 0.05349447154768022
+    - 0.21607972864120822
+uid: place-orientation-coarse-distant-absolute--ori_z+__00003__00011__10-60-249-238-402d0a__189e74ccbbf4ac21__2375__19
+split_info: direct
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.01865498406047733
+    - 0.3482632587788635
+    - 0.99921490619811
+    - 1.2905534353750465
+    - 1.454
+  split_type: direct

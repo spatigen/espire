@@ -1,0 +1,53 @@
+sentence: from the table, grab a book with a width of around 0.13m.
+var_exprs:
+- - HasAttr
+  - - book
+    - <book_width>=0.13
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00094.yaml
+template_id: pick-attribute-fine--<book_width>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 269.7159330018855
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.1911323110437697
+    - -0.21967751059570026
+    - 0.4624848030334463
+    focus:
+    - 0.1345600896457929
+    - 0.1988316432442776
+    - -0.35500407303810955
+  robot_js:
+  - -0.12742899358272552
+  - 0.1131012812256813
+  - 0.1510312706232071
+  - 0.555318295955658
+  - -0.815921425819397
+  - 0.43843695521354675
+  - -0.39967605471611023
+  - -0.235971137881279
+  - 1.111376404762268
+  - 0.46957141160964966
+  - 0.03999999538064003
+  - 0.039999984204769135
+uid: pick-attribute-fine--<book_width>__00000__00094__10-60-249-238-402d0a__189e20c021ef91a9__d51__7e

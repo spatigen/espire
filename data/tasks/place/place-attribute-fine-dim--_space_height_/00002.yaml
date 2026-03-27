@@ -1,0 +1,80 @@
+sentence: place the book in a shelf bin with a vertical height of approximately 42cm.
+var_exprs:
+- - HasAttr
+  - - cell
+    - <space_height>=0.41999999999999993
+grounding_var: var_0
+goal_exprs:
+- - AtSpace
+  - - var_0
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00011.yaml
+template_id: place-attribute-fine-dim--<space_height>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 93.86685546633232
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.5621723703474193
+    - -0.6838285296881601
+    - 0.2602003280816434
+    focus:
+    - 0.3479590022883903
+    - -2.5122743203883946
+    - -0.15300000000000002
+  robot_js:
+  - 1.4223806858062744
+  - -0.5738791227340698
+  - 0.6771063208580017
+  - 0.34278497099876404
+  - -1.3479273319244385
+  - -2.088989734649658
+  - -0.8056223392486572
+  - -0.4320872128009796
+  - 3.1937193870544434
+  - 1.2594901323318481
+  - 0.03999999910593033
+  - 0.03975527361035347
+  grasped:
+    name: book_5
+    grasped_pos:
+    - 0.21239288844322474
+    - -1.2545285312688341
+    - 1.029922631840751
+    grasped_ori:
+    - -0.13917825452360932
+    - 0.9339570753628842
+    - -0.25177423003918115
+    - -0.21204558928576428
+uid: place-attribute-fine-dim--<space_height>__00002__00011__10-60-249-238-402d0a__189e35f99813af3d__4a51__95
+split_info: direct
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.01865498406047733
+    - 0.3482632587788635
+    - 0.99921490619811
+    - 1.2905534353750465
+    - 1.454
+  split_type: direct

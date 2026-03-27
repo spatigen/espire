@@ -1,0 +1,53 @@
+sentence: fetch a tilted book from the table.
+var_exprs:
+- - HasAttr
+  - - book
+    - tilted
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00087.yaml
+template_id: pick-orientation-coarse-pose--tilted
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 273.21404846568805
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.15487734105412887
+    - -0.048554706580129926
+    - 0.2054908329066112
+    focus:
+    - 0.1942952572604505
+    - 0.13469527136731035
+    - -0.43671997421501163
+  robot_js:
+  - -0.14961206912994385
+  - 0.5052669048309326
+  - 0.023692183196544647
+  - 0.9691898822784424
+  - -1.6014423370361328
+  - -0.40027734637260437
+  - -1.2838772535324097
+  - -0.4632197618484497
+  - 2.3607819080352783
+  - 0.28909915685653687
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-pose--tilted__00002__00087__10-60-249-238-402d0a__189e2404dc23f0ff__d51__db

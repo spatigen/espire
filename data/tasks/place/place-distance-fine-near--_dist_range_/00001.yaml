@@ -1,0 +1,70 @@
+sentence: from all available bins on the shelf, find one that is 70cm to 80cm away
+  from the picture frame, and put the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_1
+    - <dist_range>=(0.7,0.8)
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00052.yaml
+template_id: place-distance-fine-near--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 163.71614904441435
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.7387939505975223
+    - 0.8324667695291446
+    - 0.12161369124104993
+    focus:
+    - 0.3315532391739424
+    - 2.4543633118796793
+    - -0.14300000000000002
+  robot_js:
+  - 0.10543736070394516
+  - 1.7456328868865967
+  - 0.42464861273765564
+  - 0.4605256915092468
+  - -0.9632340669631958
+  - -2.0090081691741943
+  - -1.8869315385818481
+  - 0.37674441933631897
+  - 0.9404222965240479
+  - 0.0842740535736084
+  - 0.03999999910593033
+  - 0.039755258709192276
+  grasped:
+    name: book_1
+    grasped_pos:
+    - -0.3020535720453895
+    - 1.409014463436499
+    - 0.7631139122063516
+    grasped_ori:
+    - 0.9628975893944812
+    - 0.07420319416707391
+    - -0.10964915337793708
+    - -0.2351577799631605
+uid: place-distance-fine-near--<dist_range>__00001__00052__10-60-249-238-402d0a__189e33c7de4cdd1f__4a51__37
+split_info: direct

@@ -1,0 +1,87 @@
+sentence: from the shelf, find an available slot above the top of the floor plant,
+  and put the book inside.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - ori_z+
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00090.yaml
+template_id: place-orientation-coarse-distant-absolute--ori_z+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 54.270887892331395
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.9154425451480274
+    - -0.8063062203936304
+    - 0.16021965553774353
+    focus:
+    - 0.1557133403748745
+    - -2.384738898676686
+    - -0.15300000000000002
+  robot_js:
+  - 0.2940862774848938
+  - -1.6680245399475098
+  - 0.5638391971588135
+  - -0.5049460530281067
+  - -1.3906651735305786
+  - 1.753411054611206
+  - -2.1715288162231445
+  - -0.17263153195381165
+  - 1.620119571685791
+  - 1.3071409463882446
+  - 0.03999985381960869
+  - 0.03999997302889824
+  grasped:
+    name: book_6
+    grasped_pos:
+    - 0.14296187136236252
+    - -1.3938251037289051
+    - 0.8748824135193283
+    grasped_ori:
+    - 0.10989906237877287
+    - 0.4700617643077009
+    - 0.8712169956643201
+    - 0.08913517986650485
+uid: place-orientation-coarse-distant-absolute--ori_z+__00000__00090__10-60-249-238-402d0a__189e33628bbf72b9__4a51__25
+split_info: direct
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.0
+    - 0.28245868641021443
+    - 0.5722648300858851
+    - 1.0162125170601486
+    - 1.2380495760388868
+    - 1.454
+  split_type: direct

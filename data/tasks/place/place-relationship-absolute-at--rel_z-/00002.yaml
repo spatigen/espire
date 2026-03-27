@@ -1,0 +1,70 @@
+sentence: from all available bins on the shelf, find one that is in the lower part,
+  and place the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - shelf
+    - rel_z-
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00022.yaml
+template_id: place-relationship-absolute-at--rel_z-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 111.77955941585431
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.388481859973939
+    - 0.7788844327885784
+    - 0.23438610613158195
+    focus:
+    - 0.31174401107422434
+    - 2.500504865755075
+    - 0.0259999999999998
+  robot_js:
+  - 1.1613203287124634
+  - 1.2268975973129272
+  - 0.06035691499710083
+  - 1.5858796834945679
+  - -0.9946211576461792
+  - 0.8726140856742859
+  - -1.6178287267684937
+  - -0.18301287293434143
+  - 2.539144515991211
+  - -0.33661597967147827
+  - 0.03999999910593033
+  - 0.03975549712777138
+  grasped:
+    name: book_1
+    grasped_pos:
+    - 0.09884150226911985
+    - 1.2508036285565645
+    - 0.9561777445079901
+    grasped_ori:
+    - -0.10539391070970652
+    - 0.938677423487979
+    - 0.2948478235728162
+    - 0.14436612883102956
+uid: place-relationship-absolute-at--rel_z-__00002__00022__10-60-249-238-402d0a__189e36d0c67980b2__4a51__b5
+split_info: direct

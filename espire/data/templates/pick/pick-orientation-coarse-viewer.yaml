@@ -1,0 +1,31 @@
+template: [
+  "from the table, [A1] a [O1] among the [O1]s to your [R1].",
+  "from all [O1]s on the table, [A1] one that is to your [R1].",
+  "from the items on the table, find a [O1] to your [R1], and [A1] it."
+]
+params:
+  R1:
+    value: [left, right]
+    key: [ori_y+, ori_y-]
+  O1:
+    refer: C_book
+    key: book
+  A1:
+    refer: C_pick
+    key: pick
+
+core_param: R1
+
+init:
+  var:
+    - def: RelWith(O1, view, R1)
+    
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [spine, top_edge, bottom_edge, fore_edge]
+
+grounding: var_0
+
+goal:
+  - Grasped(var_0)

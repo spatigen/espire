@@ -1,0 +1,129 @@
+sentence: find an available spot on the shelf, between the Pagoda statue and the teddy
+  bear, and set the book there.
+var_exprs:
+- - HasAttr
+  - - space
+    - available
+- - RelWith
+  - - space
+    - <shelf_near_pair>=on_shelf_deco_2,on_shelf_deco_1
+    - between
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00056.yaml
+template_id: place-relationship-shelf-between--between
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 82.0710725732603
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.4157716877454962
+    - -0.747615581286331
+    - 0.3160494968358538
+    focus:
+    - 0.20779418221907703
+    - -2.5078820232170353
+    - -0.019000000000000128
+  robot_js:
+  - 0.9456967711448669
+  - -1.5105090141296387
+  - 0.26186662912368774
+  - -1.4911656379699707
+  - -1.0752182006835938
+  - -0.5845595002174377
+  - -0.3468012809753418
+  - -0.17458413541316986
+  - 0.7654981017112732
+  - 1.3167940378189087
+  - 0.03999999910593033
+  - 0.03975530341267586
+  grasped:
+    name: book_6
+    grasped_pos:
+    - 0.24719637231693437
+    - -1.2065484430797875
+    - 1.0313028435088347
+    grasped_ori:
+    - 0.10156925341416984
+    - 0.19272048536594444
+    - -0.12368391885273866
+    - 0.9681140374451929
+uid: place-relationship-shelf-between--between__00002__00056__10-60-249-238-402d0a__189e366828ac2022__4a51__a0
+split_info: middle
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.8
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.7648047078166833
+    - 0.8
+    - 0.8048511351899648
+    - 0.8150022698805335
+    - 0.8350039702808034
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.16585623015755976
+    - 0.42125676835987147
+    - 0.8
+    - 1.1574114316227277
+    - 1.347365021904164
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.1703733797763925
+    - 0.4330642318916598
+    - 0.8
+    - 0.8711660859937623
+    - 1.1287488154945982
+    - 1.6
+  split_type: middle

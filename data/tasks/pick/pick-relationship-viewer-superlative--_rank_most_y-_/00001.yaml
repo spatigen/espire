@@ -1,0 +1,55 @@
+sentence: from your current viewpoint, find the second rightmost book on the table,
+  and fetch it.
+var_exprs:
+- - RelWith
+  - - book
+    - view
+    - <rank_most_y->=2
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00023.yaml
+template_id: pick-relationship-viewer-superlative--<rank_most_y->
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 55.12901242359288
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.10110895376944318
+    - 0.14394684422983828
+    - 0.35565713863670223
+    focus:
+    - 0.28073613982172163
+    - -0.03691505746361934
+    - -0.4551271070900096
+  robot_js:
+  - -0.18231575191020966
+  - 0.38293418288230896
+  - 0.019360890612006187
+  - 0.1300179809331894
+  - -0.8286938667297363
+  - -0.532128095626831
+  - -1.0241799354553223
+  - 0.0675833597779274
+  - 2.232924461364746
+  - 0.5689545273780823
+  - 0.03999999910593033
+  - 0.03996593505144119
+uid: pick-relationship-viewer-superlative--<rank_most_y->__00001__00023__10-60-249-238-402d0a__189e1ef5bd90742d__d51__5a

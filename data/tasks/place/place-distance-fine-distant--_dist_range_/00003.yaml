@@ -1,0 +1,85 @@
+sentence: find an available compartment on the shelf, located 80cm to 150cm away from
+  the crown of the decorative disk, and set the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <dist_range>=(0.8,1.5)
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00028.yaml
+template_id: place-distance-fine-distant--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 283.33096467631736
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.1865205673661563
+    - 0.72464433821043
+    - 0.38723089456758863
+    focus:
+    - 0.3790040021278549
+    - 2.455147992098923
+    - -0.15300000000000002
+  robot_js:
+  - 0.1483151614665985
+  - 1.5130841732025146
+  - 0.5771540403366089
+  - 1.5338002443313599
+  - -1.1442925930023193
+  - -1.5631948709487915
+  - -1.4292609691619873
+  - 0.02043628692626953
+  - 1.9009644985198975
+  - 1.4296690225601196
+  - 0.03999999910593033
+  - 0.03975512087345123
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.3612988051027643
+    - 1.2898242243990454
+    - 0.9783013754238121
+    grasped_ori:
+    - -0.43840507754647445
+    - 0.25634510834812596
+    - -0.10348120769997993
+    - 0.8552074678464934
+uid: place-distance-fine-distant--<dist_range>__00003__00028__10-60-249-238-402d0a__189e74d7ffd29293__2375__1b
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 0.7965230127624956
+    - 1.017277703090779
+    - 1.772
+  split_type: direct

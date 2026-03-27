@@ -1,0 +1,69 @@
+sentence: put the book in a second farthest available slot from you.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - view
+    - <rank_far>=2
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00091.yaml
+template_id: place-distance-coarse-viewer--<rank_far>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 82.23995006930194
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.554773013283103
+    - 0.8491947774490927
+    - 0.29202414642555974
+    focus:
+    - 0.039986205524544384
+    - 2.40424843624457
+    - -0.14300000000000002
+  robot_js:
+  - 1.5198689699172974
+  - 0.9773075580596924
+  - 0.670246958732605
+  - -0.23424991965293884
+  - -1.7591310739517212
+  - 0.26991087198257446
+  - -0.07285412400960922
+  - 0.4239652156829834
+  - 2.588884115219116
+  - 1.6634831428527832
+  - 0.03999999910593033
+  - 0.039755143225193024
+  grasped:
+    name: book_6
+    grasped_pos:
+    - 0.06583890486780372
+    - 1.2648311874993623
+    - 0.9217012258132166
+    grasped_ori:
+    - -0.29551191233321245
+    - -0.15037715272327923
+    - 0.03043502933370701
+    - -0.9429385614118577
+uid: place-distance-coarse-viewer--<rank_far>__00001__00091__10-60-249-238-402d0a__189e35ed6b4ab7e2__4a51__93
+split_info: view

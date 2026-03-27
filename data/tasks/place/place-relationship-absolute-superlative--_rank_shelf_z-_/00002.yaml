@@ -1,0 +1,69 @@
+sentence: position the book in an available space in row 3 from the bottom.
+var_exprs:
+- - RelWith
+  - - space
+    - absolute
+    - <rank_shelf_z->=3
+- - HasAttr
+  - - space
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00088.yaml
+template_id: place-relationship-absolute-superlative--<rank_shelf_z->
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 6.104912823804245
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.5735223127640872
+    - -0.8542248703326429
+    - 0.3278239419210305
+    focus:
+    - -0.14956646872446924
+    - -2.4585570201322766
+    - -0.14300000000000002
+  robot_js:
+  - 0.26665374636650085
+  - -1.1384376287460327
+  - 0.39133790135383606
+  - 0.30226147174835205
+  - 0.2988584339618683
+  - -0.7260729074478149
+  - -1.1108075380325317
+  - -0.77076256275177
+  - 1.8470189571380615
+  - 0.00720621831715107
+  - 0.03999999910593033
+  - 0.03975529223680496
+  grasped:
+    name: book_2
+    grasped_pos:
+    - 0.3743136213919665
+    - -1.512903737925828
+    - 1.0731335524283427
+    grasped_ori:
+    - -0.6106749300048193
+    - -0.2882636945897198
+    - 0.033348095724409506
+    - -0.7367958175482877
+uid: place-relationship-absolute-superlative--<rank_shelf_z->__00002__00088__10-60-249-238-402d0a__189e37b61ef17436__4a51__dc
+split_info: middle

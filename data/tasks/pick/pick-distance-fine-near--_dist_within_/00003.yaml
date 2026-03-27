@@ -1,0 +1,54 @@
+sentence: grab a book on the table that is less than 0.2m away from the bicycle sculpture.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_1
+    - <dist_within>=0.2
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00069.yaml
+template_id: pick-distance-fine-near--<dist_within>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 257.78510052440816
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.14440162717077865
+    - -0.3713199743185682
+    - 0.3361400235752563
+    focus:
+    - 0.2708451400596989
+    - -0.31197800431793116
+    - -0.3941230217503694
+  robot_js:
+  - -0.13714326918125153
+  - 0.10542872548103333
+  - 0.005821452010422945
+  - 0.7429020404815674
+  - -0.846164345741272
+  - -0.7376806139945984
+  - -0.36715206503868103
+  - -0.31064078211784363
+  - 1.7484711408615112
+  - 0.33723685145378113
+  - 0.03999999165534973
+  - 0.039999984204769135
+uid: pick-distance-fine-near--<dist_within>__00003__00069__10-60-249-238-402d0a__189e78ede8d722ab__351a__22

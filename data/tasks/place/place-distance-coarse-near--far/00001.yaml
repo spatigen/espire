@@ -1,0 +1,87 @@
+sentence: from the shelf, find an available slot farthest from the picture frame,
+  and set the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_1
+    - far
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00017.yaml
+template_id: place-distance-coarse-near--far
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 339.60651375264905
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 1
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.019753073098873
+    - 0.7185553796829034
+    - 0.14591366827438113
+    focus:
+    - 0.15553831685544428
+    - 2.5520367676112232
+    - -0.15300000000000002
+  robot_js:
+  - 0.9558143615722656
+  - 1.1496610641479492
+  - 0.011301467195153236
+  - 0.2647221088409424
+  - -1.1666781902313232
+  - 0.7087588310241699
+  - -0.3013235628604889
+  - 0.6096068024635315
+  - 1.631527304649353
+  - 0.3970758020877838
+  - 0.03999993950128555
+  - 0.03975830599665642
+  grasped:
+    name: book_5
+    grasped_pos:
+    - -0.2355347121204994
+    - 1.3928048604838172
+    - 0.8008804034042345
+    grasped_ori:
+    - 0.6960121045520562
+    - 0.1641842334109953
+    - 0.03627606546036127
+    - 0.6980649933143597
+uid: place-distance-coarse-near--far__00001__00017__10-60-249-238-402d0a__189e364f9a2b8854__4a51__9d
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 0.1650762353922633
+    - 0.4869281738120981
+    - 1.2556697585657985
+    - 1.476921677311607
+    - 1.772
+  split_type: direct

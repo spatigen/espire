@@ -1,0 +1,121 @@
+sentence: from all available spots on the shelf, find one that is to the left of the
+  pillar bookend, and position the book inside.
+var_exprs:
+- - HasAttr
+  - - space
+    - available
+- - RelWith
+  - - space
+    - <shelf_near_normal>=on_shelf_deco_2
+    - ori_y+
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00076.yaml
+template_id: place-orientation-coarse-near-relative--ori_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 188.98197041278445
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.1797802321333082
+    - 0.8120356975642344
+    - 0.113880571655121
+    focus:
+    - -0.17092067132447092
+    - 2.483713746245663
+    - -0.019000000000000128
+  robot_js:
+  - 0.046308450400829315
+  - 1.3995405435562134
+  - 0.1509387344121933
+  - 1.5912781953811646
+  - -1.051892638206482
+  - -1.0515222549438477
+  - -1.2328259944915771
+  - 0.21796400845050812
+  - 1.281447410583496
+  - 1.2904887199401855
+  - 0.039999980479478836
+  - 0.03975523263216019
+  grasped:
+    name: book_4
+    grasped_pos:
+    - -0.07864187166394386
+    - 1.3279805521911099
+    - 0.8883630071653585
+    grasped_ori:
+    - 0.9935875461717856
+    - -0.09799104102069357
+    - 0.03877779785406023
+    - 0.04096127885699207
+uid: place-orientation-coarse-near-relative--ori_y+__00000__00076__10-60-249-238-402d0a__189e32cdc3932d0c__4a51__12
+split_info: direct
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.6680039099222153
+    - 0.8976509740564722
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.6333795142548825
+    - 0.900900884007541
+    - 1.0091048416660806
+    - 1.174841744434103
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.6885439852019135
+    - 0.9444977941949411
+    - 1.6
+  split_type: direct

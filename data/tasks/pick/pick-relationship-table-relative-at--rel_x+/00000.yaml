@@ -1,0 +1,54 @@
+sentence: find a book at the back of the table, and fetch it.
+var_exprs:
+- - RelWith
+  - - book
+    - table_rel
+    - rel_x+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00097.yaml
+template_id: pick-relationship-table-relative-at--rel_x+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 208.88226526686384
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.10551156155168129
+    - -0.25878123769857964
+    - 0.2823968344827301
+    focus:
+    - 0.22286669806786435
+    - -0.011006268130353214
+    - -0.3625849497752641
+  robot_js:
+  - -0.09455712139606476
+  - 0.4384044110774994
+  - 0.1140633225440979
+  - 0.14482201635837555
+  - -1.200509786605835
+  - -1.0953056812286377
+  - -1.3640251159667969
+  - 0.574436366558075
+  - 2.1599323749542236
+  - 0.25396689772605896
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-relationship-table-relative-at--rel_x+__00000__00097__10-60-249-238-402d0a__189e1c31fbb7dae8__d51__1c

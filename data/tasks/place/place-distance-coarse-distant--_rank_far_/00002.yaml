@@ -1,0 +1,70 @@
+sentence: position the book in an available bin on the shelf that is second farthest
+  from the crown of the marble bust.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <rank_far>=2
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00036.yaml
+template_id: place-distance-coarse-distant--<rank_far>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 186.82398558803203
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.7776237222808062
+    - 0.7179944623880807
+    - 0.2750942859491967
+    focus:
+    - -0.19909609638854364
+    - 2.4942507345080838
+    - 0.0259999999999998
+  robot_js:
+  - 0.28449830412864685
+  - 1.4948714971542358
+  - 0.4309360086917877
+  - -0.4327717423439026
+  - -1.1649972200393677
+  - -1.3840242624282837
+  - -1.9582273960113525
+  - 1.0249024629592896
+  - 0.7968398332595825
+  - 1.1292539834976196
+  - 0.03999999910593033
+  - 0.03975529596209526
+  grasped:
+    name: book_1
+    grasped_pos:
+    - -0.3906137965791347
+    - 1.3201721140090363
+    - 1.082945078499331
+    grasped_ori:
+    - -0.8938546716606651
+    - -0.04095667247971291
+    - 0.1975563003346886
+    - -0.4003971592405027
+uid: place-distance-coarse-distant--<rank_far>__00002__00036__10-60-249-238-402d0a__189e34c9146e3841__4a51__60
+split_info: direct

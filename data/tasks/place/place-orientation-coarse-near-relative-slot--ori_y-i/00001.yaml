@@ -1,0 +1,70 @@
+sentence: put the book in an available compartment on the shelf that is immediately
+  to the right of the pillar bookend.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_2
+    - ori_y-i
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00065.yaml
+template_id: place-orientation-coarse-near-relative-slot--ori_y-i
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 225.34401034523364
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.3974098861405888
+    - -0.877825528345975
+    - 0.13423729213352997
+    focus:
+    - 0.2436578038173602
+    - -2.4195813461394935
+    - -0.14300000000000002
+  robot_js:
+  - 0.19056090712547302
+  - -1.597244381904602
+  - 0.5367569923400879
+  - 0.08226810395717621
+  - 0.4174104928970337
+  - 0.5223106741905212
+  - -1.6657919883728027
+  - -0.27598807215690613
+  - 0.6978188157081604
+  - -0.6184283494949341
+  - 0.03999866545200348
+  - 0.0390743613243103
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.033247919694436245
+    - -1.505387656419781
+    - 0.8924066128999905
+    grasped_ori:
+    - 0.8892857652400905
+    - 0.06587565291907439
+    - -0.14683766765846912
+    - -0.42810036843064436
+uid: place-orientation-coarse-near-relative-slot--ori_y-i__00001__00065__10-60-249-238-402d0a__189e358f23dca792__4a51__84
+split_info: direct

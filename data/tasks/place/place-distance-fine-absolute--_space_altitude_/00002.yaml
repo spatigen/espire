@@ -1,0 +1,77 @@
+sentence: position the book in a shelf slot roughly 170cm from the floor.
+var_exprs:
+- - HasAttr
+  - - cell
+    - <space_altitude>=1.7000000476837158
+grounding_var: var_0
+goal_exprs:
+- - AtSpace
+  - - var_0
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00079.yaml
+template_id: place-distance-fine-absolute--<space_altitude>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 175.35674200160867
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.04676502814901
+    - -0.7528857323655209
+    - 0.10154072759458277
+    focus:
+    - 0.4058407116410753
+    - -2.516211220524907
+    - -0.15300000000000002
+  robot_js:
+  - 0.8085036873817444
+  - -0.2972266674041748
+  - 0.24031083285808563
+  - 1.227039098739624
+  - -1.293528437614441
+  - -1.1231508255004883
+  - -0.09510241448879242
+  - -0.2504507303237915
+  - 2.7513558864593506
+  - 0.2670173943042755
+  - 0.03999999910593033
+  - 0.03971827030181885
+  grasped:
+    name: book_2
+    grasped_pos:
+    - 0.058010587566596106
+    - -1.257907297187983
+    - 0.9049477884697269
+    grasped_ori:
+    - -0.6294748601675032
+    - 0.2981206941695301
+    - 0.01665471049695927
+    - 0.7173618840886673
+uid: place-distance-fine-absolute--<space_altitude>__00002__00079__10-60-249-238-402d0a__189e3738afe0742a__4a51__c8
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 1.772
+  split_type: direct

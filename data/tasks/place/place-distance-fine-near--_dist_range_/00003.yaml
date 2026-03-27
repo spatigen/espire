@@ -1,0 +1,87 @@
+sentence: find an available bin on the shelf, located 70cm to 80cm away from the teddy
+  bear, and put the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_1
+    - <dist_range>=(0.7,0.8)
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00051.yaml
+template_id: place-distance-fine-near--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 236.62780498986527
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.0325364758303994
+    - -0.7461407477348097
+    - 0.22540912416533376
+    focus:
+    - -0.23288678449531386
+    - -2.4985482037858415
+    - -0.15300000000000002
+  robot_js:
+  - 0.8473038673400879
+  - -0.4783613681793213
+  - 0.7946804761886597
+  - 0.7275449633598328
+  - -1.7588409185409546
+  - -1.374659538269043
+  - -0.39706072211265564
+  - -0.27989891171455383
+  - 3.232909917831421
+  - 0.8604616522789001
+  - 0.03999999910593033
+  - 0.03975527733564377
+  grasped:
+    name: book_2
+    grasped_pos:
+    - -0.2980482941794346
+    - -1.2922655428703
+    - 0.9996474563607273
+    grasped_ori:
+    - -0.006494692374651556
+    - 0.870349160584628
+    - 0.48972702441227833
+    - 0.05116247844747107
+uid: place-distance-fine-near--<dist_range>__00003__00051__10-60-249-238-402d0a__189e7570a6f6da51__2375__2f
+split_info: direct
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.0
+    - 0.5997508305135211
+    - 0.8855871305960352
+    - 1.1121172806482202
+    - 1.388296975002695
+    - 1.454
+  split_type: direct

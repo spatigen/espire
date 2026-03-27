@@ -1,0 +1,70 @@
+sentence: take a book 0.1m to 0.2m away from the succulents on the table.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_1
+    - <dist_range>=(0.1,0.2)
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00071.yaml
+template_id: pick-distance-fine-near--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 345.8637659744351
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.10350137049012642
+    - -0.15752785708921657
+    - 0.5401563832992946
+    focus:
+    - 0.16183278731261413
+    - 0.0032624245226070547
+    - -0.44287709452886137
+  robot_js:
+  - -0.19045935571193695
+  - -0.26018181443214417
+  - 0.2231893688440323
+  - 1.1538082361221313
+  - -1.2173526287078857
+  - 0.3570464849472046
+  - -1.7431751489639282
+  - -0.6481422781944275
+  - 1.896499752998352
+  - 0.6888680458068848
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-fine-near--<dist_range>__00003__00071__10-60-249-238-402d0a__189e794765b82d91__351a__2e
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.0
+    - 0.2859683920533831
+    - 0.5390886300121233
+    - 1.1625538479476898
+    - 1.340499106217374
+    - 1.454

@@ -1,0 +1,23 @@
+motion_gen:
+# https://curobo.org/_api/curobo.wrap.reacher.motion_gen.html#curobo.wrap.reacher.motion_gen.MotionGenConfig
+  interpolation_steps: 10000
+  interpolation_dt: 0.0166667
+  grad_trajopt_iters: 500
+  trajopt_tsteps: 32
+  maximum_trajectory_dt: 1.0
+  evaluate_interpolated_trajectory: true
+  high_precision: true
+  collision_activation_distance: 0.008
+  collision_cache:
+    obb: 500
+    mesh: 0
+
+motion_gen_plan:
+# https://curobo.org/_api/curobo.wrap.reacher.motion_gen.html#curobo.wrap.reacher.motion_gen.MotionGenPlanConfig
+  motion_gen_timeout: 20
+  pre_solve_timeout: 5
+  hack_solve_timeout: 5
+  max_motion_attempts: 60
+  enable_graph_attempts: 6
+  finetune_attempts: 10
+  num_graph_seeds: 1

@@ -1,0 +1,123 @@
+sentence: set the book in an available region on the shelf that is behind the alarm
+  clock.
+var_exprs:
+- - RelWith
+  - - space
+    - <shelf_near_intrinsic>=on_shelf_deco_1
+    - ori_x-
+- - HasAttr
+  - - space
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00002.yaml
+template_id: place-orientation-coarse-near-intrinsic--ori_x-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 62.38823878128563
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.3223632327866113
+    - -0.8595404618960687
+    - 0.29876069225116475
+    focus:
+    - -0.04526125378424914
+    - -2.404162313216814
+    - -0.019000000000000128
+  robot_js:
+  - 0.23624061048030853
+  - -0.9435205459594727
+  - 0.4294879734516144
+  - 0.01694570668041706
+  - -0.5968937277793884
+  - -0.8413533568382263
+  - -2.1849446296691895
+  - -1.3534996509552002
+  - 2.524282455444336
+  - 0.012247228063642979
+  - 0.03999999910593033
+  - 0.039755258709192276
+  grasped:
+    name: book_1
+    grasped_pos:
+    - 0.08793547240119103
+    - -1.455683267394725
+    - 0.9601192273485388
+    grasped_ori:
+    - 0.932188577290785
+    - 0.21655962666738315
+    - 0.19298862684673493
+    - 0.21652199512769513
+uid: place-orientation-coarse-near-intrinsic--ori_x-__00001__00002__10-60-249-238-402d0a__189e33f45c96b1a8__4a51__3b
+split_info: direct
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.29139978795951643
+    - 0.5379055981387864
+    - 0.8252648427922845
+    - 1.0386211614490999
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.7590340031622759
+    - 0.7908070971153044
+    - 0.801489990378115
+    - 0.8384900668038766
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.7408655927857588
+    - 0.8481441493943278
+    - 1.6
+  - name: cell_3
+    row_idx:
+    - 3
+    - 3
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 1.6
+  split_type: direct

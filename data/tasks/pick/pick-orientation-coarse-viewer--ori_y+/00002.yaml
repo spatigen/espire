@@ -1,0 +1,54 @@
+sentence: from the table, fetch a book among the books to your left.
+var_exprs:
+- - RelWith
+  - - book
+    - view
+    - ori_y+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00038.yaml
+template_id: pick-orientation-coarse-viewer--ori_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 233.44264794684764
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.03237767715255546
+    - -0.22818292738428614
+    - 0.28578211934385367
+    focus:
+    - 0.12816678058798286
+    - 0.16125330447121689
+    - -0.43741978921779057
+  robot_js:
+  - -0.13800102472305298
+  - 0.2582690119743347
+  - 0.014195509254932404
+  - 0.757905125617981
+  - -1.3941242694854736
+  - 0.03488211706280708
+  - -1.4681575298309326
+  - -1.1375983953475952
+  - 1.9500694274902344
+  - 1.7882126569747925
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-orientation-coarse-viewer--ori_y+__00002__00038__10-60-249-238-402d0a__189e22e91d241623__d51__c3

@@ -1,0 +1,53 @@
+params:
+  P1: &P1_BASE
+    value: [<C_approx> <1>]
+    key: <book_size>
+  O1: &O1_BASE
+    refer: C_book
+    key: book
+  A1: &A1_BASE
+    refer: C_pick
+    key: pick
+
+groups:
+  - template: [
+      "from the table, [A1] a [O1] with a vertical height of [P1].",
+      "from the table, [A1] a [O1] whose height is [P1].",
+      "from the table, [A1] a [O1] [P1] tall.",
+    ]
+    params:
+      P1:
+        <<: *P1_BASE
+        key: <book_height>
+      O1: *O1_BASE
+      A1: *A1_BASE
+
+  - template: [
+      "from the table, [A1] a [O1] with a width of [P1].",
+      "from the table, [A1] a [O1] whose width is [P1].",
+      "from the table, [A1] a [O1] [P1] wide.",
+    ]
+    params:
+      P1:
+        <<: *P1_BASE
+        key: <book_width>
+      O1: *O1_BASE
+      A1: *A1_BASE
+
+init:
+  var:
+    - def: HasAttr(O1, P1)
+
+core_param: P1
+    
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [spine, top_edge, bottom_edge, fore_edge]
+
+scene_requirements:
+
+grounding: var_0
+
+goal:
+  - Grasped(var_0)

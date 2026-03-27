@@ -1,0 +1,55 @@
+sentence: find a book at the front of the table, with respect to the table's front,
+  and take it.
+var_exprs:
+- - RelWith
+  - - book
+    - table
+    - rel_x+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00054.yaml
+template_id: pick-relationship-table-intrinsic-at--rel_x+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 75.66621381275505
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.06139691023531002
+    - 0.14724954103333376
+    - 0.38738300928096403
+    focus:
+    - 0.2288016591015561
+    - 0.1328985790756244
+    - -0.3384119231642986
+  robot_js:
+  - -0.12524022161960602
+  - 0.36520564556121826
+  - 0.19217075407505035
+  - 0.5265189409255981
+  - -1.7512165307998657
+  - -0.3854866325855255
+  - -2.0157458782196045
+  - 0.059162016957998276
+  - 2.0325183868408203
+  - -0.5122279524803162
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-relationship-table-intrinsic-at--rel_x+__00000__00054__10-60-249-238-402d0a__189e1f7944a52935__d51__62

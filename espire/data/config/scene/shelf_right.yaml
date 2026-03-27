@@ -1,0 +1,8 @@
+defaults:
+  - default
+
+bookshelf:
+  default_settings:
+    facing: left
+    placement: right
+    tabletop: false 

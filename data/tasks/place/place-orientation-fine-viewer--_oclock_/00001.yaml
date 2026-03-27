@@ -1,0 +1,70 @@
+sentence: from all available compartments on the shelf, find one that is at 1 o'clock
+  of you, and put the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - view
+    - <oclock>=1
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00016.yaml
+template_id: place-orientation-fine-viewer--<oclock>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 200.22671178559023
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 0.7818340831359085
+    - -0.880691412220316
+    - 0.1827479332157873
+    focus:
+    - 0.3173850127001562
+    - -2.4002940010557783
+    - -0.14300000000000002
+  robot_js:
+  - 0.3490174412727356
+  - -1.6472995281219482
+  - 0.10027329623699188
+  - -0.20116595923900604
+  - -0.922355055809021
+  - 1.3282954692840576
+  - -1.6471551656723022
+  - -1.006054401397705
+  - 1.1845325231552124
+  - 0.9735020995140076
+  - 0.03999985754489899
+  - 0.03999967500567436
+  grasped:
+    name: book_5
+    grasped_pos:
+    - 0.017814539709124333
+    - -1.3180428232157206
+    - 0.8701288675558558
+    grasped_ori:
+    - 0.8885504011594632
+    - 0.1649110683688926
+    - -0.20983659575010968
+    - -0.3731636734903231
+uid: place-orientation-fine-viewer--<oclock>__00001__00016__10-60-249-238-402d0a__189e35dd40f1da1e__4a51__91
+split_info: view

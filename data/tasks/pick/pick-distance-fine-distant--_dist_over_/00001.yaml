@@ -1,0 +1,55 @@
+sentence: from all books on the table, grab one that is more than 2.3m away from the
+  mirror.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_distant>=table_back_deco
+    - <dist_over>=2.3
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00092.yaml
+template_id: pick-distance-fine-distant--<dist_over>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 49.73585959863632
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.1282023932661669
+    - -0.4928439004180105
+    - 0.5443390851107337
+    focus:
+    - 0.2180792910947592
+    - -0.34783276283995596
+    - -0.41539462359893364
+  robot_js:
+  - -0.11076811701059341
+  - -0.4358297288417816
+  - 0.03821098431944847
+  - 0.34820494055747986
+  - -1.1745978593826294
+  - 0.011932820081710815
+  - -1.599606990814209
+  - -0.1059115007519722
+  - 2.6748204231262207
+  - 0.5547580122947693
+  - 0.03999999165534973
+  - 0.03999998793005943
+uid: pick-distance-fine-distant--<dist_over>__00001__00092__10-60-249-238-402d0a__189e1fe4e33ce86d__d51__6e

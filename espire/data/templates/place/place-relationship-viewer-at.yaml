@@ -1,0 +1,47 @@
+template:
+  [
+    "[A1] the book in an [P1] [O1] [R1] of the shelf, from [O2].",
+    "from all [P1] [O1]s on the shelf, find one that is [R1], from [O2], and [A1] the book inside.",
+    "find an [P1] [O1] [R1] of the shelf from [O2], and [A1] the book inside.",
+  ]
+
+params:
+  P1:
+    refer: C_available
+    key: available
+  R1:
+    value: [on the left, on the right]
+    key: [rel_y+, rel_y-]
+  O1:
+    refer: C_slot
+    key: cell
+  O2:
+    value:
+      [
+        your front-facing viewpoint,
+        your current viewpoint,
+      ]
+    key: view
+  A1:
+    refer: C_place
+    key: place
+
+core_param: R1
+
+init:
+  var:
+    - def: HasAttr(O1, P1)
+    - def: RelWith(O1, O2, R1, var_0)
+
+manipulation_info:
+  action_type: A1
+  rotation_axis: [pitch, yaw, roll]
+  action_constraints: [horizontal, vertical, tilted]
+
+scene_requirements:
+  - has_slot
+
+grounding: var_1
+
+goal:
+  - AtSpace(var_1)

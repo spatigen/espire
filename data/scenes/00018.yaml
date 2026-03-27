@@ -1,0 +1,182 @@
+defaults:
+- scene: shelf_right
+- shelf/panel@scene.bookshelf: p0
+- _self_
+books:
+  book_0:
+    directory: books/14
+    size:
+      height: 0.216
+      width: 0.14
+      thickness: 0.02
+    supporters:
+    - name: book_0_bookend
+      path: bookends/flat/BridgeBookend.usd
+      size:
+      - 0.112
+      - 0.07
+      - 0.127
+      translation:
+      - -0.05250000953674312
+      - -0.36250001192092896
+      - 0.7200000286102295
+      orientation:
+      - 0.4175020284249813
+      - -6.247091475342674e-11
+      - 5.8207658514566845e-11
+      - 0.9086759908025667
+      reference: table
+    translation:
+    - -0.0681880265474319
+    - -0.37251245975494385
+    - 0.8337419629096985
+    orientation:
+    - 0.4136466182912336
+    - -0.005520949337548338
+    - -0.02099712463500608
+    - 0.910178617114081
+    reference: table
+  book_1:
+    directory: books/11
+    size:
+      height: 0.22
+      width: 0.15
+      thickness: 0.02
+    translation:
+    - -0.15679039061069489
+    - -0.0826120749115944
+    - 0.8084754347801208
+    orientation:
+    - 0.5581404185787006
+    - -0.43413406627390616
+    - -0.5581885195237509
+    - -0.4340880812936008
+    reference: table
+  book_23:
+    directory: books/16
+    orientation:
+    - 0.7101538514383974
+    - 6.661818303886531e-06
+    - -1.3207036296440074e-05
+    - -0.7040465233693047
+    translation:
+    - 0.08277153968811034
+    - -0.001364644384011626
+    - 0.819747745990753
+    reference: shelf
+  book_24:
+    directory: books/14
+    orientation:
+    - 0.7127410707157479
+    - -3.7925621167004566e-05
+    - 3.424633062883804e-05
+    - -0.7014272332208135
+    translation:
+    - 0.0822923183441162
+    - -0.005699826404452323
+    - 0.8592498302459715
+    reference: shelf
+  book_25:
+    directory: books/11
+    orientation:
+    - 0.7070948578400721
+    - -0.00016196811773583553
+    - 0.00022428225659012465
+    - -0.7071186502136163
+    translation:
+    - 0.08649134635925292
+    - 0.00012732500908896324
+    - 0.8937675356864927
+    reference: shelf
+decorations:
+  on_table_deco_1:
+    name: geometric sphere
+    directory: decoration/misc/4
+    translation:
+    - -0.07170085608959201
+    - 0.22071364521980286
+    - 0.6977855563163757
+    orientation:
+    - 0.9812381584209219
+    - -0.0039053630324841783
+    - 0.004963933978671991
+    - -0.19269609222233264
+    reference: table
+  on_table_deco_2:
+    name: rider figurine
+    directory: decoration/misc/2
+    translation:
+    - -0.009431824088096608
+    - -0.08251114189624786
+    - 0.6983680129051208
+    orientation:
+    - 0.9144166320146007
+    - -0.0017115358934296195
+    - -0.0008282512075076554
+    - 0.40476982068812545
+    reference: table
+  on_shelf_deco_1:
+    directory: decoration/misc/3
+    orientation:
+    - 0.9903332776433944
+    - -0.00032999741076166075
+    - -0.00019318875053219274
+    - 0.1387077970840397
+    translation:
+    - 0.03901171684265136
+    - -0.017353896051645275
+    - 1.4762985706329343
+    reference: shelf
+  on_shelf_deco_2:
+    directory: decoration/misc/1
+    orientation:
+    - 0.9428379718583836
+    - 0.0005039804392618887
+    - 0.0013353269425024168
+    - -0.33324843844741914
+    translation:
+    - 0.0719013214111328
+    - -0.0164936538785696
+    - 1.1379679441452024
+    reference: shelf
+  table_back_deco:
+    name: floor lamp
+    directory: decoration/lamp/2
+    translation:
+    - -1.8027345407374562
+    - -0.45514469880447095
+    - 0.0
+    orientation:
+    - -0.9500928268025471
+    - 0.0
+    - 0.0
+    - -0.31196733876857263
+    reference: table
+  shelf_aside_deco:
+    name: plant
+    directory: decoration/plant/3
+    translation:
+    - 0.11549997329711911
+    - 1.2230000495910642
+    - 0.0
+    orientation:
+    - 0.9914448613738104
+    - 0.0
+    - 0.0
+    - -0.13052619222005157
+    reference: shelf
+    side: left
+meta:
+  tags:
+    only_slot: false
+    has_slot: false
+    only_panel: true
+    has_empty: false
+    slot_full: false
+    pair_on_panel: false
+  idx: 18
+  category_id: PICK:less|PLACE:panel
+  stage_info:
+    TablePlacementStage: undirected
+    ShelfPlacementStage: one_third
+    FloorDecoPlacementStage: undirected_behind

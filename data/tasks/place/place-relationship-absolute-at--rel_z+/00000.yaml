@@ -1,0 +1,86 @@
+sentence: position the book in an available bin in the upper part of the shelf.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - shelf
+    - rel_z+
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00092.yaml
+template_id: place-relationship-absolute-at--rel_z+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 51.83886086226111
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.449726188433083
+    - 0.6838578094952137
+    - 0.21600282720938524
+    focus:
+    - 0.4329112489966975
+    - 2.5080170788325264
+    - -0.15300000000000002
+  robot_js:
+  - 0.44216734170913696
+  - 1.2679641246795654
+  - 0.23499886691570282
+  - 0.25969788432121277
+  - -0.603363573551178
+  - -0.929151713848114
+  - -1.784305453300476
+  - 0.7969270944595337
+  - 0.9316701889038086
+  - 1.0955787897109985
+  - 0.0399998277425766
+  - 0.039999961853027344
+  grasped:
+    name: book_5
+    grasped_pos:
+    - 0.17695238280616427
+    - 1.1942522250833845
+    - 0.8928351145694619
+    grasped_ori:
+    - 0.17819368649257614
+    - -0.044917329384122046
+    - -0.9700015444050836
+    - 0.15914285239034945
+uid: place-relationship-absolute-at--rel_z+__00000__00092__10-60-249-238-402d0a__189e3366f5177ddd__4a51__26
+split_info: direct
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 0.6462904723824867
+    - 0.9027524993527252
+    - 1.0173283065756868
+    - 1.352102083705814
+    - 1.772
+  split_type: direct

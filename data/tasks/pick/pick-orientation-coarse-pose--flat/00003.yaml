@@ -1,0 +1,53 @@
+sentence: grab a flat-lying book from the table.
+var_exprs:
+- - HasAttr
+  - - book
+    - flat
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00069.yaml
+template_id: pick-orientation-coarse-pose--flat
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 136.46689689021716
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood006_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.08679100874703027
+    - -0.038996260881711146
+    - 0.512606707975684
+    focus:
+    - 0.24649297273995385
+    - -0.1411413521067173
+    - -0.4494438915187726
+  robot_js:
+  - -0.3524172306060791
+  - 0.18200495839118958
+  - 0.1735849380493164
+  - 0.5087541937828064
+  - -1.0408507585525513
+  - -0.4244227111339569
+  - -1.5909430980682373
+  - -0.25942564010620117
+  - 2.6187801361083984
+  - 0.026835573837161064
+  - 0.03999999165534973
+  - 0.039999984204769135
+uid: pick-orientation-coarse-pose--flat__00003__00069__10-60-249-238-402d0a__189e77b54d6e7cb7__351a__10

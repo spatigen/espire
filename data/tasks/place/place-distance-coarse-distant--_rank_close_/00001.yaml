@@ -1,0 +1,70 @@
+sentence: from the shelf, find an available compartment second closest to the crown
+  of the plant, and position the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <rank_close>=2
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00066.yaml
+template_id: place-distance-coarse-distant--<rank_close>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 307.0628759355082
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.2488782950980608
+    - -0.818930451826944
+    - 0.38363397029247914
+    focus:
+    - 0.21790742486217582
+    - -2.4788556569241513
+    - -0.14300000000000002
+  robot_js:
+  - 0.9427828192710876
+  - -0.9965509176254272
+  - 0.11088872700929642
+  - -0.35245561599731445
+  - -0.6253052949905396
+  - -0.9202882647514343
+  - -0.7723288536071777
+  - -1.0969889163970947
+  - 1.8312393426895142
+  - 2.6920392513275146
+  - 0.03999999910593033
+  - 0.03975529223680496
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.019972963919309708
+    - -1.3737956255082093
+    - 1.084223340534973
+    grasped_ori:
+    - -0.9262838600830068
+    - -0.11619682293608839
+    - 0.1743933215901058
+    - 0.31318281925107916
+uid: place-distance-coarse-distant--<rank_close>__00001__00066__10-60-249-238-402d0a__189e35d82a7103f9__4a51__90
+split_info: direct

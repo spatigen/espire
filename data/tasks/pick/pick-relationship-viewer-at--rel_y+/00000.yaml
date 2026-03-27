@@ -1,0 +1,54 @@
+sentence: fetch a book on the left of the table, from your current viewpoint.
+var_exprs:
+- - RelWith
+  - - book
+    - view
+    - rel_y+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00001.yaml
+template_id: pick-relationship-viewer-at--rel_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 112.48257868365795
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 4
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.15057532918483663
+    - -0.09807122235969966
+    - 0.11879489255026576
+    focus:
+    - 0.10006290646589444
+    - -0.175018874269391
+    - -0.3896449209801023
+  robot_js:
+  - -0.6794936060905457
+  - 0.2497415989637375
+  - 0.019526351243257523
+  - 0.23728209733963013
+  - -0.9694731831550598
+  - -0.4786185324192047
+  - -2.4561328887939453
+  - 0.22719241678714752
+  - 3.307668447494507
+  - -0.19370847940444946
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-relationship-viewer-at--rel_y+__00000__00001__10-60-249-238-402d0a__189e1df9f8f14803__d51__3c

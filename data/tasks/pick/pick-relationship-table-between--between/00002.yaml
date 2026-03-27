@@ -1,0 +1,55 @@
+sentence: grab a book on the table that is located between the bicycle sculpture and
+  the succulents.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near_pair>=on_table_deco_2,on_table_deco_1
+    - between
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00074.yaml
+template_id: pick-relationship-table-between--between
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 212.31507864943188
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.19570463496617463
+    - -0.44626600336202094
+    - 0.3417647481437287
+    focus:
+    - 0.1668394186301414
+    - 0.23706213039046298
+    - -0.3789854209475667
+  robot_js:
+  - -0.6632946133613586
+  - 0.25692856311798096
+  - 0.42884257435798645
+  - 0.3383427858352661
+  - -1.0546019077301025
+  - -0.8972276449203491
+  - -2.172990322113037
+  - 0.1628766804933548
+  - 2.5108137130737305
+  - 0.5940777659416199
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-relationship-table-between--between__00002__00074__10-60-249-238-402d0a__189e22c2975938cb__d51__bf

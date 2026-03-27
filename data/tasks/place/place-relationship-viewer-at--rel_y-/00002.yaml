@@ -1,0 +1,88 @@
+sentence: from all available bins on the shelf, find one that is on the right, from
+  your front-facing viewpoint, and set the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - view
+    - rel_y-
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00030.yaml
+template_id: place-relationship-viewer-at--rel_y-
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 248.02882157708135
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.0556230267774027
+    - -0.846061587871944
+    - 0.2687573522651707
+    focus:
+    - -0.27794179771621896
+    - -2.4668650619240458
+    - -0.15300000000000002
+  robot_js:
+  - 0.8865554928779602
+  - -0.7774137854576111
+  - 0.3125661611557007
+  - -0.6704264879226685
+  - -0.2801249325275421
+  - -1.3005176782608032
+  - -1.7027875185012817
+  - 1.1395378112792969
+  - 3.2569549083709717
+  - 0.8704792857170105
+  - 0.03999984636902809
+  - 0.039755381643772125
+  grasped:
+    name: book_3
+    grasped_pos:
+    - -0.10002128753267413
+    - -1.4179381241060274
+    - 1.016363240469107
+    grasped_ori:
+    - -0.04363140425390149
+    - 0.8560012888173566
+    - 0.515093282857623
+    - -0.006083096317970325
+uid: place-relationship-viewer-at--rel_y-__00002__00030__10-60-249-238-402d0a__189e37648e34535e__4a51__ce
+split_info: view
+split_state:
+  panels:
+  - name: cell_5
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 4
+    borders:
+    - 0.0
+    - 0.13738660052925702
+    - 0.2987357627622577
+    - 0.4060144539369748
+    - 0.8181081866889309
+    - 1.0339344507507149
+    - 1.772
+  split_type: view

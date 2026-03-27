@@ -1,0 +1,53 @@
+sentence: from the table, take a book approximately 20cm tall.
+var_exprs:
+- - HasAttr
+  - - book
+    - <book_height>=0.2
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00084.yaml
+template_id: pick-attribute-fine--<book_height>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 23.93770771461833
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.11633668716619772
+    - 0.36572633133926524
+    - 0.20399497021555235
+    focus:
+    - 0.14543641161014786
+    - 0.042162522424830484
+    - -0.3880935199655041
+  robot_js:
+  - 0.061525940895080566
+  - 0.861691951751709
+  - 0.17388539016246796
+  - -0.18152034282684326
+  - -1.2839100360870361
+  - -0.9918473362922668
+  - -1.788846492767334
+  - 0.15220852196216583
+  - 2.360241413116455
+  - 0.46002253890037537
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-attribute-fine--<book_height>__00001__00084__10-60-249-238-402d0a__189e21587b97b93a__d51__98

@@ -1,0 +1,87 @@
+sentence: position the book in an available shelf slot in column 2 from the right.
+var_exprs:
+- - RelWith
+  - - cell
+    - shelf_rel
+    - <rank_shelf_y->=2
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00090.yaml
+template_id: place-relationship-shelf-relative-superlative--<rank_shelf_y->
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 22.431253090505102
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.4550536560641751
+    - -0.8202650649213146
+    - 0.2267525609409906
+    focus:
+    - 0.2972722096368191
+    - -2.535335957985342
+    - -0.15300000000000002
+  robot_js:
+  - 1.1541744470596313
+  - -0.6712237000465393
+  - 0.2994038462638855
+  - -0.5759235620498657
+  - -0.37022864818573
+  - -1.2495144605636597
+  - -1.900863766670227
+  - 1.337555170059204
+  - 3.3518893718719482
+  - 1.0418977737426758
+  - 0.03999994322657585
+  - 0.03999999910593033
+  grasped:
+    name: book_5
+    grasped_pos:
+    - 0.2501313266487503
+    - -1.296184647894364
+    - 0.864519918336706
+    grasped_ori:
+    - 0.07764578473628156
+    - 0.8200869351748955
+    - 0.5369329652823377
+    - 0.18202071767040678
+uid: place-relationship-shelf-relative-superlative--<rank_shelf_y->__00000__00090__10-60-249-238-402d0a__189e327aa809cbe0__4a51__7
+split_info: middle
+split_state:
+  panels:
+  - name: cell_4
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 3
+    borders:
+    - 0.0
+    - 0.28245868641021443
+    - 0.5722648300858851
+    - 0.727
+    - 1.0162125170601486
+    - 1.2380495760388868
+    - 1.454
+  split_type: middle

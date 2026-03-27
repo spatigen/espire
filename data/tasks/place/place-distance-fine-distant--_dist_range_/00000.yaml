@@ -1,0 +1,70 @@
+sentence: from the shelf, find an available compartment 0.9m to 1.5m away from the
+  crown of the copper balance scale, and position the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <dist_range>=(0.9,1.5)
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00063.yaml
+template_id: place-distance-fine-distant--<dist_range>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 180.85676262837555
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 2
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.3276415984574363
+    - -0.7317413554682872
+    - 0.30281197439981633
+    focus:
+    - -0.06502677734905485
+    - -2.438158500684022
+    - -0.14300000000000002
+  robot_js:
+  - 1.0086944103240967
+  - -0.627954363822937
+  - 0.28579819202423096
+  - -0.6674904823303223
+  - -0.2096501588821411
+  - -1.322964072227478
+  - -1.8497037887573242
+  - 1.1252944469451904
+  - 3.377990961074829
+  - 0.8362184166908264
+  - 0.03999999910593033
+  - 0.03975534811615944
+  grasped:
+    name: book_3
+    grasped_pos:
+    - 0.06882252328034276
+    - -1.217280942863338
+    - 0.9001301821940247
+    grasped_ori:
+    - 0.08366641491154106
+    - -0.2834177912515662
+    - -0.9490730250395643
+    - -0.10924595992614147
+uid: place-distance-fine-distant--<dist_range>__00000__00063__10-60-249-238-402d0a__189e3483353d30ba__4a51__54
+split_info: direct

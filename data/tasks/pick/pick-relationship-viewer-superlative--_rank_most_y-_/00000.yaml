@@ -1,0 +1,55 @@
+sentence: from your current viewpoint, find the third rightmost book on the table,
+  and take it.
+var_exprs:
+- - RelWith
+  - - book
+    - view
+    - <rank_most_y->=3
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00069.yaml
+template_id: pick-relationship-viewer-superlative--<rank_most_y->
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 81.82880322003913
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 7
+  shelf_texture: Wood081_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.1812606333245108
+    - -0.048219890027563085
+    - 0.47135928130216853
+    focus:
+    - 0.15714314558664794
+    - 0.3259644689450327
+    - -0.46825025313946234
+  robot_js:
+  - -0.19601599872112274
+  - 0.09628079831600189
+  - 0.1183658167719841
+  - 0.43463334441185
+  - -1.077008605003357
+  - -0.40167129039764404
+  - -1.21675443649292
+  - 0.5069457292556763
+  - 1.8432005643844604
+  - 0.13737362623214722
+  - 0.03999999165534973
+  - 0.039999984204769135
+uid: pick-relationship-viewer-superlative--<rank_most_y->__00000__00069__10-60-249-238-402d0a__189e1ebee8486fd5__d51__50

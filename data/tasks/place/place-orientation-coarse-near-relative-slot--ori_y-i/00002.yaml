@@ -1,0 +1,70 @@
+sentence: from all available bins on the shelf, find one that is immediately to the
+  right of the alarm clock, and set the book inside.
+var_exprs:
+- - RelWith
+  - - cell
+    - <shelf_near>=on_shelf_deco_1
+    - ori_y-i
+- - HasAttr
+  - - cell
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00068.yaml
+template_id: place-orientation-coarse-near-relative-slot--ori_y-i
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 128.1007082093626
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.23815786723293
+    - 0.8382618232164194
+    - 0.22370169079181013
+    focus:
+    - -0.11863032559807876
+    - 2.5226146503159383
+    - -0.14300000000000002
+  robot_js:
+  - -0.26508456468582153
+  - 1.180844783782959
+  - 0.5296386480331421
+  - -0.07169429212808609
+  - 0.444419264793396
+  - -0.05168947950005531
+  - -1.4637510776519775
+  - 1.593029260635376
+  - 1.9094537496566772
+  - 0.6090499758720398
+  - 0.03999999910593033
+  - 0.03975529596209526
+  grasped:
+    name: book_1
+    grasped_pos:
+    - -0.016581428134110544
+    - 1.3262291910518913
+    - 1.0130623795148175
+    grasped_ori:
+    - -0.08135644898679999
+    - 0.22435536752643828
+    - 0.970347635357527
+    - -0.03835705706113169
+uid: place-orientation-coarse-near-relative-slot--ori_y-i__00002__00068__10-60-249-238-402d0a__189e3790667852ac__4a51__d7
+split_info: direct

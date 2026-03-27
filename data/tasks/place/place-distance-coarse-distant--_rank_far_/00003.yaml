@@ -1,0 +1,70 @@
+sentence: find an available slot on the shelf, located third farthest from the top
+  of the copper weighing scale, and position the book inside.
+var_exprs:
+- - HasAttr
+  - - cell
+    - available
+- - RelWith
+  - - cell
+    - <shelf_distant>=shelf_aside_deco
+    - <rank_far>=3
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00063.yaml
+template_id: place-distance-coarse-distant--<rank_far>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 157.42570701956018
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 0
+  shelf_texture: Wood049_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.5697572657034633
+    - -0.7932865649607499
+    - 0.24685870503228258
+    focus:
+    - -0.16540393152592597
+    - -2.4691363217274493
+    - -0.14300000000000002
+  robot_js:
+  - 0.4374582767486572
+  - -1.248704195022583
+  - 0.42057880759239197
+  - -0.42898061871528625
+  - -0.057490818202495575
+  - 0.6640095710754395
+  - -1.9638017416000366
+  - -0.556077778339386
+  - 0.7473488450050354
+  - -1.27206289768219
+  - 0.03999999910593033
+  - 0.039756447076797485
+  grasped:
+    name: book_3
+    grasped_pos:
+    - 0.22031820486720954
+    - -1.325435655728858
+    - 0.87447133061954
+    grasped_ori:
+    - 0.10323806446156569
+    - -0.8785237495868238
+    - 0.45382158974843156
+    - -0.10762847270283019
+uid: place-distance-coarse-distant--<rank_far>__00003__00063__10-60-249-238-402d0a__189e756b21d5b331__2375__2e
+split_info: direct

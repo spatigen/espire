@@ -1,0 +1,54 @@
+sentence: find a book on the left of the table, and grab it.
+var_exprs:
+- - RelWith
+  - - book
+    - table_rel
+    - rel_y+
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00098.yaml
+template_id: pick-relationship-table-relative-at--rel_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 247.99938576265708
+  floor_texture: 4K-carpet_floor_3-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 6
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.1256996274609632
+    - 0.14845662159083753
+    - 0.5952814864851301
+    focus:
+    - 0.21375174957110765
+    - 0.04618952068813609
+    - -0.47952675700327396
+  robot_js:
+  - -0.4413871169090271
+  - 0.27301377058029175
+  - 0.10862986743450165
+  - -0.054826296865940094
+  - -0.494433730840683
+  - -0.04667071998119354
+  - -0.902502179145813
+  - -0.03470023721456528
+  - 2.141794204711914
+  - 0.19164222478866577
+  - 0.03999999910593033
+  - 0.03999999910593033
+uid: pick-relationship-table-relative-at--rel_y+__00001__00098__10-60-249-238-402d0a__189e1d3a8b679fb6__d51__33

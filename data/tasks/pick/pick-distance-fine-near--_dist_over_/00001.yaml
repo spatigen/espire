@@ -1,0 +1,55 @@
+sentence: from all books on the table, fetch one that is more than 50cm away from
+  the Newton's cradle.
+var_exprs:
+- - RelWith
+  - - book
+    - <table_near>=on_table_deco_1
+    - <dist_over>=0.5
+grounding_var: var_0
+goal_exprs:
+- - Grasped
+  - - var_0
+action_key: pick
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - spine
+  - top_edge
+  - bottom_edge
+  - fore_edge
+scene: 00065.yaml
+template_id: pick-distance-fine-near--<dist_over>
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 161.84527905628468
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 3
+  shelf_texture: Wood004_1K-PNG_Color
+  post_view_translation:
+    view:
+    - -0.15252600621990697
+    - 0.3625180326195443
+    - 0.14478813034262306
+    focus:
+    - 0.1270008727795674
+    - 0.120559267148725
+    - -0.4623654358366327
+  robot_js:
+  - 0.07284369319677353
+  - 1.0507134199142456
+  - 0.10598457604646683
+  - 0.8876380920410156
+  - -1.528681993484497
+  - -0.35256487131118774
+  - -0.29563868045806885
+  - -0.38411977887153625
+  - 1.4133000373840332
+  - -0.009796583093702793
+  - 0.03999268263578415
+  - 0.03998122364282608
+uid: pick-distance-fine-near--<dist_over>__00001__00065__10-60-249-238-402d0a__189e1fd97d37591a__d51__6c

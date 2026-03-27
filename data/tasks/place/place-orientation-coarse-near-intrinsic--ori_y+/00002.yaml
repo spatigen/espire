@@ -1,0 +1,117 @@
+sentence: from the shelf, find an available spot to the left of the teddy bear, and
+  put the book inside.
+var_exprs:
+- - RelWith
+  - - space
+    - <shelf_near_intrinsic>=on_shelf_deco_1
+    - ori_y+
+- - HasAttr
+  - - space
+    - available
+    - var_0
+grounding_var: var_1
+goal_exprs:
+- - AtSpace
+  - - var_1
+action_key: place
+manipulation_info:
+  rotation_axis:
+  - pitch
+  - yaw
+  - roll
+  action_constraints:
+  - horizontal
+  - vertical
+  - tilted
+scene: 00042.yaml
+template_id: place-orientation-coarse-near-intrinsic--ori_y+
+scene_init_info:
+  background_texture: espire/data/assets/Textures/background/tiergarten_4k.hdr
+  background_yaw: 98.33712396076751
+  floor_texture: 4K-carpet_floor_4-specular
+  wall_texture: PaintedPlaster002_1K-PNG_Color
+  ceiling_texture: Plaster001_1K-PNG_Color
+  table_idx: 5
+  shelf_texture: Wood058_1K-PNG_Color
+  post_view_translation:
+    view:
+    - 1.0770421259353857
+    - 0.8439241774067876
+    - 0.1518831592744705
+    focus:
+    - 0.37257706567997406
+    - 2.4452880622510964
+    - -0.14300000000000002
+  robot_js:
+  - -0.03577418997883797
+  - 1.5256364345550537
+  - 0.08790531009435654
+  - 1.6084988117218018
+  - -1.4257407188415527
+  - -1.1293396949768066
+  - -1.3460845947265625
+  - 0.3123929798603058
+  - 1.7890851497650146
+  - 1.0548338890075684
+  - 0.03999999910593033
+  - 0.039755284786224365
+  grasped:
+    name: book_0
+    grasped_pos:
+    - 0.04566389042947386
+    - 1.2887663780700302
+    - 0.7983060702943555
+    grasped_ori:
+    - -0.1358152424533607
+    - 0.9779676888373615
+    - -0.11948777032314588
+    - 0.10419257291500028
+uid: place-orientation-coarse-near-intrinsic--ori_y+__00002__00042__10-60-249-238-402d0a__189e35fd8d5b1562__4a51__96
+split_info: direct
+split_state:
+  panels:
+  - name: cell_0
+    row_idx:
+    - 0
+    - 0
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.17645275805193777
+    - 0.4218672258753943
+    - 1.1524210026546584
+    - 1.4126741005773307
+    - 1.6
+  - name: cell_1
+    row_idx:
+    - 1
+    - 1
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.30043412978627804
+    - 0.5809624980848407
+    - 0.6695214997103217
+    - 0.9168635081235393
+    - 1.6
+  - name: cell_2
+    row_idx:
+    - 2
+    - 2
+    col_idx:
+    - 0
+    - 0
+    borders:
+    - 0.0
+    - 0.34785364975427036
+    - 0.3779093497484707
+    - 0.3790590777913588
+    - 0.4099778880237907
+    - 1.2473835080060722
+    - 1.406551424193965
+    - 1.6
+  split_type: direct

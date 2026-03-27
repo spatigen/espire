@@ -1,0 +1,198 @@
+defaults:
+- scene: shelf_left
+- shelf/panel@scene.bookshelf: p0
+- _self_
+books:
+  book_0:
+    directory: books/05
+    size:
+      height: 0.175
+      width: 0.108
+      thickness: 0.018
+    supporters:
+    - name: book_0_bookend
+      path: bookends/7/bookend_7.usd
+      size:
+      - 0.15
+      - 0.007999999999999993
+      - 0.1569241065393841
+      translation:
+      - 0.12236686050891872
+      - 0.340016633272171
+      - 0.7199990749359131
+      orientation:
+      - 0.0311349988297244
+      - 1.415173604991337e-08
+      - -9.31322475264221e-10
+      - -0.9995151884027941
+      reference: table
+    translation:
+    - 0.16689141094684595
+    - 0.34013423323631287
+    - 0.7814575433731079
+    orientation:
+    - 0.539289717889813
+    - 0.04411470558285427
+    - -0.8404876071403597
+    - 0.028303271421098772
+    reference: table
+  book_1:
+    directory: books/16
+    size:
+      height: 0.279
+      width: 0.216
+      thickness: 0.037
+    translation:
+    - -0.022522464394569345
+    - -0.4324840009212494
+    - 0.8377535939216614
+    orientation:
+    - 0.6673287006017034
+    - -0.233673507780301
+    - -0.6674457045168161
+    - -0.2336350329829473
+    reference: table
+  book_2:
+    directory: books/09
+    size:
+      height: 0.188
+      width: 0.127
+      thickness: 0.018
+    translation:
+    - -0.17772422730922705
+    - 0.453768253326416
+    - 0.7922520041465759
+    orientation:
+    - 0.34030609598020967
+    - 0.6198125349571014
+    - -0.34026934971748846
+    - 0.6198717223681026
+    reference: table
+  book_4:
+    directory: books/14
+    orientation:
+    - 0.7071058955452031
+    - -3.286805921037685e-05
+    - -6.183692784734177e-05
+    - -0.7071076633590542
+    translation:
+    - 0.08300304412841795
+    - 1.861443138295726e-06
+    - 1.157737612724304
+    reference: shelf
+  book_5:
+    directory: books/16
+    orientation:
+    - 0.6933309053397801
+    - 0.00013662153438069542
+    - -2.820946268204659e-05
+    - -0.7206193421214168
+    translation:
+    - 0.0818350315093994
+    - -0.008383559994399546
+    - 1.1971976757049558
+    reference: shelf
+  book_3:
+    directory: books/10
+    orientation:
+    - 0.6948089288318526
+    - 0.00018693192696529818
+    - -6.162006235292375e-05
+    - -0.7191943504192424
+    translation:
+    - 0.08077859878540038
+    - -0.00013452420535031703
+    - 1.2266930341720579
+    reference: shelf
+decorations:
+  on_table_deco_1:
+    name: cyclist figurine
+    directory: decoration/misc/8
+    translation:
+    - -0.07559883594512942
+    - 0.24309863150119781
+    - 0.6985020041465759
+    orientation:
+    - 0.7951793505132754
+    - -9.571016353000994e-05
+    - 6.15417990625784e-05
+    - -0.6063742965936612
+    reference: table
+  on_table_deco_2:
+    name: rider figurine
+    directory: decoration/misc/2
+    translation:
+    - 0.007463648915290838
+    - -0.03977305442094803
+    - 0.6982842087745667
+    orientation:
+    - 0.9999018802515031
+    - 0.001881992312440653
+    - -0.00017541645727469854
+    - 0.01388010099067833
+    reference: table
+  on_shelf_deco_1:
+    directory: decoration/misc/3
+    orientation:
+    - 0.7939415230646752
+    - -0.0003842026559779368
+    - 0.00022889153142148752
+    - -0.607993962100554
+    translation:
+    - 0.044151782989501946
+    - 0.14247444272041318
+    - 0.8002936244010923
+    reference: shelf
+  on_shelf_deco_2:
+    directory: decoration/misc/1
+    orientation:
+    - 0.9558021829874068
+    - -0.0008424522616119043
+    - 0.0006336146321606205
+    - 0.29400863219162904
+    translation:
+    - 0.07893061637878417
+    - 0.6407724022865294
+    - 0.799828767776489
+    reference: shelf
+  table_back_deco:
+    name: floor lamp
+    directory: decoration/lamp/2
+    translation:
+    - -1.7026090226607138
+    - -0.22731715857189894
+    - 0.0
+    orientation:
+    - 0.9971850491685692
+    - 0.0
+    - 0.0
+    - -0.07497984872402869
+    reference: table
+  shelf_aside_deco:
+    name: marble bust
+    directory: decoration/stacked/2
+    translation:
+    - 0.059499979019165025
+    - 1.177500009536743
+    - 0.0
+    orientation:
+    - 0.9914448613738104
+    - 0.0
+    - 0.0
+    - 0.13052619222005157
+    reference: shelf
+    side: left
+meta:
+  tags:
+    only_slot: false
+    has_slot: false
+    only_panel: true
+    has_empty: false
+    slot_full: false
+    pair_on_panel: true
+  idx: 100
+  category_id: PICK:medium|PLACE:panel
+  stage_info:
+    TablePlacementStage: directed
+    ShelfPlacementStage: one_third
+    FloorDecoPlacementStage: undirected_behind
