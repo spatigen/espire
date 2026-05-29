@@ -2,7 +2,6 @@ services:
   espire:
     container_name: espire
     image: espire:0.1.0
-    network_mode: host
     privileged: true
     build:
       context: .
@@ -16,6 +15,7 @@ services:
         UID: ${HOST_UID:-1000}
         GID: ${HOST_GID:-1000}
     entrypoint: ["bash", "scripts/env.sh"]
+    user: ${ESPIRE_CONTAINER_USER:-${USER:?Set USER before running docker compose}}
     runtime: nvidia
     init: true
     stdin_open: true
@@ -34,6 +34,8 @@ services:
       OMNI_KIT_ACCEPT_EULA: ${OMNI_KIT_ACCEPT_EULA:-yes}
     command: ["bash", "scripts/serve.sh"]
     ports:
+      # Edit the left side to choose host ports; keep container ports fixed.
+      # For rootless Docker, use host ports >= 1024 unless the host is configured otherwise.
       - "6000:6000"
       - "6001:6001"
     volumes:

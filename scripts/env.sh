@@ -240,8 +240,19 @@ espire_load_env() {
   export PYTHONPATH="$root_dir:${PYTHONPATH:-}"
   export UV_CACHE_DIR="${UV_CACHE_DIR:-$home_root/.cache/uv}"
   export PIP_CACHE_DIR="${PIP_CACHE_DIR:-$home_root/.cache/pip}"
+  export ESPIRE_ENV_LOADED=1
 
   espire_detect_sudo_for_writes "$root_dir" "$home_root"
+}
+
+espire_env_is_loaded() {
+  local root_dir="$1"
+
+  [[ "${ESPIRE_ENV_LOADED:-}" == "1" ]] \
+    && [[ "${PROJECT_ROOT:-}" == "$root_dir" ]] \
+    && [[ -n "${PROJECT_ROOT:-}" ]] \
+    && [[ -n "${PROJECT_PYTHON:-}" ]] \
+    && [[ -n "${CUROBO_PYTHON:-}" ]]
 }
 
 espire_entrypoint_main() {
@@ -293,5 +304,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
   espire_entrypoint_main "$@"
 else
-  espire_load_env "$ROOT_DIR" "${ESPIRE_HOME_ROOT:-${HOME:-}}"
+  if ! espire_env_is_loaded "$ROOT_DIR"; then
+    espire_load_env "$ROOT_DIR" "${ESPIRE_HOME_ROOT:-${HOME:-}}"
+  fi
 fi

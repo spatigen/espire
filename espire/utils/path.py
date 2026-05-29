@@ -272,7 +272,7 @@ def resolve_config_for_robot(config_path: str | Path) -> str:
 
     Reads a configuration file and replaces the '<proj_path>' placeholder
     with the actual simulation project path. If any substitutions are made,
-    creates a new resolved configuration file in /tmp/.
+    creates a new resolved configuration file under data/runtime/config/.robot/.
 
     Args:
         config_path: Path to the original configuration file
@@ -282,7 +282,8 @@ def resolve_config_for_robot(config_path: str | Path) -> str:
 
     Note:
         The function preserves the original file if no substitutions are needed.
-        Modified files are written to /tmp/ with the same filename.
+        Modified files are written under data/runtime/config/.robot/ with the
+        same filename.
         The '<proj_path>' placeholder is replaced with the absolute path
         to the data directory.
     """
@@ -299,7 +300,7 @@ def resolve_config_for_robot(config_path: str | Path) -> str:
             is_dirty = True
 
     if is_dirty:
-        resolved_dir = get_runtime_path() / "resolved_configs"
+        resolved_dir = get_generated_config_path() / ".robot"
         resolved_dir.mkdir(parents=True, exist_ok=True)
         new_config_path = resolved_dir / config_path.name
         with open(new_config_path, "w", encoding="utf-8") as f:

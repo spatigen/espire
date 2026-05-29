@@ -4,6 +4,10 @@ set -euo pipefail
 export HOST_UID="${HOST_UID:-$(id -u)}"
 export HOST_GID="${HOST_GID:-$(id -g)}"
 
+detect_rootless_docker() {
+  docker info --format '{{.SecurityOptions}}' 2>/dev/null | grep -q 'rootless'
+}
+
 detect_cuda_version() {
   local detected major minor
 
@@ -42,6 +46,9 @@ detect_cuda_version() {
   fi
 }
 export CUDA_VERSION="${CUDA_VERSION:-$(detect_cuda_version)}"
+if [[ -z "${ESPIRE_CONTAINER_USER:-}" ]] && detect_rootless_docker; then
+  export ESPIRE_CONTAINER_USER=root
+fi
 
 if [[ ! "$CUDA_VERSION" =~ ^12\.[0-9]+(\.[0-9]+)?$ ]]; then
   echo "[compose] CUDA_VERSION must be a CUDA 12.x image tag version, got: $CUDA_VERSION" >&2
@@ -50,5 +57,6 @@ fi
 
 echo "[compose] CUDA_VERSION=$CUDA_VERSION" >&2
 echo "[compose] HOST_UID=$HOST_UID HOST_GID=$HOST_GID" >&2
+echo "[compose] ESPIRE_CONTAINER_USER=${ESPIRE_CONTAINER_USER:-$USER}" >&2
 
 exec docker compose "$@"
