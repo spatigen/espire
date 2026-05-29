@@ -7,7 +7,7 @@ Due to licensing constraints, NVIDIA assets cannot be redistributed. Users must 
 To access the download script, run the following command and enter `yes` when prompted:
 
 ```bash
-python patch.py --project <ESPIRE_PROJECT_PATH>
+python patch.py --project <ESPIRE_PROJECT_ROOT>
 ```
 
 This command will:

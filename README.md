@@ -4,7 +4,6 @@ ESPIRE: A Diagnostic Benchmark for <span style="color: tomato;">E</span>mbodied 
 
 <div align="center">
   <a href="https://arxiv.org/abs/2603.13033"><img src="https://img.shields.io/badge/arXiv-2603.13033-b31b1b.svg?logo=arxiv" alt="arXiv"></a>
-  <a href=""><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Benchmark-yellow" alt="HuggingFace Benchmark"></a>
   <a href="https://github.com/spatigen/espire-eval"><img src="https://img.shields.io/badge/Github-Eval-brightgreen?logo=github" alt="GitHub Repo"></a>
   <a href="https://spatigen.github.io/espire.io/"><img src="https://img.shields.io/badge/Website-ESPIRE-tomato?logo=firefoxbrowser" alt="Website"></a>
 </div>
@@ -46,13 +45,13 @@ We rely on Docker for a reproducible server environment. You can build the Docke
 ```bash
 git clone https://github.com/spatigen/espire.git
 cd espire
-./scripts/compose.sh build
+bash scripts/compose.sh build
 ```
 
 The build will take about half an hour. After it finishes, you can start the *ESPIRE* service by:
 
 ```bash
-./scripts/compose.sh up
+bash scripts/compose.sh up
 ```
 
 The above command will start a container named `espire`, you can interact with it in a new terminal by running:
@@ -87,11 +86,21 @@ docker exec -it espire /bin/bash
 
 #### Interact with the *ESPIRE* server
 
-We provide a Jupyter notebook that demonstrates how to inspect the ESPIRE environment, including obtaining ego-centric and world-centric views. Check it out [here](./tutorial/tutorial.ipynb). Instructions for evaluation and task generation are provided in the following sections.
+We provide a Jupyter notebook that demonstrates how to inspect the *ESPIRE* environment, including obtaining ego-centric and world-centric views. Check it out [here](./tutorial/preview.ipynb). Instructions for evaluation and task generation are provided in the following sections.
+
+#### Interact with *ESPIRE* Through the GUI
+
+The following command renders a scene from a pre-generated scene configuration:
+
+```bash
+bash scripts/compose.sh run --rm -T -e RENDER=0 espire \
+  bash -c '$PROJECT_PYTHON scripts/export/gui.py data/scenes/00000.yaml'
+```
+Users may optionally set `RENDER=2` to enable RTX rendering, which offers faster rendering at the cost of reduced visual quality compared to the default mode.
 
 ### Evaluation
 
-We provide an implementation of the fully generative evaluation framework that adapts vision-language models to robotic tasks. Check out our evaluation [codebase](https://github.com/spatigen/espire-eval).
+We provide an implementation of the fully generative evaluation framework that adapts vision-language models to robotic tasks. Please see our evaluation [codebase](https://github.com/spatigen/espire-eval) for details. We also provide an interactive Jupyter notebook [tutorial](./tutorial/eval.ipynb) that walks users through the complete evaluation pipeline.
 
 ### Scene and Task Generation
 

@@ -16,7 +16,7 @@ By default, generated scene and task files are stored as:
 The one-line command for task generation is as follows:
 
 ```bash
-./scripts/compose.sh run --rm espire bash scripts/synthesize.sh
+bash scripts/compose.sh run --rm espire bash scripts/synthesize.sh
 ```
 
 ### Customize
@@ -31,7 +31,7 @@ The one-line command for task generation is as follows:
 If you want to have fine-grained control over generation, like per-family task counts, try:
 
 ```bash
-./scripts/compose.sh run --rm \
+bash scripts/compose.sh run --rm \
   -e SCENE_COUNT=100 \
   -e PICK_NUM_PER_FAMILY=2 \
   -e PLACE_NUM_PER_FAMILY=2 \
@@ -43,7 +43,7 @@ The above command will produce 100 scenes, and for each task family, it will gen
 If you want to place a cap on the total tasks, try:
 
 ```bash
-./scripts/compose.sh run --rm \
+bash scripts/compose.sh run --rm \
   -e SCENE_COUNT=100 \
   -e PICK_TOTAL_TASK_LIMIT=40 \
   -e PLACE_TOTAL_TASK_LIMIT=40 \
@@ -55,7 +55,7 @@ This will produce 100 scenes, 40 pick tasks, and 40 place tasks, without enforci
 The generated tasks can be exported as task bundles:
 
 ```bash
-./scripts/compose.sh run --rm -T espire \
+bash scripts/compose.sh run --rm -T espire \
   bash -c '$PROJECT_PYTHON scripts/export/task.py \
     --task-root data/tasks \
     --scene-root data/scenes \
@@ -69,7 +69,7 @@ Each bundle contains `scene.usd`, `world_view.png`, and `task_info.yaml`.
 Capture shelf/table previews for generated scenes:
 
 ```bash
-./scripts/compose.sh run --rm -T espire \
+bash scripts/compose.sh run --rm -T espire \
   bash -c '$PROJECT_PYTHON scripts/export/preview.py \
     --scene-root data/scenes \
     --output-dir data/runtime/scene_previews'
@@ -80,7 +80,7 @@ Capture shelf/table previews for generated scenes:
 For evaluation and manual model probing, you need to start the necessary services first:
 
 ```bash
-./scripts/compose.sh up
+bash scripts/compose.sh up
 ```
 
 This runs both `scripts/service/server.py` and `scripts/service/curobo.py` and keeps them alive.
