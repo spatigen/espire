@@ -28,19 +28,22 @@ espire_run mkdir -p "$LOG_DIR"
 
 run_server_with_stdout_summary() {
   set -o pipefail
-  env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=1 \
-    "$PROJECT_PYTHON" scripts/service/server.py 2>&1 \
+  env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONUNBUFFERED=1 PYTHONPATH=. RENDER=1 \
+    stdbuf -oL -eL \
+    "$PROJECT_PYTHON" -u scripts/service/server.py 2>&1 \
     | tee -a "$LOG_DIR/server.log" \
-    | awk '
-        /\[EnvServer\] Binding at:/ { print; fflush(); next }
-        /^[[:space:]]+(PULL|PUB)=tcp:\/\// { print; fflush(); next }
-        /EnvServer listening PULL/ { print; fflush(); next }
-        /\[EnvServer\] Started serving loop/ { print; fflush(); next }
-        /\[REQ [^]]+\] Received type=/ { print; fflush(); next }
-        /\[REQ [^]]+\] Executing handler/ { print; fflush(); next }
-        /\[REQ [^]]+\] Done cmd=/ { print; fflush(); next }
-        /(WARNING|ERROR|CRITICAL|Traceback|Exception|Failed|Cannot unpack|INVALID)/ { print; fflush(); next }
-      '
+    | while IFS= read -r line; do
+        echo "$line" | awk '
+            /\[EnvServer\] Binding at:/ { print; fflush(); next }
+            /^[[:space:]]+(PULL|PUB)=tcp:\/\// { print; fflush(); next }
+            /EnvServer listening PULL/ { print; fflush(); next }
+            /\[EnvServer\] Started serving loop/ { print; fflush(); next }
+            /\[REQ [^]]+\] Received type=/ { print; fflush(); next }
+            /\[REQ [^]]+\] Executing handler/ { print; fflush(); next }
+            /\[REQ [^]]+\] Done cmd=/ { print; fflush(); next }
+            /(WARNING|ERROR|CRITICAL|Traceback|Exception|Failed|Cannot unpack|INVALID)/ { print; fflush(); next }
+          '
+    done
 }
 
 cleanup() {
