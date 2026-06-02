@@ -2,6 +2,8 @@
 
 import os
 
+# Import before Isaac prepends bundled packages that shadow venv coverage.
+import numba  # noqa: F401
 from isaacsim import SimulationApp
 
 from espire.utils.logger import get_logger

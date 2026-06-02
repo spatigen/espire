@@ -125,7 +125,7 @@ class TablePlacer:
         relax: bool = False,
         make_support: bool = False,
         using_flat_bookend: bool = False,
-        bookend_choice: tuple[str, dict] | None = None,
+        bookend_choice: tuple[str, str, dict] | None = None,
         need_placeholder: bool = True,
         deco_obbs: list[OrientedBBox] | None = None,
     ) -> tuple[tuple[list[float], list[float]], list[dict]] | None:
@@ -221,7 +221,7 @@ class TablePlacer:
             # 1) optional supporter creation
             if make_support:
                 if using_flat_bookend:
-                    usd_path, config = BookendUtil.get_a_flat()
+                    directory, usd_path, config = BookendUtil.get_a_flat()
                     _ = max(
                         TablePlacer._FLAT_OFFSET, config["Bookend"]["Size"]["Height"]
                     ) + DECO_DIST_TH
@@ -240,6 +240,7 @@ class TablePlacer:
                         scale,
                         usd_path,
                         config,
+                        directory,
                         veritical_offset=TABLE_Z_TOL,
                     )
                     supporter_prim_paths.append(bookend.prim_path)
@@ -247,9 +248,9 @@ class TablePlacer:
                 else:
                     book.prim.set_world_pose(chosen_pos, chosen_ori)
                     if bookend_choice is None:
-                        usd_path, config = BookendUtil.get_a_tilted()
+                        directory, usd_path, config = BookendUtil.get_a_tilted()
                     else:
-                        usd_path, config = bookend_choice
+                        directory, usd_path, config = bookend_choice
                     size_config = config["Bookend"]["Size"]
                     pos, rot, scale = estimate_supporter(book, size_config)
                     book.prim.set_world_pose([0, 0, 0])
@@ -264,6 +265,7 @@ class TablePlacer:
                             scale,
                             usd_path,
                             config,
+                            directory,
                             veritical_offset=TABLE_Z_TOL,
                             pose_anchor="support_face",
                         )
@@ -422,8 +424,8 @@ class TablePlacer:
             bookend_choice = None
             extra_length = extra_length_for_bookend
             if extra_length is None:
-                usd_path, config = BookendUtil.get_a_tilted()
-                bookend_choice = (usd_path, config)
+                directory, usd_path, config = BookendUtil.get_a_tilted()
+                bookend_choice = (directory, usd_path, config)
                 size_config = config["Bookend"]["Size"]
                 extra_length = min(
                     float(size_config["Length"]), SUPPORTER_LENGTH_LIMIT
@@ -542,7 +544,7 @@ class TablePlacer:
                 dz,
                 dx,
             )
-            _, flat_cfg = BookendUtil.get_a_flat()
+            _, _, flat_cfg = BookendUtil.get_a_flat()
             flat_offset = (
                 max(TablePlacer._FLAT_OFFSET, flat_cfg["Bookend"]["Size"]["Height"])
                 + DECO_DIST_TH

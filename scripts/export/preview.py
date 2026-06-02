@@ -1,82 +1,51 @@
 import argparse
 import os
-import shutil
+import traceback
 from pathlib import Path
 
 import cv2
 from hydra import compose, initialize
+from hydra.core.global_hydra import GlobalHydra
 from omegaconf import OmegaConf
 
-from espire.utils.path import get_generated_config_path
-from espire.simulation.env import StudyRoomEnv
+from espire.utils.path import (
+    get_generated_config_path,
+    get_runtime_path,
+    prepare_scene_tmp,
+)
 from espire.simulation import simulation_app
+from espire.simulation.env import StudyRoomEnv
 
 
-def collect_yaml_files(root_dir: str) -> list[str]:
+def collect_yaml_files(root_path: Path) -> list[Path]:
+    if root_path.is_file():
+        return [root_path] if root_path.suffix in {".yaml", ".yml"} else []
+
     paths = []
-    for root, _, files in os.walk(root_dir):
+    for root, _, files in os.walk(root_path):
         for f in files:
-            if f.endswith(".yaml"):
-                paths.append(os.path.join(root, f))
+            if f.endswith((".yaml", ".yml")):
+                paths.append(Path(root) / f)
     return sorted(paths)
-
-
-def prepare_scene_tmp(
-    scene_yaml_path: str, config_path: str, tmp_name: str = "tmp.yaml"
-) -> str:
-    dest_path = os.path.join(config_path, tmp_name)
-    shutil.copy(scene_yaml_path, dest_path)
-    print(f"Copied scene config from {scene_yaml_path} to {dest_path}")
-    return os.path.splitext(tmp_name)[0]
 
 
 def load_scene(scene_yaml_path: str, show_robot: bool) -> tuple[StudyRoomEnv, str]:
     config_path = get_generated_config_path().as_posix()
     tmp_name = "tmp_scene_browser.yaml"
-    config_name = prepare_scene_tmp(scene_yaml_path, config_path, tmp_name)
+    config_name = prepare_scene_tmp(scene_yaml_path, tmp_name)
+    print(f"Copied scene config from {scene_yaml_path} to {config_path}/{tmp_name}")
 
     config_rel_path = os.path.relpath(config_path, start=Path(__file__).parent)
+    GlobalHydra.instance().clear()
     with initialize(config_path=config_rel_path, version_base=None):
         cfg = compose(config_name=config_name)
     cfg = OmegaConf.to_container(cfg)
     assert isinstance(cfg, dict)
     if not show_robot:
         _strip_robot_config(cfg)
-    _halve_camera_resolution(cfg)
 
     env = StudyRoomEnv(cfg)
     return env, tmp_name
-
-
-def _halve_camera_resolution(cfg_dict: dict) -> None:
-    def _halve_cam(cam_cfg: dict) -> None:
-        if not isinstance(cam_cfg, dict):
-            return
-        w = cam_cfg.get("width")
-        h = cam_cfg.get("height")
-        if isinstance(w, int) and w > 1:
-            cam_cfg["width"] = max(1, w // 2)
-        if isinstance(h, int) and h > 1:
-            cam_cfg["height"] = max(1, h // 2)
-
-    scene_cfg = cfg_dict.get("scene", {})
-    cameras = None
-    if isinstance(scene_cfg, dict):
-        cameras = scene_cfg.get("camera")
-    if cameras is None:
-        cameras = cfg_dict.get("camera")
-    if isinstance(cameras, list):
-        for cam in cameras:
-            _halve_cam(cam)
-
-    robot_cfg = None
-    if isinstance(scene_cfg, dict):
-        robot_cfg = scene_cfg.get("robot")
-    if robot_cfg is None:
-        robot_cfg = cfg_dict.get("robot")
-    if isinstance(robot_cfg, dict):
-        _halve_cam(robot_cfg.get("wrist_camera", {}))
-        _halve_cam(robot_cfg.get("base_camera", {}))
 
 
 def _strip_robot_config(cfg_dict: dict) -> None:
@@ -104,12 +73,12 @@ def parse_args():
         "--scene-root",
         type=Path,
         default=Path("data") / "scenes",
-        help="Directory containing scene YAML files.",
+        help="Directory or file containing scene YAML config(s).",
     )
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=Path("scene_previews"),
+        default=get_runtime_path() / "scene_previews",
         help="Directory to write captured images.",
     )
     parser.add_argument(
@@ -151,9 +120,9 @@ def main():
     scene_root = args.scene_root
     config_path = get_generated_config_path().as_posix()
     output_dir = args.output_dir
-    output_dir.mkdir(exist_ok=True)
+    output_dir.mkdir(parents=True, exist_ok=True)
 
-    scene_files = collect_yaml_files(scene_root.as_posix())
+    scene_files = collect_yaml_files(scene_root)
     scene_files = scene_files[args.skip :]
     if not scene_files:
         print(f"No scene files found in {scene_root}")
@@ -199,6 +168,7 @@ def main():
 
         except Exception as e:
             print(f"Error in scene {scene_name}: {e}")
+            traceback.print_exc()
 
         finally:
             if env is not None:
@@ -209,8 +179,10 @@ def main():
                     os.remove(tmp_file)
 
     print("\n✅ All scenes processed!")
-    simulation_app.close()
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        simulation_app.close()

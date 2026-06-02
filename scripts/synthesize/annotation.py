@@ -14,7 +14,7 @@ from pathlib import Path
 
 from espire.app.task.graspability import evaluate_scene_graspability
 from espire.simulation import simulation_app
-from espire.utils.path import get_generated_config_path
+from espire.utils.path import get_project_data_path
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -32,7 +32,7 @@ def rel_scene_path(scene: Path, root: Path) -> str:
 
 
 def parse_args() -> argparse.Namespace:
-    default_root = get_generated_config_path() / "scenes"
+    default_root = get_project_data_path() / "scenes"
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--scene-root",

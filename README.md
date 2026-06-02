@@ -1,13 +1,12 @@
-
 <h1><em>
 ESPIRE: A Diagnostic Benchmark for <span style="color: tomato;">E</span>mbodied <span style="color: tomato;">Sp</span>at<span style="color: tomato;">i</span>al <span style="color: tomato;">Re</span>asoning of Vision-Language Models
 </em></h1>
 
 <div align="center">
   <a href="https://arxiv.org/abs/2603.13033"><img src="https://img.shields.io/badge/arXiv-2603.13033-b31b1b.svg?logo=arxiv" alt="arXiv"></a>
-  <a href=""><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Benchmark-brightgreen" alt="HuggingFace Benchmark"></a>
-  <a href="https://github.com/spatigen/espire-eval"><img src="https://img.shields.io/badge/Github-Eval-yellow?logo=github" alt="GitHub Repo"></a>
-  <a href="https://spatigen.github.io/espire.io/"><img src="https://img.shields.io/badge/Website-ESPIRE-tomato?logo=" alt="Website"></a>
+  <a href=""><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Benchmark-yellow" alt="HuggingFace Benchmark"></a>
+  <a href="https://github.com/spatigen/espire-eval"><img src="https://img.shields.io/badge/Github-Eval-brightgreen?logo=github" alt="GitHub Repo"></a>
+  <a href="https://spatigen.github.io/espire.io/"><img src="https://img.shields.io/badge/Website-ESPIRE-tomato?logo=firefoxbrowser" alt="Website"></a>
 </div>
 
 ## 📗 Overview
@@ -30,27 +29,65 @@ ESPIRE: A Diagnostic Benchmark for <span style="color: tomato;">E</span>mbodied 
 - **Docker**: [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 
 ### Setups
-<!--
-We rely on Docker for a reproducible runtime environment. The easiest way to set up the environment is to download our [prebuilt Docker image]() and load it with `docker load -i espire-cuda12.8-isaacsim4.5.tar`.
 
-Alternatively, you can build it locally:
--->
-We rely on Docker for a reproducible runtime environment. You can build the Docker image by:
+#### Overview
+
+The flowchart below highlights what can be done with *ESPIRE*.
+
+```mermaid
+flowchart LR
+    A("`_ESPIRE_ SERVER`") <--> B("`APPLICATIONS<br>(_Preview/Evaluation/Generation_)`");
+```
+
+#### Start the *ESPIRE* server
+
+We rely on Docker for a reproducible server environment. You can build the Docker image by:
 
 ```bash
 git clone https://github.com/spatigen/espire.git
-docker compose build espire
+cd espire
+./scripts/compose.sh build
 ```
 
-or create and start a container:
+The build will take about half an hour. After it finishes, you can start the *ESPIRE* service by:
 
 ```bash
-xhost +local:root
-docker compose run --rm --service-ports espire bash
+./scripts/compose.sh up
+```
+
+The above command will start a container named `espire`, you can interact with it in a new terminal by running:
+
+```
+docker exec -it espire /bin/bash
 ```
 
 > ⚠️
-> *ESPIRE* relies on 3D assets for rendering. Due to licensing constraints, we can currently release only a subset (see [asset details](./espire/data/assets/README.md)). We are working to secure permissions for the remaining assets. Stay tuned.
+> ***ESPIRE*** relies on 3D assets for rendering; please follow our [instructions](./data/README.md) to have them ready before starting the docker container.
+
+<details>
+  <summary>Local setup without Docker</summary>
+
+- Setup:
+  ```bash
+  bash scripts/setup.sh
+  source scripts/env.sh
+  export OMNI_KIT_ACCEPT_EULA=yes
+  ```
+- If Vulkan init fails, verify the NVIDIA driver and check that `vulkaninfo` works.
+- If you run headless or over SSH, make sure the display setup is valid.
+- If Python build tools are missing, you may need:
+  ```bash
+  python3.10-dev python3.10-venv python3-pip build-essential git curl ninja-build pkg-config
+  ```
+- If X11 / OpenGL / EGL / GTK / Vulkan libraries are missing, you may need:
+  ```bash
+  libx* libgl* libegl1 libglib2.0-0 libgtk-3-0 libnss3 libvulkan1
+  ```
+</details>
+
+#### Interact with the *ESPIRE* server
+
+We provide a Jupyter notebook that demonstrates how to inspect the ESPIRE environment, including obtaining ego-centric and world-centric views. Check it out [here](./tutorial/tutorial.ipynb). Instructions for evaluation and task generation are provided in the following sections.
 
 ### Evaluation
 
@@ -58,7 +95,7 @@ We provide an implementation of the fully generative evaluation framework that a
 
 ### Scene and Task Generation
 
-*ESPIRE* systematically generates diverse environments with varying clutter levels and instructions — 148 task types · 65 instruction families · 3 difficulty levels (easy -> hard) · pick & place · 2 task scenes — enabling comprehensive evaluation of embodied spatial reasoning. Please refer to our [documentation](./scripts/README.md) for procedural generation of scenes and tasks.
+*ESPIRE* systematically generates diverse environments with varying clutter levels and instructions — 148 task types · 65 instruction families · 3 difficulty levels (easy -> hard) · pick & place · 2 task scenes — enabling comprehensive evaluation of embodied spatial reasoning. Please refer to our [generation guide](./tutorial/GENERATION.md) for procedural generation of scenes and tasks.
 
 ## :black_nib: Citation
 

@@ -11,10 +11,10 @@ books:
       thickness: 0.018
     supporters:
     - name: book_0_bookend
-      path: bookends/9/bookend_9.usd
+      directory: bookends/9
       size:
       - 0.15
-      - 0.007999999999999993
+      - 0.03
       - 0.1658889678526215
       translation:
       - 0.08147384226322173

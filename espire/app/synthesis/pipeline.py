@@ -14,7 +14,7 @@ from typing import Any, Callable, Sequence
 from espire.app.synthesis.config import SceneConfig
 from espire.app.synthesis.stage.base import GenerationStage
 from espire.utils.logger import get_logger
-from espire.utils.path import get_generated_config_path
+from espire.utils.path import get_generated_config_path, get_project_data_path
 
 # ---------------------------------------------------------------------------
 # Stable hashing utilities
@@ -552,7 +552,7 @@ class PipelineRunner:
                 log.info("[Scene %s] cache hit; skip generation", scene_id)
                 if export_each_leaf:
                     if out_dir is None:
-                        out_dir = get_generated_config_path() / "generated_scenes"
+                        out_dir = get_project_data_path() / "generated_scenes"
                     self.export_results(
                         {scene_id: leaves_meta},
                         out_dir,
@@ -582,7 +582,7 @@ class PipelineRunner:
         leaf_hashes: list[str] = []
         leaf_idx = 0
         if export_each_leaf and out_dir is None:
-            out_dir = get_generated_config_path() / "generated_scenes"
+            out_dir = get_project_data_path() / "generated_scenes"
         out_root = Path(out_dir) if out_dir is not None else None
 
         frontier = roots
@@ -793,7 +793,7 @@ class PipelineRunner:
                 scene_id=scene_id,
                 dataerator=dataerator,
                 export_each_leaf=export,
-                out_dir=(get_generated_config_path() / "generated_scenes")
+                out_dir=(get_project_data_path() / "generated_scenes")
                 if export
                 else None,
                 filename_scheme="{info}.yaml",

@@ -32,9 +32,10 @@ from pathlib import Path
 from typing import Final
 
 
-CONFIG_GEN_DIRNAME: Final[str] = "data"
+PROJECT_DATA_DIRNAME: Final[str] = "data"
+RUNTIME_DIRNAME: Final[str] = "runtime"
+RUNTIME_CONFIG_DIRNAME: Final[str] = "config"
 DEFAULT_CONFIG_DIRNAME: Final[str] = "config"
-TEMP_CONFIG_DIR: Final[Path] = Path("/tmp")
 
 
 def get_root_path() -> Path:
@@ -126,22 +127,34 @@ def get_assets_path() -> Path:
 _CONFIG_SYNCED = False
 
 
+def get_project_data_path() -> Path:
+    """Get the project-level release data directory."""
+    return get_root_path() / PROJECT_DATA_DIRNAME
+
+
+def get_runtime_path() -> Path:
+    """Get the project-level runtime output/cache directory."""
+    path = get_project_data_path() / RUNTIME_DIRNAME
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
 def get_generated_config_path() -> Path:
     """
-    Get the directory for generated configuration files.
+    Get the runtime Hydra configuration directory.
 
     On the first call, synchronize the default config directory to the generated
     config directory. Existing files will be overwritten if they differ from the source.
 
     Returns:
-        Path: Absolute path to the generated config directory
+        Path: Absolute path to the runtime Hydra config directory
     """
     global _CONFIG_SYNCED
+    dst = get_runtime_path() / RUNTIME_CONFIG_DIRNAME
     if _CONFIG_SYNCED:
-        return get_root_path() / CONFIG_GEN_DIRNAME
+        return dst
 
     src = get_default_config_path()
-    dst = get_root_path() / CONFIG_GEN_DIRNAME
     dst.mkdir(parents=True, exist_ok=True)
 
     for item in src.iterdir():
@@ -286,7 +299,9 @@ def resolve_config_for_robot(config_path: str | Path) -> str:
             is_dirty = True
 
     if is_dirty:
-        new_config_path = TEMP_CONFIG_DIR / config_path.name
+        resolved_dir = get_runtime_path() / "resolved_configs"
+        resolved_dir.mkdir(parents=True, exist_ok=True)
+        new_config_path = resolved_dir / config_path.name
         with open(new_config_path, "w", encoding="utf-8") as f:
             f.writelines(lines)
 

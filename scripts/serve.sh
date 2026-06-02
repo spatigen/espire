@@ -17,7 +17,14 @@ if [[ ! -x "$CUROBO_PYTHON" ]]; then
 fi
 
 LOG_DIR="${LOG_DIR:-$ROOT_DIR/logs}"
-mkdir -p "$LOG_DIR"
+ESPIRE_SCENE_ROOT="${ESPIRE_SCENE_ROOT:-scenes}"
+ESPIRE_TASK_ROOT="${ESPIRE_TASK_ROOT:-tasks}"
+export LOG_DIR
+export OMNI_KIT_ACCEPT_EULA
+export ESPIRE_SCENE_ROOT
+export ESPIRE_TASK_ROOT
+espire_enable_sudo_for_writes "$LOG_DIR"
+espire_run mkdir -p "$LOG_DIR"
 
 cleanup() {
   local code=$?
@@ -33,13 +40,11 @@ cleanup() {
 trap cleanup INT TERM EXIT
 
 echo "[run_services] starting server with $PROJECT_PYTHON"
-env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=1 "$PROJECT_PYTHON" scripts/service/server.py \
-  >> "$LOG_DIR/server.log" 2>&1 &
+espire_run bash -c 'env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=1 "$PROJECT_PYTHON" scripts/service/server.py >> "$LOG_DIR/server.log" 2>&1' &
 SERVER_PID=$!
 
 echo "[run_services] starting curobo with $CUROBO_PYTHON"
-env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. "$CUROBO_PYTHON" scripts/service/curobo.py \
-  >> "$LOG_DIR/curobo.log" 2>&1 &
+espire_run bash -c 'env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. "$CUROBO_PYTHON" scripts/service/curobo.py >> "$LOG_DIR/curobo.log" 2>&1' &
 CUROBO_PID=$!
 
 echo "[run_services] server pid=$SERVER_PID"

@@ -36,6 +36,11 @@ except ImportError as e:
 class AssetLoader:
     """Central static utility for asset discovery and metadata."""
 
+    @staticmethod
+    def _prune_hidden_dirs(dirnames: list[str]) -> None:
+        """Prevent tool/cache directories from being indexed as assets."""
+        dirnames[:] = [name for name in dirnames if not name.startswith(".")]
+
     # ------------------------------------------------------------------
     # Books
     # ------------------------------------------------------------------
@@ -227,6 +232,7 @@ class AssetLoader:
             return meta
 
         for dirpath, dirnames, filenames in os.walk(deco_root):
+            AssetLoader._prune_hidden_dirs(dirnames)
             dpath = Path(dirpath)
             if "info.yml" not in filenames:
                 continue
@@ -485,6 +491,7 @@ class AssetLoader:
             return out
         base = get_assets_path()
         for dirpath, dirnames, filenames in os.walk(root):
+            AssetLoader._prune_hidden_dirs(dirnames)
             dpath = Path(dirpath)
             if "info.yml" in filenames:
                 out.append(dpath.relative_to(base).as_posix())

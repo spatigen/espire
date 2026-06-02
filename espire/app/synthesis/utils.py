@@ -59,6 +59,7 @@ PHYSX_QUERY_INTERFACE = (
 
 SUPPORTER_HEIGHT_RATIO = 0.55
 SUPPORTER_WIDTH_BORDER = 0.05
+SUPPORTER_WIDTH_MIN = 0.03
 SUPPORTER_LENGTH_LIMIT = 0.15
 SUPPORTER_GAP = 3e-3
 
@@ -530,8 +531,9 @@ def estimate_supporter(
 
     supporter_width = supporter_size["Width"]
     w_scale = 1.0
-    if supporter_width > book.width - 2 * width_border:
-        w_scale = (book.width - 2 * width_border) / supporter_width
+    target_width = max(book.width - 2 * width_border, SUPPORTER_WIDTH_MIN)
+    if supporter_width > target_width:
+        w_scale = target_width / supporter_width
         need_scale = True
 
     # 1. Get which cover is at the bottom (sign for Z_b)
@@ -904,6 +906,7 @@ class BookendUtil:
         scale: tuple[float, float, float] | None,
         usd_path: str,
         config: dict,
+        directory: str | Path,
         veritical_offset: float = 0.02,
         pose_anchor: str = "base_center",
     ):
@@ -920,6 +923,7 @@ class BookendUtil:
              or None for original size (equivalent to (1.0, 1.0, 1.0))
             usd_path: Path to bookend USD asset file
             config: Bookend configuration dictionary
+            directory: Directory containing the bookend info.yml
             veritical_offset: Vertical offset from computed position (default: 0.03m)
             pose_anchor: Anchor convention for the bookend pose
 
@@ -963,7 +967,7 @@ class BookendUtil:
 
         return bookend, {
             "name": bookend_name,
-            "path": Path(usd_path).relative_to(get_assets_path()).as_posix(),
+            "directory": Path(directory).relative_to(get_assets_path()).as_posix(),
             "position": bookend.prim.get_world_pose()[0].tolist(),
             "orientation": bookend.prim.get_world_pose()[1].tolist(),
             "size": [float(x), float(y), float(z)],
@@ -977,7 +981,8 @@ class BookendUtil:
         the USD path and configuration data for the selected bookend.
 
         Returns:
-            tuple of (usd_path, config) where:
+            tuple of (directory, usd_path, config) where:
+            - directory: Directory containing the selected bookend info.yml
             - usd_path: Path to the selected bookend USD asset
             - config: Configuration dictionary for the bookend
 
@@ -988,7 +993,7 @@ class BookendUtil:
         """
         path = random.choice(_bookends)
         usd_path, config = UsdObject.load_config_from_directory(path)
-        return usd_path, config
+        return path.as_posix(), usd_path, config
 
     @staticmethod
     def get_a_flat():
@@ -996,4 +1001,4 @@ class BookendUtil:
         # MUST USE THIS ONE
         flat_bookend_path = get_assets_path() / "bookends" / "flat"
         usd_path, config = UsdObject.load_config_from_directory(flat_bookend_path)
-        return usd_path, config
+        return flat_bookend_path.as_posix(), usd_path, config

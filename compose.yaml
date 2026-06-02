@@ -1,85 +1,50 @@
 services:
   espire:
-    image: espire:cuda12.8-isaacsim4.5
+    container_name: espire
+    image: espire:0.1.0
+    network_mode: host
+    privileged: true
     build:
       context: .
       dockerfile: Dockerfile
       args:
-        CUDA_BASE_IMAGE: ${CUDA_BASE_IMAGE:-nvidia/cuda:12.8.1-cudnn-devel-ubuntu22.04}
-        TORCH_CUDA_ARCH_LIST: ${TORCH_CUDA_ARCH_LIST:-8.9}
-        PYTORCH_CU128_INDEX_URL: ${PYTORCH_CU128_INDEX_URL:-https://download.pytorch.org/whl/cu128}
+        CUDA_VERSION: ${CUDA_VERSION:-12.8.1}
+        TORCH_CUDA_ARCH_LIST: "${TORCH_CUDA_ARCH_LIST:-8.6;8.9}"
+        PYTORCH_CUDA_INDEX_URL: ${PYTORCH_CUDA_INDEX_URL:-https://download.pytorch.org/whl/cu128}
         CUROBO_REF: ${CUROBO_REF:-ebb71702f3f70e767f40fd8e050674af0288abe8}
-        CUROBO_SOURCE_URL: ${CUROBO_SOURCE_URL:-https://github.com/NVlabs/curobo/archive/ebb71702f3f70e767f40fd8e050674af0288abe8.tar.gz}
-        CUROBO_INSTALL_CMD: ${CUROBO_INSTALL_CMD:-}
-    working_dir: /home/espire
-    user: root
-    entrypoint:
-      - bash
-      - -lc
-      - >
-        mkdir -p
-        /home/espire/logs
-        /home/espire/.cache
-        /home/espire/.cache/logs
-        /home/espire/.nv/ComputeCache
-        /home/espire/.nvidia-omniverse/logs
-        /home/espire/.local/share/ov/data
-        /home/espire/Documents
-        &&
-        chown -R espire:espire
-        /home/espire/logs
-        /home/espire/.cache
-        /home/espire/.nv
-        /home/espire/.nvidia-omniverse
-        /home/espire/.local
-        /home/espire/Documents
-        &&
-        exec runuser -u espire -- "$@"
-      - bash
+        USER: ${USER:?Set USER before running docker compose}
+        UID: ${HOST_UID:-1000}
+        GID: ${HOST_GID:-1000}
+    entrypoint: ["bash", "scripts/env.sh"]
+    runtime: nvidia
     init: true
     stdin_open: true
     tty: true
     ipc: host
-    gpus: all
-    ulimits:
-      rtprio: 99
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
     environment:
       DISPLAY: ${DISPLAY:-}
       QT_X11_NO_MITSHM: "1"
       OMNI_KIT_ACCEPT_EULA: ${OMNI_KIT_ACCEPT_EULA:-yes}
-      NVIDIA_DRIVER_CAPABILITIES: ${NVIDIA_DRIVER_CAPABILITIES:-compute,utility,graphics,display}
-      PROJECT_DIR: /home/espire
-      HOME: /home/espire
-      XAUTHORITY: /home/espire/.Xauthority
-      __EGL_VENDOR_LIBRARY_FILENAMES: /usr/share/glvnd/egl_vendor.d/10_nvidia.json
-      __GLX_VENDOR_LIBRARY_NAME: nvidia
-      VK_ICD_FILENAMES: ${VK_ICD_FILENAMES:-/etc/vulkan/icd.d/nvidia_icd.json}
+    command: ["bash", "scripts/serve.sh"]
     ports:
       - "6000:6000"
       - "6001:6001"
-    devices:
-      - /dev/dri:/dev/dri
     volumes:
-      - ./espire:/home/espire/espire
-      - ./scripts:/home/espire/scripts
-      - ./service:/home/espire/service
-      - ./data:/home/espire/data
-      - ./pyproject.toml:/home/espire/pyproject.toml:ro
+      - .:/home/${USER:?Set USER before running docker compose}/espire
       - /tmp/.X11-unix:/tmp/.X11-unix:rw
-      - ${XAUTHORITY:-/home/ubuntu/.Xauthority}:/home/espire/.Xauthority:ro
-      - /etc/vulkan/icd.d/nvidia_icd.json:/etc/vulkan/icd.d/nvidia_icd.json:ro
-      - /etc/vulkan/implicit_layer.d/nvidia_layers.json:/etc/vulkan/implicit_layer.d/nvidia_layers.json:ro
-      - /usr/share/glvnd/egl_vendor.d/10_nvidia.json:/usr/share/glvnd/egl_vendor.d/10_nvidia.json:ro
-      - espire-root-cache:/home/espire/.cache
-      - espire-compute-cache:/home/espire/.nv/ComputeCache
-      - espire-omniverse-logs:/home/espire/.nvidia-omniverse/logs
-      - espire-omniverse-data:/home/espire/.local/share/ov/data
-      - espire-documents:/home/espire/Documents
-    command: ["bash"]
+      - ${XAUTHORITY:-${HOME}/.Xauthority}:/home/${USER:?Set USER before running docker compose}/.Xauthority:ro
+      - espire-root-cache:/home/${USER:?Set USER before running docker compose}/.cache
+      - espire-compute-cache:/home/${USER:?Set USER before running docker compose}/.nv/ComputeCache
+      - espire-omniverse-data:/home/${USER:?Set USER before running docker compose}/.local/share/ov/data
 
 volumes:
   espire-root-cache:
   espire-compute-cache:
-  espire-omniverse-logs:
   espire-omniverse-data:
-  espire-documents:

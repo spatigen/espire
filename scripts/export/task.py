@@ -1,11 +1,11 @@
 """
-Batch export raw task scenes as USD plus preview image and metadata.
+Batch export raw task scenes as USD plus preview image(s) and metadata.
 
 For each task YAML under the selected task root:
 - load the referenced scene
 - initialize the task environment with scene init info
 - export the current stage to `scene.usd`
-- capture `world_view.png`
+- capture preview image(s)
 - write `task_info.yaml`
 """
 
@@ -14,7 +14,9 @@ from __future__ import annotations
 from typing import Iterable
 import argparse
 import hashlib
+import os
 import re
+import sys
 import traceback
 from pathlib import Path
 
@@ -26,6 +28,7 @@ from omegaconf import OmegaConf
 
 from espire.utils.path import (
     get_generated_config_path,
+    get_runtime_path,
     get_root_path,
     prepare_scene_tmp,
 )
@@ -33,6 +36,10 @@ from espire.utils.path import (
 ROOT_PATH = get_root_path()
 CONFIG_PATH = get_generated_config_path()
 SIMULATION_APP = None
+ASSET_EXPORT_PREFIX = "espire/data/assets/"
+ASSET_EXPORT_ABS_PREFIX = (
+    (ROOT_PATH / "espire" / "data" / "assets").as_posix().rstrip("/") + "/"
+)
 
 
 def _collect_task_files(task_root: Path) -> list[Path]:
@@ -93,12 +100,26 @@ def _serialize_goal_results(results: list) -> list:
     return serialized
 
 
-def _save_world_view(env: InteractEnv, out_path: Path) -> None:
-    cam_name = env.get_world_view_name()
+def _task_camera_name(env: InteractEnv, camera: str) -> str:
+    if camera == "world":
+        return env.get_world_view_name()
+    if camera == "ego":
+        return env.get_ego_view_name()
+    raise ValueError(f"Unsupported task preview camera: {camera}")
+
+
+def _save_camera_view(env: InteractEnv, camera: str, out_path: Path) -> None:
+    cam_name = _task_camera_name(env, camera)
     obs = env.camera_manager.get_observations([cam_name])
     rgba = obs[cam_name]["rgba"]
     bgr = cv2.cvtColor(rgba, cv2.COLOR_RGBA2BGR)
     cv2.imwrite(out_path.as_posix(), bgr)
+
+
+def _preview_cameras(camera_arg: str) -> list[str]:
+    if camera_arg == "all":
+        return ["world", "ego"]
+    return [camera_arg]
 
 
 def _relpath(path: Path) -> str:
@@ -133,6 +154,28 @@ def _safe_output_dirname(
     return f"{safe}__{digest}"
 
 
+def _normalize_exported_stage_paths(usd_path: Path) -> None:
+    from pxr import Sdf
+
+    layer = Sdf.Layer.FindOrOpen(usd_path.as_posix())
+    if layer is None:
+        raise RuntimeError(f"Failed to reopen exported stage: {usd_path}")
+
+    rel_prefix = os.path.relpath(ROOT_PATH / "espire" / "data" / "assets", usd_path.parent)
+    rel_prefix = Path(rel_prefix).as_posix().rstrip("/") + "/"
+    text = layer.ExportToString()
+    placeholder = "__ESPIRE_ASSET_PREFIX__"
+    normalized = text.replace(f"@{ASSET_EXPORT_ABS_PREFIX}", f"@{placeholder}")
+    normalized = normalized.replace(f"@./{ASSET_EXPORT_PREFIX}", f"@{placeholder}")
+    normalized = normalized.replace(f"@{ASSET_EXPORT_PREFIX}", f"@{placeholder}")
+    normalized = normalized.replace(placeholder, rel_prefix)
+    if normalized == text:
+        return
+
+    layer.ImportFromString(normalized)
+    layer.Save()
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Batch export raw task scenes as USD, image, and metadata."
@@ -152,8 +195,17 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default="task_exports",
+        default=get_runtime_path() / "task_exports",
         help="Directory to write exported task bundles.",
+    )
+    parser.add_argument(
+        "--camera",
+        choices=("world", "ego", "all"),
+        default="world",
+        help=(
+            "Preview camera(s) to capture. "
+            "world writes world_view.png; ego writes ego_view.png; all writes both."
+        ),
     )
     return parser.parse_args()
 
@@ -179,7 +231,12 @@ def main() -> None:
         print(f"No task YAMLs found under {task_root}")
         return
 
-    from espire.simulation import simulation_app
+    original_argv = sys.argv[:]
+    try:
+        sys.argv = [sys.argv[0]]
+        from espire.simulation import simulation_app
+    finally:
+        sys.argv = original_argv
     from espire.app.task.semantic.parsing import TaskInstance
 
     SIMULATION_APP = simulation_app
@@ -214,7 +271,6 @@ def main() -> None:
 
             info_path = out_dir / "task_info.yaml"
             usd_path = out_dir / "scene.usd"
-            img_path = out_dir / "world_view.png"
 
             info = {
                 "task_yaml": _relpath(task_path),
@@ -230,7 +286,9 @@ def main() -> None:
                 yaml.safe_dump(info, f, sort_keys=False, allow_unicode=True)
 
             env.world.stage.GetRootLayer().Export(usd_path.as_posix())
-            _save_world_view(env, img_path)
+            _normalize_exported_stage_paths(usd_path)
+            for camera in _preview_cameras(args.camera):
+                _save_camera_view(env, camera, out_dir / f"{camera}_view.png")
 
             exported += 1
             print(f"[OK] exported {ident} -> {out_dir}")

@@ -955,16 +955,18 @@ class StudyRoomEnv(BaseEnv):
                 for sup_cfg in book_cfg["supporters"]:
                     # TODO: unify all bookend assets to base_center anchor.
                     pose_anchor = "base_center"
-                    sup_path = sup_cfg.get("path", "")
-                    if isinstance(sup_path, str) and not sup_path.startswith(
+                    directory = sup_cfg["directory"]
+                    if isinstance(directory, str) and not directory.startswith(
                         "bookends/flat"
                     ):
                         pose_anchor = "support_face"
+                    usd_path, asset_cfg = Bookend.load_config_from_directory(directory)
                     sup = Bookend(
                         name=sup_cfg["name"],
                         prim_path=f"/World/Objects/{sup_cfg['name']}",
-                        usd_path=(get_assets_path() / sup_cfg["path"]).as_posix(),
+                        usd_path=usd_path,
                         size=sup_cfg["size"],
+                        config=asset_cfg,
                         pose_anchor=pose_anchor,
                     )
                     scale_to = sup_cfg["size"]

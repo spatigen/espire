@@ -25,7 +25,11 @@ from espire.app.task.utils import (
 from espire.simulation.env.core.env import get_current_env
 from espire.simulation.env.core.object import GroundableBox
 from espire.utils.logger import get_logger
-from espire.utils.path import get_generated_config_path, prepare_scene_tmp
+from espire.utils.path import (
+    get_generated_config_path,
+    get_project_data_path,
+    prepare_scene_tmp,
+)
 from hydra import compose, initialize
 
 try:
@@ -40,8 +44,8 @@ class EnvServer:
 
     DEFAULT_PULL = "tcp://127.0.0.1:6001"
     DEFAULT_PUB = "tcp://127.0.0.1:6000"
-    TASK_ROOT = os.getenv("ESPIRE_TASK_ROOT", "generated_tasks")
-    SCENE_ROOT = os.getenv("ESPIRE_SCENE_ROOT", "passed_scenes")
+    TASK_ROOT = os.getenv("ESPIRE_TASK_ROOT", "tasks")
+    SCENE_ROOT = os.getenv("ESPIRE_SCENE_ROOT", "scenes")
     LOGGER = get_logger(__qualname__)
 
     _TMP_SCENE_PATH = "tmp_task_scene.yaml"
@@ -179,7 +183,7 @@ class EnvServer:
 
     def _load_white_list(self):
         """Load a whitelist of task uids if configured; otherwise return empty list."""
-        root = get_generated_config_path() / self.TASK_ROOT
+        root = self._data_subpath(self.TASK_ROOT)
         white_list_path = root / self._white_list_path
         if not white_list_path.exists():
             return []
@@ -194,14 +198,14 @@ class EnvServer:
 
     def _set_task_list(self):
         """Load tasks as a flat list and build uid->task_data map."""
-        root = get_generated_config_path() / self.TASK_ROOT
+        root = self._data_subpath(self.TASK_ROOT)
         task_map: dict[str, dict] = {}
         tasks: list[dict] = []
 
         white_list = self._load_white_list()
 
         # --------------------------------------------------------------
-        # 1. Traverse all yaml files under generated_tasks/*
+        # 1. Traverse all yaml files under the configured task root.
         # --------------------------------------------------------------
         for task_file in root.rglob("*.yaml"):
             with open(task_file, "r") as f:
@@ -280,18 +284,24 @@ class EnvServer:
         self.task_list, self.task_map = self._set_task_list()
         return self.task_list
 
+    @staticmethod
+    def _data_subpath(path: str | Path) -> Path:
+        path = Path(path)
+        if path.is_absolute():
+            return path
+        return get_project_data_path() / path
+
     def _resolve_scene_yaml_path(self, scene_ref: str) -> Path:
         """Resolve scene yaml path with fallback roots for compatibility."""
-        config_root = get_generated_config_path()
         candidates: list[Path] = []
         seen_roots: set[str] = set()
 
-        for root_name in (self.SCENE_ROOT, "passed_scenes", "passed_scenes"):
+        for root_name in (self.SCENE_ROOT, "scenes", "passed_scenes"):
             root_name = str(root_name).strip()
             if not root_name or root_name in seen_roots:
                 continue
             seen_roots.add(root_name)
-            candidate = config_root / root_name / scene_ref
+            candidate = self._data_subpath(root_name) / scene_ref
             candidates.append(candidate)
             if candidate.exists():
                 return candidate

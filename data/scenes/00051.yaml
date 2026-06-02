@@ -11,7 +11,7 @@ books:
       thickness: 0.037
     supporters:
     - name: book_0_bookend
-      path: bookends/flat/BridgeBookend.usd
+      directory: bookends/flat
       size:
       - 0.112
       - 0.07
@@ -44,7 +44,7 @@ books:
       thickness: 0.018
     supporters:
     - name: book_1_bookend
-      path: bookends/flat/BridgeBookend.usd
+      directory: bookends/flat
       size:
       - 0.112
       - 0.07
@@ -77,7 +77,7 @@ books:
       thickness: 0.025
     supporters:
     - name: book_2_bookend
-      path: bookends/4/bookend_4.usd
+      directory: bookends/4
       size:
       - 0.15
       - 0.07599999999999998

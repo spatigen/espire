@@ -1102,8 +1102,7 @@ class TablePlacementStage(GenerationStage):
                             f"bookend '{sup_name}' has wrong type for '{name}'"
                         )
                         continue
-                    sup_path = str(supporter.get("path", "")).replace("\\", "/")
-                    is_flat_bookend = "bookends/flat" in sup_path
+                    is_flat_bookend = "bookends/flat" in supporter["directory"]
                     if not self._check_with_bookend(
                         env,
                         book_obj,

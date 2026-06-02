@@ -11,7 +11,7 @@ books:
       thickness: 0.02
     supporters:
     - name: book_0_bookend
-      path: bookends/1/bookend_1.usd
+      directory: bookends/1
       size:
       - 0.148
       - 0.04000000000000001

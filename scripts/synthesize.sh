@@ -17,7 +17,8 @@ if [[ ! -x "$CUROBO_PYTHON" ]]; then
 fi
 
 LOG_DIR="${LOG_DIR:-$ROOT_DIR/logs}"
-mkdir -p "$LOG_DIR"
+export LOG_DIR
+export OMNI_KIT_ACCEPT_EULA
 
 cleanup() {
   local code=$?
@@ -48,6 +49,11 @@ PLACE_GRASP_SETUP="${PLACE_GRASP_SETUP:-set}"
 RETRY_FAILED_SCENES="${RETRY_FAILED_SCENES:-false}"
 
 PYTHON_BIN="${PYTHON_BIN:-$PROJECT_PYTHON}"
+export SCENE_ROOT
+export TASK_ROOT
+export PYTHON_BIN
+espire_enable_sudo_for_writes "$LOG_DIR" "$SCENE_ROOT" "$TASK_ROOT"
+espire_run mkdir -p "$LOG_DIR"
 
 COMMON_TASK_ARGS=(
   --scene-root "$SCENE_ROOT"
@@ -70,7 +76,7 @@ echo "[run_synthesis] SCENE_ROOT=$SCENE_ROOT"
 echo "[run_synthesis] TASK_ROOT=$TASK_ROOT"
 echo "[run_synthesis] PYTHON_BIN=$PYTHON_BIN"
 
-env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=3 "$PYTHON_BIN" scripts/synthesize/scene.py \
+espire_run env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=3 "$PYTHON_BIN" scripts/synthesize/scene.py \
   --out-dir "$SCENE_ROOT" \
   --num "$SCENE_COUNT" \
   --start-idx "$SCENE_START_IDX" \
@@ -78,8 +84,7 @@ env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=3 "$PYTHON_
   --retry-delay "$SCENE_RETRY_DELAY"
 
 echo "[run_synthesis] starting curobo with $CUROBO_PYTHON"
-env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. "$CUROBO_PYTHON" scripts/service/curobo.py \
-  >> "$LOG_DIR/curobo.log" 2>&1 &
+espire_run bash -c 'env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. "$CUROBO_PYTHON" scripts/service/curobo.py >> "$LOG_DIR/curobo.log" 2>&1' &
 CUROBO_PID=$!
 
 echo "[run_synthesis] curobo pid=$CUROBO_PID"
@@ -97,7 +102,7 @@ if ! bash -lc 'exec 3<>/dev/tcp/127.0.0.1/23458' >/dev/null 2>&1; then
   exit 1
 fi
 
-env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=3 "$PYTHON_BIN" scripts/synthesize/annotation.py \
+espire_run env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=3 "$PYTHON_BIN" scripts/synthesize/annotation.py \
   --scene-root "$SCENE_ROOT"
 
 PICK_TASK_ARGS=(
@@ -110,7 +115,7 @@ if [[ -n "$PICK_TOTAL_TASK_LIMIT" ]]; then
   PICK_TASK_ARGS+=(--total-task-limit "$PICK_TOTAL_TASK_LIMIT")
 fi
 
-env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=3 "$PYTHON_BIN" scripts/synthesize/task.py \
+espire_run env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=3 "$PYTHON_BIN" scripts/synthesize/task.py \
   "${PICK_TASK_ARGS[@]}"
 
 PLACE_TASK_ARGS=(
@@ -123,5 +128,5 @@ if [[ -n "$PLACE_TOTAL_TASK_LIMIT" ]]; then
   PLACE_TASK_ARGS+=(--total-task-limit "$PLACE_TOTAL_TASK_LIMIT")
 fi
 
-env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=3 "$PYTHON_BIN" scripts/synthesize/task.py \
+espire_run env OMNI_KIT_ACCEPT_EULA="$OMNI_KIT_ACCEPT_EULA" PYTHONPATH=. RENDER=3 "$PYTHON_BIN" scripts/synthesize/task.py \
   "${PLACE_TASK_ARGS[@]}"
