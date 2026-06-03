@@ -46,6 +46,14 @@ services:
       - espire-compute-cache:/home/${USER:?Set USER before running docker compose}/.nv/ComputeCache
       - espire-omniverse-data:/home/${USER:?Set USER before running docker compose}/.local/share/ov/data
 
+  preview:
+    extends:
+      service: espire
+    profiles: ["preview"]
+    container_name: espire-preview
+    command: ["bash", "-lc", "sleep infinity"]
+    ports: !reset []
+
 volumes:
   espire-root-cache:
   espire-compute-cache:
